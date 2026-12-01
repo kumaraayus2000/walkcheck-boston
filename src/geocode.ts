@@ -14,9 +14,25 @@ export function normalise(s: string): string {
     .map((w) => WORDS[w] ?? w).join(" ");
 }
 
-export function shardFor(streetQuery: string): string {
-  const c = normalise(streetQuery).replace(/[^a-z0-9]/g, "")[0] ?? "";
-  return /\d/.test(c) ? "0" : c;
+// Shards are keyed by the first two letters of the street name as stored ("North Main St" -> "no"),
+// so an abbreviated query ("N Main", "Mt Vernon") must also look in the shard of the spelled-out word.
+const EXPAND: Record<string, string[]> = {
+  n: ["north"], s: ["south"], e: ["east"], w: ["west"], mt: ["mount"], st: ["saint"], ft: ["fort"],
+  north: ["n"], south: ["s"], east: ["e"], west: ["w"], mount: ["mt"], saint: ["st"],
+};
+const keyOf = (s: string) => {
+  const k = s.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 2);
+  if (!k) return "";
+  return /\d/.test(k[0]) ? "0" : k.padEnd(2, "_");
+};
+
+export function shardsFor(streetQuery: string): string[] {
+  const words = streetQuery.toLowerCase().replace(/[.,'#]/g, " ").split(/\s+/).filter(Boolean);
+  if (!words.length) return [];
+  const keys = new Set([keyOf(words.join(""))]);
+  for (const alt of EXPAND[words[0]] ?? []) keys.add(keyOf(alt + words.slice(1).join("")));
+  keys.delete("");
+  return [...keys];
 }
 
 export function parseQuery(q: string): { num: string | null; street: string; city: string } {
@@ -28,8 +44,8 @@ export function parseQuery(q: string): { num: string | null; street: string; cit
 
 const numVal = (s: string) => parseInt(s, 10) || 0;
 
-/** Rank street + number matches from one shard. */
-export function search(shard: Street[], q: string, limit = 7): Hit[] {
+/** Rank street + number matches. `near` breaks ties (e.g. "12 Main St" exists in 200 towns): closest first. */
+export function search(shard: Street[], q: string, limit = 7, near?: [number, number]): Hit[] {
   const { num, street, city } = parseQuery(q);
   const sq = normalise(street);
   if (sq.length < 2) return [];
@@ -57,6 +73,7 @@ export function search(shard: Street[], q: string, limit = 7): Hit[] {
       hits.push({ h: { label: `${name}, ${c}`, lon: mid[1], lat: mid[2] }, score: exactName });
     }
   }
-  hits.sort((a, b) => a.score - b.score || a.h.label.length - b.h.label.length);
+  const far = (h: Hit) => (near ? (h.lon - near[0]) ** 2 + ((h.lat - near[1]) * 1.35) ** 2 : 0);
+  hits.sort((a, b) => a.score - b.score || far(a.h) - far(b.h) || a.h.label.length - b.h.label.length);
   return hits.slice(0, limit).map((x) => x.h);
 }

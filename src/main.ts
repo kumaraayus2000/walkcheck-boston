@@ -1,8 +1,8 @@
 import maplibregl, { GeoJSONSource, LngLatBoundsLike } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./style.css";
-import { Graph, Walk, parseGraph, nearestNode, walkFrom, pathTo, WALK_M_PER_MIN } from "./graph";
-import { Street, Hit, search, shardFor, parseQuery } from "./geocode";
+import { Graph, Walk, GridSpec, Tile, parseTile, buildGraph, tilesAround, nearestNode, entryPoints, walkFrom, pathTo, WALK_M_PER_MIN } from "./graph";
+import { Street, Hit, search, shardsFor, parseQuery } from "./geocode";
 import { HoodData, HoodResult, computeHood, describe } from "./hood";
 
 // ------------------------------------------------------------------ config
@@ -16,7 +16,7 @@ const NEEDS: { id: Bucket; label: string; color: string; on: boolean }[] = [
   { id: "coffee", label: "Coffee", color: "#8d5524", on: true },
   { id: "gym", label: "Gym / fitness", color: "#e67700", on: true },
   { id: "park", label: "Park", color: "#5c940d", on: true },
-  { id: "bikeshare", label: "Bluebikes dock", color: "#1098ad", on: false },
+  { id: "bikeshare", label: "Bike share dock", color: "#1098ad", on: false },
   { id: "convenience", label: "Corner store", color: "#0b7285", on: false },
   { id: "food", label: "Restaurants", color: "#c2255c", on: false },
 ];
@@ -31,10 +31,14 @@ const EXAMPLE = [
 ];
 
 // place row from build script: [bucket, name, lon, lat, node, snapMetres, address/info, groupId]
+// (node is a global id in the tile file; we rewrite it to an index in the home's own graph)
 // A park is several rows (access points along its edge) sharing one groupId.
 type Place = [Bucket, string, number, number, number, number, string, number];
+interface TileJson { places: Place[]; vibe: number[] }
 interface Home {
   label: string; lon: number; lat: number;
+  g?: Graph; places?: Place[]; placeIdx?: Map<Place, number>;
+  town?: string | null;
   node?: number; offset?: number; walk?: Walk;
   reach?: Map<Bucket, { p: Place; min: number }[]>;
   hood?: HoodResult;
@@ -43,9 +47,10 @@ interface Home {
 }
 
 // ------------------------------------------------------------------ state
-let graph: Graph;
-let places: Place[] = [];
-let placeIdx = new Map<Place, number>();
+interface Meta { release: string; grid: GridSpec; tiles: number[]; nodes: number; edges: number; places: Record<string, number> }
+let meta: Meta;
+let towns: [string, string][] = [];   // index = town id stored per node in the tiles
+let tileSet = new Set<number>();
 let hood: HoodData | null = null;
 let homes: Home[] = [{ label: "", lon: 0, lat: 0, query: "" }];
 let selected = 0;
@@ -112,7 +117,7 @@ mapReady.then(() => {
   map.on("mouseleave", "places", () => (map.getCanvas().style.cursor = ""));
   map.on("click", "places", (e) => {
     const f = e.features![0];
-    const p = places[f.properties!.i as number];
+    const p = homes[f.properties!.h as number].places![f.properties!.i as number];
     route = { home: selected, place: p };
     popup.setLngLat([p[2], p[3]])
       .setHTML(`<strong>${esc(p[1])}</strong><br>${esc(NEED[p[0]].label)} · ${f.properties!.min}${p[6] ? `<br><span class="muted">${esc(p[6])}</span>` : ""}`)
@@ -122,7 +127,7 @@ mapReady.then(() => {
     (e as any).handled = true;
   });
   map.on("click", (e) => {
-    if ((e as any).handled || !graph) return;
+    if ((e as any).handled || !meta) return;
     if (map.queryRenderedFeatures(e.point, { layers: ["places"] }).length) return;
     const h = homes[selected];
     h.query = "";
@@ -140,18 +145,33 @@ async function gunzipIfNeeded(buf: ArrayBuffer): Promise<ArrayBuffer> {
 }
 
 async function loadData() {
-  const [g, p, meta] = await Promise.all([
-    fetch("/data/graph.bin.gz").then((r) => r.arrayBuffer()).then(gunzipIfNeeded),
-    fetch("/data/places.json").then((r) => r.json()),
+  [meta, towns] = await Promise.all([
     fetch("/data/meta.json").then((r) => r.json()),
+    fetch("/data/towns.json").then((r) => r.json()),
   ]);
+  tileSet = new Set(meta.tiles);
   // optional layer: the core comparison still works if it fails to load
   hood = await fetch("/data/hood.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  graph = parseGraph(g);
-  places = p;
-  placeIdx = new Map(places.map((x, i) => [x, i]));
   $("#meta-rel").textContent = meta.release + ".";
-  $("#meta-net").textContent = `${(meta.edges / 1000).toFixed(0)}k street, sidewalk and path segments.`;
+  $("#meta-net").textContent = `${(meta.edges / 1e6).toFixed(1)} million street, sidewalk and path segments across Massachusetts.`;
+}
+
+// Tiles: walking network (binary), places + neighbourhood points (JSON), walk-level crime (JSON, few tiles)
+interface LoadedTile { tile: Tile; json: TileJson; crime: number[] }
+const tileCache = new Map<number, Promise<LoadedTile | null>>();
+function loadTile(id: number): Promise<LoadedTile | null> {
+  if (!tileSet.has(id)) return Promise.resolve(null); // open water / out of state
+  if (!tileCache.has(id)) {
+    const hasCrime = hood?.crime_tiles.includes(id);
+    const p = Promise.all([
+      fetch(`/data/t/${id}.bin.gz`).then((r) => r.arrayBuffer()).then(gunzipIfNeeded).then(parseTile),
+      fetch(`/data/t/${id}.json`).then((r) => r.json() as Promise<TileJson>),
+      hasCrime ? fetch(`/data/c/${id}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []) : Promise.resolve([]),
+    ]).then(([tile, json, crime]) => ({ tile, json, crime }));
+    p.catch(() => tileCache.delete(id)); // let a later attempt retry after a network blip
+    tileCache.set(id, p);
+  }
+  return tileCache.get(id)!;
 }
 
 function loadShard(key: string): Promise<Street[]> {
@@ -162,18 +182,43 @@ function loadShard(key: string): Promise<Street[]> {
 }
 
 async function geocode(q: string): Promise<Hit[]> {
-  const { street } = parseQuery(q);
-  const key = shardFor(street);
-  if (!key) return [];
-  return search(await loadShard(key), q);
+  const keys = shardsFor(parseQuery(q).street);
+  if (!keys.length) return [];
+  const streets = (await Promise.all(keys.map(loadShard))).flat();
+  const c = map.getCenter();
+  return search(streets, q, 7, [c.lng, c.lat]);
 }
 
 // ------------------------------------------------------------------ analysis
-function analyse(h: Home): string | null {
-  const snap = nearestNode(graph, h.lon, h.lat);
-  if (!snap || snap.dist > 300) return "That spot is outside the area we cover (Boston, Cambridge, Somerville, Brookline).";
-  h.node = snap.node; h.offset = snap.dist;
-  h.walk = walkFrom(graph, snap.node, snap.dist, MAX_MIN * WALK_M_PER_MIN);
+const OUTSIDE = "That spot is outside Massachusetts, or too far from any street or path we know.";
+
+/** Load the tiles around a home, stitch them, and run the walk. Returns an error message or null. */
+async function analyse(h: Home): Promise<string | null> {
+  const ids = tilesAround(meta.grid, h.lon, h.lat, MAX_MIN * WALK_M_PER_MIN + 300);
+  const loaded = (await Promise.all(ids.map(loadTile))).filter((x): x is LoadedTile => !!x);
+  if (!loaded.length) return OUTSIDE;
+  const g = buildGraph(loaded.map((x) => x.tile));
+  const snap = nearestNode(g, h.lon, h.lat);
+  if (!snap || snap.dist > 300 || g.town[snap.node] >= towns.length) return OUTSIDE;
+  h.g = g; h.node = snap.node; h.offset = snap.dist;
+  h.walk = walkFrom(g, entryPoints(g, h.lon, h.lat), 0, MAX_MIN * WALK_M_PER_MIN);
+  const [townName, county] = towns[g.town[snap.node]];
+  h.town = townName;
+
+  // places from all loaded tiles, with node ids rewritten into this graph
+  const places: Place[] = [];
+  const vibe: number[] = [], crime: number[] = [];
+  for (const { json, crime: c } of loaded) {
+    for (const p of json.places) {
+      const n = g.local(p[4]);
+      if (n >= 0) places.push([p[0], p[1], p[2], p[3], n, p[5], p[6], p[7]]);
+    }
+    for (let i = 0; i < json.vibe.length; i += 2) { const n = g.local(json.vibe[i + 1]); if (n >= 0) vibe.push(json.vibe[i], n); }
+    for (let i = 0; i < c.length; i += 2) { const n = g.local(c[i + 1]); if (n >= 0) crime.push(c[i], n); }
+  }
+  h.places = places;
+  h.placeIdx = new Map(places.map((x, i) => [x, i]));
+
   const reach = new Map<Bucket, { p: Place; min: number }[]>();
   for (const n of NEEDS) reach.set(n.id, []);
   const bestByGroup = new Map<number, { p: Place; min: number }>();
@@ -190,21 +235,27 @@ function analyse(h: Home): string | null {
   h.reach = reach;
   if (hood) {
     const parks = reach.get("park")!.filter((x) => x.min <= hood!.radius_m / WALK_M_PER_MIN).length;
-    h.hood = computeHood(hood, h.walk.dist, parks, h.lon, h.lat);
+    h.hood = computeHood(hood, { dist: h.walk.dist, vibe, crime, parks, town: townName, county });
   }
   return null;
 }
 
+const clearHome = (h: Home) => Object.assign(h, { g: undefined, walk: undefined, reach: undefined, hood: undefined, places: undefined, town: undefined });
+
 async function setHome(i: number, label: string, lon: number, lat: number) {
   const h = homes[i];
+  clearHome(h);
   Object.assign(h, { label, lon, lat });
-  const err = analyse(h);
-  if (err) {
-    Object.assign(h, { label: "", walk: undefined, reach: undefined });
-    toast(err);
-  }
+  const my = (h as any).seq = ((h as any).seq ?? 0) + 1;
   selected = i;
   route = null;
+  renderAll();
+  $("#results").setAttribute("aria-busy", "true");
+  let err: string | null;
+  try { err = await analyse(h); } catch (e) { console.error(e); err = "Couldn't load the map data for that area. Check your connection and try again."; }
+  $("#results").removeAttribute("aria-busy");
+  if ((h as any).seq !== my || !homes.includes(h)) return; // a newer choice replaced this one
+  if (err) { clearHome(h); h.label = ""; toast(err); }
   renderAll();
   saveHash();
   if (!err) fitToHome(h);
@@ -262,7 +313,7 @@ function wireInput(row: HTMLElement, i: number) {
   const paint = () => {
     list.innerHTML = hits.length
       ? hits.map((h, k) => `<li role="option" class="${k === active ? "on" : ""}" data-k="${k}">${esc(h.label)}</li>`).join("")
-      : `<li class="none">No match in Boston / Cambridge / Somerville / Brookline. Try the street name only, or click the map.</li>`;
+      : `<li class="none">No Massachusetts address matches. Try the street name only, add the town after a comma, or click the map.</li>`;
     list.hidden = false;
   };
   input.addEventListener("focus", () => { if (selected !== i) { selected = i; renderMapLayers(); markHomeSelection(); } });
@@ -309,6 +360,8 @@ function renderNeeds() {
 function renderResults() {
   const box = $("#results");
   const ready = homes.map((h, i) => ({ h, i })).filter((x) => x.h.reach);
+  const pending = homes.some((h) => h.label && !h.reach);
+  if (!ready.length && pending) { box.innerHTML = `<p class="hint">Loading the streets around that address…</p>`; return; }
   if (!ready.length) {
     box.innerHTML = `<div class="empty">
       <p>Add an apartment above to see its 10-minute walk. Add up to three to compare them side by side.</p>
@@ -396,8 +449,9 @@ const CRIME_ROWS: [string, string, string][] = [
   ["property", "Property", "break-ins, car & bike theft, vandalism"],
 ];
 
-function pctCell(n: number, pct: number, cmp: string, warn = false) {
-  const p = Math.round(pct);
+function pctCell(n: number | string, pct: number | null, cmp: string, warn = false) {
+  if (pct === null) return `<td></td>`;
+  const p = Math.min(99, Math.max(1, Math.round(pct))); // "higher than 100% of homes" can't be true
   const word = p >= 55 ? `higher than ${p}% of ${cmp}` : p <= 45 ? `lower than ${100 - p}% of ${cmp}` : `typical for ${cmp}`;
   const cls = warn ? (p >= 75 ? "hi" : p <= 35 ? "lo" : "") : "";
   return `<td><div class="pc ${cls}"><span class="t">${n}</span>
@@ -405,20 +459,31 @@ function pctCell(n: number, pct: number, cmp: string, warn = false) {
     <span class="muted">${word}</span></div></td>`;
 }
 
-function crimeNote(city: string | null) {
-  if (!hood || !city) return "Outside the four cities we cover";
-  if (city === "Brookline") return "Brookline doesn't publish where incidents happen, so we can't show this";
-  if (!hood.base.crime[city]) return `${city}'s open-data portal was offline at the last refresh (${hood.crime_meta.fetched}). It's retried weekly`;
+function townCrimeNote(h: Home): string {
+  const town = h.hood?.town;
+  if (!hood || !town) return "";
+  const r = hood.town_crime.towns[town];
+  if (!r) return `${town} police didn't report ${hood.town_crime.year} data to the FBI`;
+  if (!r.ok) return `${town} reported only ${r.months} of 12 months for ${hood.town_crime.year}, too incomplete to compare`;
   return "";
+}
+
+function walkCrimeNote(h: Home): string {
+  const town = h.hood?.town;
+  if (!hood || !town) return "";
+  if (town === "Boston") return `Boston's open-data portal was offline at the last refresh (${hood.crime_meta.fetched}); retried weekly`;
+  return `${town} doesn't publish where incidents happen`;
 }
 
 function renderHood(ready: { h: Home; i: number }[]): string {
   if (!hood || !ready.some(({ h }) => h.hood)) return "";
   const R = Math.round(hood.radius_m / WALK_M_PER_MIN);
+  const cols = ready.length + 1;
   let t = `<h2 class="sec">What it's like to live there</h2>
-    <p class="hint">Everything within a ${R}-minute walk, compared with thousands of real homes across Boston, Cambridge, Somerville and Brookline.</p>
+    <p class="hint">Everything within a ${R}-minute walk. Each number is compared with real homes in the same city (or county, for smaller towns), shown under each letter.</p>
     <div class="tablewrap"><table class="hood"><thead><tr><th scope="col"><span class="sr">Measure</span></th>`;
-  ready.forEach(({ i }) => (t += `<th scope="col" style="--c:${HOME_COLORS[i]}"><span class="badge sm">${LETTERS[i]}</span></th>`));
+  ready.forEach(({ h, i }) => (t += `<th scope="col" style="--c:${HOME_COLORS[i]}"><span class="badge sm">${LETTERS[i]}</span>
+    <span class="sub">vs. homes in ${esc(h.hood?.compareWith ?? "")}</span></th>`));
   t += `</tr></thead><tbody><tr class="tags"><th scope="row">In short</th>`;
   ready.forEach(({ h }) => (t += `<td><ul>${h.hood ? describe(h.hood).map((d) => `<li>${esc(d)}</li>`).join("") : ""}</ul></td>`));
   t += `</tr>`;
@@ -427,32 +492,51 @@ function renderHood(ready: { h: Home; i: number }[]): string {
     ready.forEach(({ h }) => (t += h.hood ? pctCell(h.hood.vibe[k].n, h.hood.vibe[k].pct, "homes") : "<td></td>"));
     t += `</tr>`;
   }
-  const since = hood.crime_meta.since, fetched = hood.crime_meta.fetched;
-  t += `<tr class="grp"><th scope="rowgroup" colspan="${ready.length + 1}">Reported crime, last 12 months
-    <span class="sub">city police open data, ${since} to ${fetched}</span></th></tr>`;
-  for (const [k, label, sub] of CRIME_ROWS) {
+
+  // town-wide rates: every town that reported a full year to the FBI
+  const tc = hood.town_crime;
+  t += `<tr class="grp"><th scope="rowgroup" colspan="${cols}">Reported crime, whole town
+    <span class="sub">per 1,000 residents, ${tc.year} · FBI NIBRS · compared with ${tc.towns_with_full_year} Massachusetts towns</span></th></tr>`;
+  CRIME_ROWS.forEach(([k, label, sub], row) => {
     t += `<tr><th scope="row">${label}<span class="sub">${sub}</span></th>`;
     ready.forEach(({ h }) => {
-      const c = h.hood?.crime;
-      t += c ? pctCell(c[k].n, c[k].pct, `${h.hood!.city} homes`, true)
-             : (k === "person" ? `<td rowspan="2" class="na"><span class="muted wrap">${crimeNote(h.hood?.city ?? null)}</span></td>` : "");
+      const r = h.hood?.townCrime;
+      if (r && r.ok) t += pctCell(`${(r as any)[k].toFixed(1)} <small>${esc(h.hood!.town!)}</small>`, (r as any)["pct_" + k], "Mass. towns", true);
+      else if (row === 0) t += `<td rowspan="2" class="na"><span class="muted wrap">${townCrimeNote(h)}</span></td>`;
     });
     t += `</tr>`;
+  });
+
+  // walk-level: only cities that publish incident locations
+  if (ready.some(({ h }) => h.hood?.walkCrime || h.hood?.town === "Boston")) {
+    t += `<tr class="grp"><th scope="rowgroup" colspan="${cols}">Reported crime within a ${R}-minute walk
+      <span class="sub">last 12 months (${hood.crime_meta.since} to ${hood.crime_meta.fetched}) · city police open data</span></th></tr>`;
+    CRIME_ROWS.forEach(([k, label, sub], row) => {
+      t += `<tr><th scope="row">${label}<span class="sub">${sub}</span></th>`;
+      ready.forEach(({ h }) => {
+        const c = h.hood?.walkCrime;
+        if (c) t += pctCell(c[k].n, c[k].pct, `${h.hood!.town} homes`, true);
+        else if (row === 0) t += `<td rowspan="2" class="na"><span class="muted wrap">${walkCrimeNote(h)}</span></td>`;
+      });
+      t += `</tr>`;
+    });
   }
   t += `</tbody></table></div>
-    <p class="hint caveat"><b>How to read crime numbers:</b> these are police <em>reports</em>, not risk. Busy streets and
-    shopping areas get more reports simply because more people pass through, and each city records crime differently,
-    so a home is only compared with homes in the same city. Shoplifting, fraud, drug and traffic reports are left out
-    because they say little about living somewhere. Cambridge locations are block-level; Somerville's are census blocks.</p>`;
+    <p class="hint caveat"><b>How to read crime numbers:</b> these are police <em>reports</em>, not risk. Busy downtowns
+    get more reports because more people pass through than live there, and tourist towns (Nantucket, Provincetown) look high
+    because summer visitors aren't counted as residents. Shoplifting, fraud, drug and traffic offences are left out because
+    they say little about living somewhere. Walk-level data exists only where a city publishes incident locations
+    (Cambridge by block, Somerville by census block).</p>`;
   return t;
 }
 
 function renderMapLayers() {
-  if (!map.getSource("walkshed") || !graph) return;
+  if (!map.getSource("walkshed")) return;
   const h = homes[selected];
+  const graph = h?.g!;
   const shed: GeoJSON.Feature[] = [];
   const pts: GeoJSON.Feature[] = [];
-  if (h?.walk) {
+  if (h?.walk && graph) {
     const lim = limit * WALK_M_PER_MIN, { dist } = h.walk, color = HOME_COLORS[selected];
     for (let u = 0; u < graph.n; u++) {
       const du = dist[u];
@@ -471,7 +555,7 @@ function renderMapLayers() {
       if (!needs.has(b)) continue;
       for (const { p, min } of list) {
         if (min > limit) break;
-        pts.push({ type: "Feature", properties: { i: placeIdx.get(p), c: NEED[b].color, name: p[1], min: fmtMin(min) },
+        pts.push({ type: "Feature", properties: { h: selected, i: h.placeIdx!.get(p), c: NEED[b].color, name: p[1], min: fmtMin(min) },
           geometry: { type: "Point", coordinates: [p[2], p[3]] } });
       }
     }
@@ -501,7 +585,7 @@ function drawRoute() {
   const h = route && homes[route.home];
   if (!route || !h?.walk) { src.setData({ type: "FeatureCollection", features: [] }); return; }
   const p = route.place;
-  const coords = [[h.lon, h.lat], ...pathTo(graph, h.walk, p[4]), ...routeEnd(p)];
+  const coords = [[h.lon, h.lat], ...pathTo(h.g!, h.walk, p[4]), ...routeEnd(p)];
   src.setData({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: coords } });
 }
 
@@ -511,7 +595,7 @@ const routeEnd = (p: Place): [number, number][] => (p[0] === "park" ? [] : [[p[2
 function fitRoute() {
   if (!route) return;
   const h = homes[route.home], p = route.place;
-  const coords = [[h.lon, h.lat], ...pathTo(graph, h.walk!, p[4]), ...routeEnd(p)] as [number, number][];
+  const coords = [[h.lon, h.lat], ...pathTo(h.g!, h.walk!, p[4]), ...routeEnd(p)] as [number, number][];
   const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
   coords.forEach((c) => b.extend(c));
   map.fitBounds(b, { padding: 60, duration: 600, maxZoom: 17 });
@@ -545,7 +629,7 @@ function saveHash() {
   history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname);
 }
 
-function loadHash() {
+async function loadHash() {
   const q = new URLSearchParams(location.hash.slice(1));
   const t = +(q.get("t") ?? 10);
   if ([5, 10, 15].includes(t)) limit = t;
@@ -559,8 +643,9 @@ function loadHash() {
       const [lat, lon, ...rest] = s.split(",");
       return { lat: +lat, lon: +lon, label: decodeURIComponent(rest.join(",")), query: "" };
     }).filter((h) => isFinite(h.lat) && isFinite(h.lon));
-    homes.forEach((h) => { if (analyse(h)) h.label = ""; });
     if (!homes.length) homes = [{ label: "", lon: 0, lat: 0, query: "" }];
+    renderAll();
+    await Promise.all(homes.map(async (h) => { if (await analyse(h).catch(() => OUTSIDE)) { clearHome(h); h.label = ""; } }));
   }
 }
 
@@ -569,7 +654,7 @@ async function runExample() {
   homes = [];
   for (const ex of EXAMPLE) {
     const [hit] = await geocode(ex.q);
-    if (hit) { const h: Home = { label: hit.label, lon: hit.lon, lat: hit.lat, query: "" }; if (!analyse(h)) homes.push(h); }
+    if (hit) { const h: Home = { label: hit.label, lon: hit.lon, lat: hit.lat, query: "" }; if (!(await analyse(h))) homes.push(h); }
   }
   if (!homes.length) homes = [{ label: "", lon: 0, lat: 0, query: "" }];
   selected = 0; route = null;
@@ -605,8 +690,9 @@ $("#limit").addEventListener("click", (e) => {
 renderNeeds();
 // The comparison works without the basemap: render it as soon as our data is in, and add
 // map layers whenever the tiles finish (or never, if the tile server is down).
-loadData().then(() => {
-  loadHash();
+loadData().then(async () => {
+  $("#loading").textContent = "Loading the streets around your apartments…";
+  await loadHash();
   $("#loading").remove();
   renderAll();
   mapReady.then(() => {

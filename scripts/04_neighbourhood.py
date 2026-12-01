@@ -1,187 +1,206 @@
-"""Neighbourhood "vibe" and reported-crime layers, plus the baselines that make them meaningful.
+"""Neighbourhood character + crime for the whole state, with the baselines that make the numbers mean something.
 
-A raw count ("14 bars nearby") means nothing on its own, so every number the app shows is turned
-into a percentile against ~thousands of real homes: we sample Overture addresses, run the same
-10-minute walk from each, and store the distribution. Vibe is compared across the whole area;
-crime is compared only with homes in the same city, because each city records crime differently.
+A raw count ("14 bars nearby") means nothing alone, so every number the app shows is a percentile:
+  vibe        vs. sampled Overture homes in the same TOWN for the ~40 biggest towns, else the same COUNTY
+              (a Cambridge flat vs. Middlesex suburbs would be "top 1%" at everything; Boston vs. the Berkshires likewise)
+  walk crime  vs. sampled homes in the same CITY (only cities that publish incident locations)
+  town crime  FBI NIBRS 2025 offences per 1,000 residents, vs. every Massachusetts town that reported a full year
 
-Inputs:  public/data/graph.bin.gz, public/data/places.json (from 02_build.py),
-         data/raw/place.parquet, data/raw/address.parquet, data/raw/division_area.parquet,
-         data/crime.csv (from 03_crime.py)
-Output:  public/data/hood.json
-Run:     .venv/bin/python scripts/04_neighbourhood.py
+Inputs:  public/data/t/* (02_build.py), data/crime.csv (03_crime.py), data/raw/nibrs/ (FBI CDE, full mode),
+         data/raw/address.parquet (full mode, to sample homes)
+Outputs: public/data/hood.json, public/data/c/<tile>.json (walk-level crime points),
+         data/baseline_homes.json and data/town_crime.json (committed, so --crime-only can run in CI)
+
+Run:  .venv/bin/python scripts/04_neighbourhood.py               full rebuild (~10 min)
+      .venv/bin/python scripts/04_neighbourhood.py --crime-only  refresh walk-level crime only (CI, weekly)
 """
-import csv, gzip, json, math, os, random, re, struct, collections
-import duckdb, numpy as np
-from scipy.sparse import csr_matrix
-from scipy.sparse.csgraph import dijkstra
-from scipy.spatial import cKDTree
-from shapely import wkb
-from shapely.geometry import Point, mapping
+import collections, csv, glob, json, os, random, re, shutil, sys, time
+import numpy as np
+from tilegraph import TileGraph, load_tile_json, ROOT, DATA
 
-ROOT = os.path.join(os.path.dirname(__file__), "..")
-RAW = os.path.join(ROOT, "data", "raw")
-OUT = os.path.join(ROOT, "public", "data")
-RADIUS_M = 800            # 10 minutes at 80 m/min
-SAMPLES_PER_CITY = 1500
-CITIES = ["Boston", "Cambridge", "Somerville", "Brookline"]
+CRIME_ONLY = "--crime-only" in sys.argv
+RADIUS_M = 800                # 10 minutes at 80 m/min
+PER_COUNTY, PER_CITY, PER_TOWN = 600, 900, 400
+BIG_TOWN_SAMPLES = 1500   # towns with at least this many of the 400k sampled addresses get their own baseline
+KINDS = ["person", "property"]
+T0 = time.time()
 random.seed(7)
 
-# ---------------------------------------------------------------- graph
-with gzip.open(os.path.join(OUT, "graph.bin.gz")) as f:
-    buf = f.read()
-n, m = struct.unpack_from("<II", buf, 0)
-p = 8
-lon = np.frombuffer(buf, "<i4", n, p) / 1e6; p += 4 * n
-lat = np.frombuffer(buf, "<i4", n, p) / 1e6; p += 4 * n
-eu = np.frombuffer(buf, "<u4", m, p); p += 4 * m
-ev = np.frombuffer(buf, "<u4", m, p); p += 4 * m
-ew = np.frombuffer(buf, "<u2", m, p) / 10
-G = csr_matrix((np.concatenate([ew, ew]), (np.concatenate([eu, ev]), np.concatenate([ev, eu]))), shape=(n, n))
-MLON = 111320 * math.cos(math.radians(42.35)); MLAT = 111320
-tree = cKDTree(np.column_stack([lon * MLON, lat * MLAT]))
 
-
-def snap(lons, lats, max_d):
-    d, i = tree.query(np.column_stack([np.asarray(lons) * MLON, np.asarray(lats) * MLAT]))
-    return [int(x) if dd <= max_d else -1 for x, dd in zip(i, d)], d
-
-
-c = duckdb.connect()
-c.sql("LOAD spatial; SET geometry_always_xy = true;")
-
-# ---------------------------------------------------------------- city boundaries (Overture divisions)
-city_geom = {}
-for name, g in c.sql(f"""SELECT name, ST_AsWKB(geometry) FROM '{RAW}/division_area.parquet'
-                         WHERE subtype='locality' AND class='land' AND name IN {tuple(CITIES)}""").fetchall():
-    city_geom[name] = wkb.loads(bytes(g))
-assert set(city_geom) == set(CITIES), city_geom.keys()
-
-
-def city_of(x, y):
-    pt = Point(x, y)
-    for k, g in city_geom.items():
-        if g.contains(pt):
-            return k
-    return None
-
-
-# ---------------------------------------------------------------- vibe groups (Overture places)
-VIBE = {
-    "nightlife": {"bar", "pub", "cocktail_bar", "sports_bar", "lounge", "dance_club", "music_venue",
-                  "brewery", "comedy_club", "wine_bar", "beer_bar", "karaoke"},
-    "family": {"elementary_school", "preschool", "day_care_preschool", "child_care_and_day_care",
-               "middle_school", "pediatric_clinic", "childrens_museum"},
-    "students": {"college_university", "campus_building"},
-    "arts": {"museum", "art_gallery", "performing_arts_venue", "theatre_venue", "movie_theater"},
-    "dining": {"restaurant", "casual_eatery", "cafe", "coffee_shop", "bakery"},
-    "shops": {"shopping"},   # top of the hierarchy: any retail
-}
-vibe_rows = []
-for hier, lo, la in c.sql(f"""
-    SELECT taxonomy.hierarchy, ST_X(geometry), ST_Y(geometry) FROM '{RAW}/place.parquet'
-    WHERE coalesce(operating_status, 'open') = 'open' AND confidence >= 0.5 AND name IS NOT NULL
-""").fetchall():
-    h = set(hier or [])
-    for g, cats in VIBE.items():
-        if h & cats:
-            vibe_rows.append((g, lo, la))
-            break
-# playgrounds come from land_use (far more complete than places)
-for lo, la in c.sql(f"""SELECT ST_X(ST_PointOnSurface(geometry)), ST_Y(ST_PointOnSurface(geometry))
-                        FROM '{RAW}/land_use_park.parquet' WHERE class = 'playground'""").fetchall():
-    vibe_rows.append(("family", lo, la))
-nodes, _ = snap([r[1] for r in vibe_rows], [r[2] for r in vibe_rows], 150)
-VG = list(VIBE)
-vibe = [(VG.index(r[0]), nd) for r, nd in zip(vibe_rows, nodes) if nd >= 0]
-print("vibe points:", collections.Counter(VG[g] for g, _ in vibe))
-
-# green space: parks reachable (from 02_build output, grouped by park id)
-places = json.load(open(os.path.join(OUT, "places.json")))
-park_nodes = [(r[7], r[4]) for r in places if r[0] == "park"]
-
-# ---------------------------------------------------------------- crime
-crime_meta = json.load(open(os.path.join(ROOT, "data", "crime_meta.json")))
-crime_rows = list(csv.DictReader(open(os.path.join(ROOT, "data", "crime.csv"))))
-KINDS = ["person", "property"]
-cn, cd = snap([float(r["lon"]) for r in crime_rows], [float(r["lat"]) for r in crime_rows], 200)
-crime = collections.defaultdict(list)  # city -> [(kind, node)]
-for r, nd in zip(crime_rows, cn):
-    if nd >= 0:
-        crime[r["city"]].append((KINDS.index(r["kind"]), nd))
-print("crime points:", {k: len(v) for k, v in crime.items()})
-
-# ---------------------------------------------------------------- baselines from sampled homes
-addr = c.sql(f"""SELECT ST_X(geometry), ST_Y(geometry) FROM '{RAW}/address.parquet'
-                 USING SAMPLE 60000 (reservoir, 7)""").fetchall()
-by_city = collections.defaultdict(list)
-for x, y in addr:
-    k = city_of(x, y)
-    if k:
-        by_city[k].append((x, y))
-vibe_node = collections.defaultdict(list)
-for g, nd in vibe:
-    vibe_node[nd].append(g)
-park_by_node = collections.defaultdict(set)
-for gid, nd in park_nodes:
-    park_by_node[nd].add(gid)
-crime_node = {k: collections.defaultdict(list) for k in crime}
-for k, lst in crime.items():
-    for kind, nd in lst:
-        crime_node[k][nd].append(kind)
-
-samples = collections.defaultdict(list)  # (city, metric) -> values
-for city in CITIES:
-    pts = random.sample(by_city[city], min(SAMPLES_PER_CITY, len(by_city[city])))
-    src, _ = snap([p[0] for p in pts], [p[1] for p in pts], 300)
-    src = [s for s in src if s >= 0]
-    print(f"baseline {city}: {len(src)} homes")
-    for i in range(0, len(src), 150):
-        D = dijkstra(G, directed=False, indices=src[i:i + 150], limit=RADIUS_M)
-        for row in D:
-            reach = np.nonzero(np.isfinite(row))[0]
-            vc = [0] * len(VG); parks = set(); cc = [0, 0]
-            for nd in reach:
-                for g in vibe_node.get(nd, ()):
-                    vc[g] += 1
-                parks |= park_by_node.get(nd, set())
-                if city in crime_node:
-                    for kind in crime_node[city].get(nd, ()):
-                        cc[kind] += 1
-            for g, v in zip(VG, vc):
-                samples[("all", g)].append(v)
-            samples[("all", "parks")].append(len(parks))
-            if city in crime_node:
-                samples[(city, "person")].append(cc[0])
-                samples[(city, "property")].append(cc[1])
+def log(*a):
+    print(f"[{time.time() - T0:5.0f}s]", *a, flush=True)
 
 
 def quantiles(vals):
-    return [float(x) for x in np.percentile(vals, list(range(0, 101, 5)))]
+    return [float(x) for x in np.percentile(vals, list(range(0, 101, 5)))] if len(vals) >= 50 else None
 
 
-base = {"vibe": {g: quantiles(samples[("all", g)]) for g in VG + ["parks"]},
-        "crime": {city: {k: quantiles(samples[(city, k)]) for k in KINDS} for city in crime}}
+tg = TileGraph()
+meta = json.load(open(os.path.join(DATA, "meta.json")))
+towns = json.load(open(os.path.join(DATA, "towns.json")))   # [[name, county], ...] indexed by node town id
+VG = meta["vibe_groups"]
+log("graph:", tg.n, "nodes")
 
-# ---------------------------------------------------------------- write
-def simple(g):
-    return mapping(g.simplify(0.0005))["coordinates"]
+# ---------------------------------------------------------------- walk-level crime points
+crime_meta = json.load(open(os.path.join(ROOT, "data", "crime_meta.json")))
+rows = list(csv.DictReader(open(os.path.join(ROOT, "data", "crime.csv"))))
+ci, _ = tg.snap([float(r["lon"]) for r in rows], [float(r["lat"]) for r in rows], 200)
+crime_at = collections.defaultdict(list)          # node index -> [kind]
+by_tile = collections.defaultdict(list)
+crime_cities = sorted({r["city"] for r in rows})
+for r, i in zip(rows, ci):
+    if i < 0:
+        continue
+    k = KINDS.index(r["kind"])
+    crime_at[int(i)].append(k)
+    g = int(tg.gid[i])
+    by_tile[g >> 20] += [k, g]
+shutil.rmtree(os.path.join(DATA, "c"), ignore_errors=True)
+os.makedirs(os.path.join(DATA, "c"))
+for t, flat in by_tile.items():
+    json.dump(flat, open(os.path.join(DATA, "c", f"{t}.json"), "w"), separators=(",", ":"))
+log("walk-level crime:", {c: sum(1 for r in rows if r["city"] == c) for c in crime_cities}, "in", len(by_tile), "tiles")
 
+town_name = lambda i: towns[i][0] if i < len(towns) else None
+town_county = lambda i: towns[i][1] if i < len(towns) else None
 
-hood = {
+# ---------------------------------------------------------------- sample homes (full mode) or reuse
+homes_path = os.path.join(ROOT, "data", "baseline_homes.json")
+if CRIME_ONLY:
+    homes = json.load(open(homes_path))
+else:
+    import duckdb
+    c = duckdb.connect(); c.sql("LOAD spatial;")
+    pts = c.sql(f"""SELECT ST_X(geometry), ST_Y(geometry) FROM '{ROOT}/data/raw/address.parquet'
+                    WHERE address_levels[1].value = 'MA' USING SAMPLE 400000 (reservoir, 7)""").fetchall()
+    idx, _ = tg.snap([p[0] for p in pts], [p[1] for p in pts], 300)
+    by_county, by_city = collections.defaultdict(list), collections.defaultdict(list)
+    for i in idx:
+        if i < 0:
+            continue
+        t = int(tg.town[i])
+        if t >= len(towns):
+            continue
+        by_county[town_county(t)].append(int(tg.gid[i]))
+        by_city[town_name(t)].append(int(tg.gid[i]))
+    homes = {"county": {k: random.sample(v, min(PER_COUNTY, len(v))) for k, v in by_county.items() if k},
+             # big towns are compared with themselves: Cambridge vs. Middlesex suburbs would be "top 1%" at everything
+             "town": {k: random.sample(v, PER_TOWN) for k, v in by_city.items() if len(v) >= BIG_TOWN_SAMPLES},
+             # every city that has (or may get) walk-level crime data
+             "city": {k: random.sample(by_city[k], min(PER_CITY, len(by_city[k])))
+                      for k in ["Boston", "Cambridge", "Somerville"]}}
+    json.dump(homes, open(homes_path, "w"), separators=(",", ":"))
+    log("sampled homes:", {k: len(v) for k, v in homes["county"].items()})
+
+# ---------------------------------------------------------------- per-node vibe/parks (full mode)
+hood_path = os.path.join(DATA, "hood.json")
+if CRIME_ONLY:
+    hood = json.load(open(hood_path))
+else:
+    vibe_at = collections.defaultdict(list)
+    park_at = collections.defaultdict(set)
+    for t in meta["tiles"]:
+        tj = load_tile_json(t)
+        v = tj["vibe"]
+        if v:
+            ix = tg.index(np.array(v[1::2], dtype=np.int64))
+            for g, i in zip(v[0::2], ix):
+                vibe_at[int(i)].append(g)
+        for p in tj["places"]:
+            if p[0] == "park":
+                park_at[int(tg.index(p[4]))].add(p[7])
+    log("vibe indexed")
+
+    samples = collections.defaultdict(lambda: collections.defaultdict(list))
+    groups = [("county:" + k, v) for k, v in homes["county"].items()] + [("town:" + k, v) for k, v in homes["town"].items()]
+    for county, gids in groups:
+        for i in tg.index(np.array(gids, dtype=np.int64)):
+            counts = [0] * len(VG); parks = set()
+            for u in tg.reach(int(i), RADIUS_M):
+                for g in vibe_at.get(u, ()):
+                    counts[g] += 1
+                parks |= park_at.get(u, set())
+            for g, n in zip(VG, counts):
+                samples[county][g].append(n)
+            samples[county]["parks"].append(len(parks))
+        log("vibe baseline:", county, len(gids))
+    hood = {"base": {"vibe": {k: {g: quantiles(v) for g, v in d.items()} for k, d in samples.items()}}}
+
+# ---------------------------------------------------------------- city walk-crime baselines
+crime_base = {}
+for city in crime_cities:
+    gids = homes["city"].get(city, [])
+    vals = [[], []]
+    for i in tg.index(np.array(gids, dtype=np.int64)):
+        cc = [0, 0]
+        for u in tg.reach(int(i), RADIUS_M):
+            for k in crime_at.get(u, ()):
+                cc[k] += 1
+        vals[0].append(cc[0]); vals[1].append(cc[1])
+    if len(gids) >= 50:
+        crime_base[city] = {k: quantiles(v) for k, v in zip(KINDS, vals)}
+    log("crime baseline:", city, len(gids), "homes")
+
+# ---------------------------------------------------------------- FBI NIBRS town rates (full mode)
+town_path = os.path.join(ROOT, "data", "town_crime.json")
+nibrs_dir = os.path.join(ROOT, "data", "raw", "nibrs")
+if not CRIME_ONLY and os.path.exists(os.path.join(nibrs_dir, "agencies.csv")):
+    import duckdb
+    c = duckdb.connect()
+    for t in ["agencies", "NIBRS_incident", "NIBRS_OFFENSE", "NIBRS_OFFENSE_TYPE", "NIBRS_month"]:
+        c.sql(f"CREATE VIEW {t} AS SELECT * FROM read_csv('{nibrs_dir}/{t}.csv', all_varchar=true)")
+    # same definitions as the walk-level layer: robbery counts as a crime against a person;
+    # shoplifting, fraud, drugs etc. are excluded
+    q = c.sql("""
+        WITH off AS (
+          SELECT i.agency_id,
+                 CASE WHEN (t.crime_against = 'Person' AND o.offense_code <> '09C') OR o.offense_code = '120' THEN 'person'
+                      WHEN o.offense_code IN ('220','23A','23B','23D','23E','23F','23G','23H','240','290','200') THEN 'property'
+                 END AS kind
+          FROM NIBRS_OFFENSE o JOIN NIBRS_incident i USING (incident_id)
+          JOIN NIBRS_OFFENSE_TYPE t USING (offense_code)),
+        months AS (SELECT agency_id, count(DISTINCT month_num) AS nm FROM NIBRS_month GROUP BY 1)
+        SELECT a.pub_agency_name, try_cast(a.population AS INT), coalesce(m.nm, 0),
+               count(*) FILTER (WHERE kind = 'person'), count(*) FILTER (WHERE kind = 'property')
+        FROM agencies a LEFT JOIN months m USING (agency_id) LEFT JOIN off USING (agency_id)
+        WHERE a.agency_type_name = 'City'
+        GROUP BY 1, 2, 3
+    """).fetchall()
+    data_year = c.sql("SELECT max(data_year) FROM agencies").fetchall()[0][0]
+
+    def key(name):
+        n = name.lower().replace("borough", "boro").replace("town of ", "").replace(" town", "")
+        return re.sub(r"[^a-z]", "", n)
+
+    town_keys = {key(t[0]): t[0] for t in towns}
+    rates, unmatched = {}, []
+    for name, pop, nm, person, prop in q:
+        overture = town_keys.get(key(name))
+        if not overture:
+            unmatched.append(name); continue
+        if not pop or pop < 1000:
+            continue
+        ok = nm >= 11                       # incomplete years (e.g. Worcester 2025: 9 months) aren't comparable
+        f = 12 / nm if nm else 0
+        rates[overture] = {"pop": pop, "months": nm, "ok": ok,
+                           "person": round(person * f / pop * 1000, 2), "property": round(prop * f / pop * 1000, 2)}
+    good = [r for r in rates.values() if r["ok"]]
+    for r in rates.values():
+        for k in KINDS:
+            r["pct_" + k] = round(100 * sum(1 for g in good if g[k] < r[k]) / len(good)) if r["ok"] else None
+    json.dump({"year": int(data_year), "source": "FBI Crime Data Explorer, NIBRS incident data for Massachusetts",
+               "towns_with_full_year": len(good), "towns": rates}, open(town_path, "w"), indent=0)
+    log(f"town crime: {len(good)} towns with a full year, {len(rates) - len(good)} incomplete, unmatched {unmatched}")
+town_crime = json.load(open(town_path))
+
+hood.update({
     "radius_m": RADIUS_M,
     "vibe_groups": VG,
-    "vibe": [x for gv in vibe for x in gv],          # flat [group, node, group, node, ...]
     "crime_kinds": KINDS,
-    "crime": {k: [x for kv in v for x in kv] for k, v in crime.items()},
+    "crime_tiles": sorted(by_tile),
     "crime_meta": crime_meta,
-    "base": base,
-    "cities": {k: {"type": g.geom_type, "coordinates": simple(g)} for k, g in city_geom.items()},
-}
-path = os.path.join(OUT, "hood.json")
-json.dump(hood, open(path, "w"), separators=(",", ":"))
-print("hood.json", os.path.getsize(path) // 1024, "KB")
-for k, v in base["vibe"].items():
-    print(f"  {k:10s} median {v[10]:.0f}  p90 {v[18]:.0f}")
-for city, d in base["crime"].items():
-    print(f"  {city}: person median {d['person'][10]:.0f} p90 {d['person'][18]:.0f} | property median {d['property'][10]:.0f} p90 {d['property'][18]:.0f}")
+    "town_crime": town_crime,
+})
+hood["base"]["crime"] = crime_base
+json.dump(hood, open(hood_path, "w"), separators=(",", ":"))
+log("hood.json", os.path.getsize(hood_path) // 1024, "KB")

@@ -3,7 +3,7 @@ incident a lat/lon. Output: data/crime.csv (committed, so a city whose portal is
 
   Boston      Analyze Boston "Crime Incident Reports" (CKAN): exact coordinates per incident
   Cambridge   Socrata xuad-73uj: block-level address ("2200 Massachusetts Ave") -> geocoded with
-              OUR OWN Overture address table (median of that block's house numbers on that street)
+              OUR OWN Overture address index (public/data/addr; median of that block's house numbers)
   Somerville  Socrata aghs-hqvg: 2020 census block GEOID -> block centroid from Census TIGERweb
   Brookline   no location-level open data; the app says "not available" instead of guessing
 
@@ -15,8 +15,7 @@ they mostly measure retail, police activity or paperwork, not risk to someone li
 
 Run: .venv/bin/python scripts/03_crime.py     (needs network; ~1-2 min)
 """
-import csv, datetime as dt, io, json, os, re, sys, time, urllib.parse, urllib.request, collections
-import duckdb
+import csv, datetime as dt, glob, io, json, os, re, sys, time, urllib.parse, urllib.request, collections
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 RAW = os.path.join(ROOT, "data", "raw")
@@ -92,17 +91,17 @@ def cambridge():
     data = json.loads(get(f"https://data.cambridgema.gov/resource/xuad-73uj.json?{q}"))
     print("  cambridge raw", len(data))
     # geocode "2200 Massachusetts Ave, Cambridge, MA" against Overture addresses in Cambridge
-    c = duckdb.connect(); c.sql("LOAD spatial;")
-    addr = c.sql(f"""
-        SELECT upper(street) st, try_cast(regexp_extract(number, '^(\\d+)', 1) AS INT) n,
-               ST_X(geometry) lon, ST_Y(geometry) lat
-        FROM '{RAW}/address.parquet'
-        WHERE upper(address_levels[2].value) = 'CAMBRIDGE' AND number IS NOT NULL
-    """).fetchall()
+    # Our own address index (public/data/addr, built from Overture by 02_build.py), so this also
+    # runs in CI without the raw Overture download.
     by_street = collections.defaultdict(list)
-    for st, n, lon, lat in addr:
-        if n is not None:
-            by_street[norm_street(st)].append((n, lon, lat))
+    for path in glob.glob(os.path.join(ROOT, "public", "data", "addr", "*.json")):
+        for st, city, nums in json.load(open(path)):
+            if city != "Cambridge":
+                continue
+            for num, lon, lat in nums:
+                m = re.match(r"^(\d+)", num)
+                if m:
+                    by_street[norm_street(st)].append((int(m.group(1)), lon, lat))
     n_ok = n_area = 0
     for rec in data:
         kind = classify(rec.get("crime"))

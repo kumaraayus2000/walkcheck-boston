@@ -1,26 +1,38 @@
 // "What it's like to live there": neighbourhood character from Overture places, and reported crime
-// from city police open data. Every count is shown as a percentile against real sampled homes
+// from police open data. Every count is shown as a percentile against real sampled homes
 // (built by scripts/04_neighbourhood.py), because "14 bars" means nothing without a baseline.
 
+type Q = number[]; // quantiles at 0, 5, …, 100
+export interface TownRate { pop: number; months: number; ok: boolean; person: number; property: number; pct_person: number | null; pct_property: number | null }
 export interface HoodData {
   radius_m: number;
   vibe_groups: string[];
-  vibe: number[];                       // flat [group, node, ...]
   crime_kinds: string[];
-  crime: Record<string, number[]>;      // city -> flat [kind, node, ...]
+  crime_tiles: number[];
   crime_meta: { fetched: string; since: string; counts: Record<string, number> };
-  base: { vibe: Record<string, number[]>; crime: Record<string, Record<string, number[]>> };
-  cities: Record<string, { type: "Polygon" | "MultiPolygon"; coordinates: any }>;
+  base: { vibe: Record<string, Record<string, Q | null>>; crime: Record<string, Record<string, Q>> };
+  town_crime: { year: number; source: string; towns_with_full_year: number; towns: Record<string, TownRate> };
+}
+
+export interface HoodInput {
+  dist: Float64Array;   // walk distances from the home (metres)
+  vibe: number[];       // flat [group, node, ...] in the home's graph
+  crime: number[];      // flat [kind, node, ...] walk-level incidents in the home's graph
+  parks: number;        // distinct parks within the radius
+  town: string | null;
+  county: string | null;
 }
 
 export interface HoodResult {
-  city: string | null;
+  town: string | null;
+  compareWith: string;                                   // "Cambridge" or "Berkshire County"
   vibe: Record<string, { n: number; pct: number }>;
-  crime: Record<string, { n: number; pct: number }> | null;
+  walkCrime: Record<string, { n: number; pct: number }> | null;
+  townCrime: TownRate | null;
 }
 
 /** Where `v` falls in a 0,5,…,100 quantile table, as 0–100. */
-export function percentile(v: number, q: number[]): number {
+export function percentile(v: number, q: Q): number {
   const step = 100 / (q.length - 1);
   // ties first: many homes share the same count (often 0), so take the middle of the tied range
   let lo = 0, hi = q.length - 1;
@@ -33,49 +45,36 @@ export function percentile(v: number, q: number[]): number {
   return (hi + t) * step;
 }
 
-function inRing(x: number, y: number, ring: number[][]): boolean {
-  let inside = false;
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const [xi, yi] = ring[i], [xj, yj] = ring[j];
-    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
-  }
-  return inside;
-}
-const inPolygon = (x: number, y: number, poly: number[][][]) =>
-  inRing(x, y, poly[0]) && !poly.slice(1).some((hole) => inRing(x, y, hole));
-
-export function cityOf(d: HoodData, lon: number, lat: number): string | null {
-  for (const [name, g] of Object.entries(d.cities)) {
-    const polys = g.type === "Polygon" ? [g.coordinates] : g.coordinates;
-    if (polys.some((p: number[][][]) => inPolygon(lon, lat, p))) return name;
-  }
-  return null;
-}
-
-export function computeHood(d: HoodData, dist: Float64Array, parksWithin: number, lon: number, lat: number): HoodResult {
+export function computeHood(d: HoodData, x: HoodInput): HoodResult {
   const R = d.radius_m;
-  const counts = new Array(d.vibe_groups.length).fill(0);
-  for (let i = 0; i < d.vibe.length; i += 2) if (dist[d.vibe[i + 1]] <= R) counts[d.vibe[i]]++;
-  const vibe: HoodResult["vibe"] = {};
-  d.vibe_groups.forEach((g, i) => (vibe[g] = { n: counts[i], pct: percentile(counts[i], d.base.vibe[g]) }));
-  vibe.parks = { n: parksWithin, pct: percentile(parksWithin, d.base.vibe.parks) };
+  // big towns are compared with themselves, everywhere else with the county
+  const townBase = x.town ? d.base.vibe["town:" + x.town] : undefined;
+  const base = townBase ?? (x.county ? d.base.vibe["county:" + x.county] : undefined);
+  const compareWith = townBase ? x.town! : x.county ? `${x.county} County` : "Massachusetts";
 
-  const city = cityOf(d, lon, lat);
-  let crime: HoodResult["crime"] = null;
-  const pts = city ? d.crime[city] : undefined;
-  if (city && pts && d.base.crime[city]) {
+  const counts = new Array(d.vibe_groups.length).fill(0);
+  for (let i = 0; i < x.vibe.length; i += 2) if (x.dist[x.vibe[i + 1]] <= R) counts[x.vibe[i]]++;
+  const vibe: HoodResult["vibe"] = {};
+  const pct = (k: string, n: number) => (base && base[k] ? percentile(n, base[k]!) : 50);
+  d.vibe_groups.forEach((g, i) => (vibe[g] = { n: counts[i], pct: pct(g, counts[i]) }));
+  vibe.parks = { n: x.parks, pct: pct("parks", x.parks) };
+
+  let walkCrime: HoodResult["walkCrime"] = null;
+  const cb = x.town ? d.base.crime[x.town] : undefined;
+  if (cb) {
     const cc = new Array(d.crime_kinds.length).fill(0);
-    for (let i = 0; i < pts.length; i += 2) if (dist[pts[i + 1]] <= R) cc[pts[i]]++;
-    crime = {};
-    d.crime_kinds.forEach((k, i) => (crime![k] = { n: cc[i], pct: percentile(cc[i], d.base.crime[city][k]) }));
+    for (let i = 0; i < x.crime.length; i += 2) if (x.dist[x.crime[i + 1]] <= R) cc[x.crime[i]]++;
+    walkCrime = {};
+    d.crime_kinds.forEach((k, i) => (walkCrime![k] = { n: cc[i], pct: percentile(cc[i], cb[k]) }));
   }
-  return { city, vibe, crime };
+  const townCrime = (x.town && d.town_crime.towns[x.town]) || null;
+  return { town: x.town, compareWith, vibe, walkCrime, townCrime };
 }
 
 /** Plain-English one-liners, strongest signals first. Only says something when it's distinctive. */
 export function describe(r: HoodResult): string[] {
   const v = r.vibe, out: [number, string][] = [];
-  const hi = (k: string, t = 80) => v[k] && v[k].pct >= t;
+  const hi = (k: string, t = 80) => v[k] && v[k].pct >= t && v[k].n > 0;
   const lo = (k: string, t = 20) => v[k] && v[k].pct <= t;
   if (hi("nightlife")) out.push([v.nightlife.pct, "Lively at night: expect noise"]);
   else if (lo("nightlife")) out.push([100 - v.nightlife.pct, "Quiet at night"]);

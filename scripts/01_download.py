@@ -6,8 +6,8 @@ using the per-row bbox column so only matching row groups are fetched.
 import os, duckdb
 
 RELEASE = "2026-11-18.0"
-# Boston, Cambridge, Somerville, Brookline + edges of neighbouring towns
-BBOX = dict(xmin=-71.20, xmax=-70.98, ymin=42.28, ymax=42.42)
+# All of Massachusetts (+ a sliver of neighbouring states, so border towns can walk across)
+BBOX = dict(xmin=-73.51, xmax=-69.85, ymin=41.18, ymax=42.89)
 S3 = f"s3://overturemaps-us-west-2/release/{RELEASE}"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "raw")
 os.makedirs(OUT, exist_ok=True)
@@ -36,3 +36,20 @@ grab("base", "land_use", "id, subtype, class, names.primary AS name, geometry", 
 # city boundaries, so each home's crime numbers are compared with homes in the same city
 grab("divisions", "division_area", "id, subtype, class, names.primary AS name, region, country, geometry",
      "AND country = 'US' AND subtype IN ('locality','county','neighborhood','macrohood')")
+
+# FBI Crime Data Explorer: NIBRS incident data for Massachusetts (town-level crime rates).
+# The download page hands out a short-lived signed S3 URL from this endpoint.
+import io, json as _json, urllib.request, zipfile
+NIBRS_YEAR = 2025
+nibrs = os.path.join(OUT, "nibrs")
+if os.path.exists(os.path.join(nibrs, "agencies.csv")):
+    print("skip", nibrs)
+else:
+    key = f"nibrs/incident/{NIBRS_YEAR}/MA-{NIBRS_YEAR}.zip"
+    signed = _json.load(urllib.request.urlopen(f"https://cde.ucr.cjis.gov/LATEST/s3/signedurl?key={key}", timeout=60))[key]
+    print("downloading FBI NIBRS", NIBRS_YEAR, "...", flush=True)
+    data = urllib.request.urlopen(signed, timeout=600).read()
+    os.makedirs(nibrs, exist_ok=True)
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        z.extractall(nibrs)   # CSVs only; read with DuckDB, nothing executed
+    print(" files:", len(os.listdir(nibrs)))

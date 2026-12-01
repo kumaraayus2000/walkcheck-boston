@@ -17,17 +17,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install duckdb==2.0.1 shapely numpy scipy
-      - name: Overture slices (needed to geocode Cambridge and for baselines)
-        run: python scripts/01_download.py
-      - name: Crime records
+      - run: pip install numpy scipy
+      # works entirely from what's committed: the walking-network tiles and address index in public/data,
+      # plus the sampled baseline homes in data/ (no Overture download needed)
+      - name: Crime records (Boston, Cambridge, Somerville portals)
         run: python scripts/03_crime.py
-      - name: Neighbourhood layer
-        run: python scripts/04_neighbourhood.py
+      - name: Walk-level crime layer + city baselines
+        run: cd scripts && python 04_neighbourhood.py --crime-only
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/crime.csv data/crime_meta.json public/data/hood.json
+          git add data/crime.csv data/crime_meta.json public/data/hood.json public/data/c
           git diff --cached --quiet || git commit -m "Refresh crime data ($(date -u +%F))"
           git push
