@@ -1,0 +1,5 @@
+node_modules
+dist
+.venv
+data/raw
+.DS_Store

@@ -1,0 +1,53 @@
+{
+ "release": "2026-11-18.0",
+ "nodes": 198889,
+ "edges": 278028,
+ "places": {
+  "bikeshare": 394,
+  "bus": 2813,
+  "coffee": 857,
+  "convenience": 376,
+  "food": 5149,
+  "grocery": 381,
+  "gym": 664,
+  "laundry": 188,
+  "pharmacy": 210,
+  "transit": 140,
+  "park": 526
+ },
+ "addresses": 242567,
+ "shards": [
+  "0",
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "m",
+  "n",
+  "o",
+  "p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "u",
+  "v",
+  "w",
+  "y",
+  "z"
+ ],
+ "bbox": [
+  -71.2,
+  42.28,
+  -70.98,
+  42.42
+ ]
+}

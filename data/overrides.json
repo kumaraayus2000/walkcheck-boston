@@ -1,0 +1,4 @@
+{
+  "_why": "Hand-checked Overture places that are mislabelled or mislocated. Kept tiny on purpose; the build rules do the real work.",
+  "drop_names": ["WHOOP", "Stodder Neck Dog Park Hingham Ma"]
+}

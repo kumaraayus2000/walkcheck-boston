@@ -1,0 +1,538 @@
+import maplibregl, { GeoJSONSource, LngLatBoundsLike } from "maplibre-gl";
+import "maplibre-gl/dist/maplibre-gl.css";
+import "./style.css";
+import { Graph, Walk, parseGraph, nearestNode, walkFrom, pathTo, WALK_M_PER_MIN } from "./graph";
+import { Street, Hit, search, shardFor, parseQuery } from "./geocode";
+
+// ------------------------------------------------------------------ config
+type Bucket = "grocery" | "pharmacy" | "laundry" | "transit" | "bus" | "bikeshare" | "coffee" | "gym" | "park" | "convenience" | "food";
+const NEEDS: { id: Bucket; label: string; color: string; on: boolean }[] = [
+  { id: "grocery", label: "Grocery store", color: "#2f9e44", on: true },
+  { id: "pharmacy", label: "Pharmacy", color: "#e03131", on: true },
+  { id: "transit", label: "T / train station", color: "#7048e8", on: true },
+  { id: "bus", label: "Bus stop", color: "#9c36b5", on: false },
+  { id: "laundry", label: "Laundromat", color: "#1c7ed6", on: true },
+  { id: "coffee", label: "Coffee", color: "#8d5524", on: true },
+  { id: "gym", label: "Gym / fitness", color: "#e67700", on: true },
+  { id: "park", label: "Park", color: "#5c940d", on: true },
+  { id: "bikeshare", label: "Bluebikes dock", color: "#1098ad", on: false },
+  { id: "convenience", label: "Corner store", color: "#0b7285", on: false },
+  { id: "food", label: "Restaurants", color: "#c2255c", on: false },
+];
+const NEED = Object.fromEntries(NEEDS.map((n) => [n.id, n])) as Record<Bucket, (typeof NEEDS)[number]>;
+const HOME_COLORS = ["#155eef", "#e8590c", "#0f9d74"];
+const LETTERS = ["A", "B", "C"];
+const MAX_MIN = 25; // search radius; anything farther shows as "25+ min"
+const EXAMPLE = [
+  { label: "Example: Fenway", q: "75 Peterborough St" },
+  { label: "Example: Inman Square", q: "7 Springfield St, Cambridge" },
+  { label: "Example: Savin Hill", q: "49 Savin Hill Ave" },
+];
+
+// place row from build script: [bucket, name, lon, lat, node, snapMetres, address/info, groupId]
+// A park is several rows (access points along its edge) sharing one groupId.
+type Place = [Bucket, string, number, number, number, number, string, number];
+interface Home {
+  label: string; lon: number; lat: number;
+  node?: number; offset?: number; walk?: Walk;
+  reach?: Map<Bucket, { p: Place; min: number }[]>;
+  marker?: maplibregl.Marker;
+  query: string;
+}
+
+// ------------------------------------------------------------------ state
+let graph: Graph;
+let places: Place[] = [];
+let placeIdx = new Map<Place, number>();
+let homes: Home[] = [{ label: "", lon: 0, lat: 0, query: "" }];
+let selected = 0;
+let limit = 10;
+const needs = new Set<Bucket>(NEEDS.filter((n) => n.on).map((n) => n.id));
+let route: { home: number; place: Place } | null = null;
+const shards = new Map<string, Promise<Street[]>>();
+
+const $ = <T extends HTMLElement>(s: string) => document.querySelector(s) as T;
+const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const fmtMin = (m: number) => (m > MAX_MIN ? `${MAX_MIN}+ min` : `${Math.max(1, Math.ceil(m))} min`);
+
+// ------------------------------------------------------------------ map
+const map = new maplibregl.Map({
+  container: "map",
+  style: "https://tiles.openfreemap.org/styles/positron",
+  center: [-71.085, 42.345],
+  zoom: 12.3,
+  attributionControl: { compact: true, customAttribution: '<a href="https://overturemaps.org">Overture Maps</a>' },
+});
+map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+const mapReady = new Promise<void>((r) => map.on("load", () => r()));
+
+mapReady.then(() => {
+  const empty = { type: "FeatureCollection", features: [] } as GeoJSON.FeatureCollection;
+  map.addSource("walkshed", { type: "geojson", data: empty });
+  map.addSource("route", { type: "geojson", data: empty });
+  map.addSource("places", { type: "geojson", data: empty });
+  map.addLayer({
+    id: "walkshed", type: "line", source: "walkshed",
+    layout: { "line-cap": "round", "line-join": "round" },
+    paint: {
+      "line-color": ["get", "c"],
+      "line-width": ["interpolate", ["linear"], ["zoom"], 12, 1.5, 16, 4],
+      "line-opacity": ["interpolate", ["linear"], ["get", "f"], 0, 0.85, 1, 0.2],
+    },
+  });
+  map.addLayer({
+    id: "route-casing", type: "line", source: "route",
+    layout: { "line-cap": "round", "line-join": "round" },
+    paint: { "line-color": "#fff", "line-width": 8 },
+  });
+  map.addLayer({
+    id: "route", type: "line", source: "route",
+    layout: { "line-cap": "round", "line-join": "round" },
+    paint: { "line-color": "#111", "line-width": 4, "line-dasharray": [1, 1.4] },
+  });
+  map.addLayer({
+    id: "places", type: "circle", source: "places",
+    paint: {
+      "circle-color": ["get", "c"],
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 12, 3.5, 16, 7],
+      "circle-stroke-color": "#fff", "circle-stroke-width": 1.5,
+    },
+  });
+  map.addLayer({
+    id: "places-label", type: "symbol", source: "places", minzoom: 15,
+    layout: { "text-field": ["get", "name"], "text-size": 11, "text-offset": [0, 1.1], "text-anchor": "top", "text-font": ["Noto Sans Regular"] },
+    paint: { "text-color": "#333", "text-halo-color": "#fff", "text-halo-width": 1.5 },
+  });
+
+  const popup = new maplibregl.Popup({ closeButton: false, offset: 8 });
+  map.on("mouseenter", "places", () => (map.getCanvas().style.cursor = "pointer"));
+  map.on("mouseleave", "places", () => (map.getCanvas().style.cursor = ""));
+  map.on("click", "places", (e) => {
+    const f = e.features![0];
+    const p = places[f.properties!.i as number];
+    route = { home: selected, place: p };
+    popup.setLngLat([p[2], p[3]])
+      .setHTML(`<strong>${esc(p[1])}</strong><br>${esc(NEED[p[0]].label)} · ${f.properties!.min}${p[6] ? `<br><span class="muted">${esc(p[6])}</span>` : ""}`)
+      .addTo(map);
+    drawRoute();
+    e.originalEvent.stopPropagation();
+    (e as any).handled = true;
+  });
+  map.on("click", (e) => {
+    if ((e as any).handled || !graph) return;
+    if (map.queryRenderedFeatures(e.point, { layers: ["places"] }).length) return;
+    const h = homes[selected];
+    h.query = "";
+    setHome(selected, `Dropped pin (${e.lngLat.lat.toFixed(4)}, ${e.lngLat.lng.toFixed(4)})`, e.lngLat.lng, e.lngLat.lat);
+  });
+});
+
+// ------------------------------------------------------------------ data
+async function loadData() {
+  const [g, p, meta] = await Promise.all([
+    fetch("/data/graph.bin").then((r) => r.arrayBuffer()),
+    fetch("/data/places.json").then((r) => r.json()),
+    fetch("/data/meta.json").then((r) => r.json()),
+  ]);
+  graph = parseGraph(g);
+  places = p;
+  placeIdx = new Map(places.map((x, i) => [x, i]));
+  $("#meta-rel").textContent = meta.release + ".";
+  $("#meta-net").textContent = `${(meta.edges / 1000).toFixed(0)}k street, sidewalk and path segments.`;
+}
+
+function loadShard(key: string): Promise<Street[]> {
+  if (!shards.has(key)) {
+    shards.set(key, fetch(`/data/addr/${key}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []));
+  }
+  return shards.get(key)!;
+}
+
+async function geocode(q: string): Promise<Hit[]> {
+  const { street } = parseQuery(q);
+  const key = shardFor(street);
+  if (!key) return [];
+  return search(await loadShard(key), q);
+}
+
+// ------------------------------------------------------------------ analysis
+function analyse(h: Home): string | null {
+  const snap = nearestNode(graph, h.lon, h.lat);
+  if (!snap || snap.dist > 300) return "That spot is outside the area we cover (Boston, Cambridge, Somerville, Brookline).";
+  h.node = snap.node; h.offset = snap.dist;
+  h.walk = walkFrom(graph, snap.node, snap.dist, MAX_MIN * WALK_M_PER_MIN);
+  const reach = new Map<Bucket, { p: Place; min: number }[]>();
+  for (const n of NEEDS) reach.set(n.id, []);
+  const bestByGroup = new Map<number, { p: Place; min: number }>();
+  for (const p of places) {
+    const d = h.walk.dist[p[4]];
+    if (!isFinite(d)) continue;
+    const min = (d + p[5]) / WALK_M_PER_MIN;
+    if (min > MAX_MIN) continue;
+    const cur = bestByGroup.get(p[7]);
+    if (!cur || min < cur.min) bestByGroup.set(p[7], { p, min });
+  }
+  for (const x of bestByGroup.values()) reach.get(x.p[0])!.push(x);
+  for (const list of reach.values()) list.sort((a, b) => a.min - b.min);
+  h.reach = reach;
+  return null;
+}
+
+async function setHome(i: number, label: string, lon: number, lat: number) {
+  const h = homes[i];
+  Object.assign(h, { label, lon, lat });
+  const err = analyse(h);
+  if (err) {
+    Object.assign(h, { label: "", walk: undefined, reach: undefined });
+    toast(err);
+  }
+  selected = i;
+  route = null;
+  renderAll();
+  saveHash();
+  if (!err) fitToHome(h);
+}
+
+function fitToHome(h: Home) {
+  const r = (limit * WALK_M_PER_MIN) / 111320;
+  const b: LngLatBoundsLike = [[h.lon - r * 1.4, h.lat - r], [h.lon + r * 1.4, h.lat + r]];
+  map.fitBounds(b, { padding: 30, duration: 600, maxZoom: 16 });
+}
+
+// ------------------------------------------------------------------ rendering
+function renderHomes() {
+  const box = $("#homes");
+  box.innerHTML = "";
+  homes.forEach((h, i) => {
+    const row = document.createElement("div");
+    row.className = "home" + (i === selected ? " sel" : "");
+    row.style.setProperty("--c", HOME_COLORS[i]);
+    row.innerHTML = `
+      <button type="button" class="badge" title="Show apartment ${LETTERS[i]} on the map" aria-label="Select apartment ${LETTERS[i]}">${LETTERS[i]}</button>
+      <div class="field">
+        <input type="search" autocomplete="off" spellcheck="false" placeholder="Apartment address, e.g. 75 Peterborough St"
+          aria-label="Address of apartment ${LETTERS[i]}" value="${esc(h.label || h.query)}" />
+        <ul class="sugg" role="listbox" hidden></ul>
+      </div>
+      ${homes.length > 1 ? `<button type="button" class="x" aria-label="Remove apartment ${LETTERS[i]}" title="Remove">×</button>` : ""}`;
+    box.appendChild(row);
+    wireInput(row, i);
+    row.querySelector(".badge")!.addEventListener("click", () => { selected = i; route = null; renderAll(); if (h.walk) fitToHome(h); });
+    row.querySelector(".x")?.addEventListener("click", () => {
+      h.marker?.remove();
+      homes.splice(i, 1);
+      homes.forEach((hh) => hh.marker?.remove());
+      homes.forEach((hh) => (hh.marker = undefined));
+      selected = Math.min(selected, homes.length - 1);
+      route = null;
+      renderAll(); saveHash();
+    });
+  });
+  ($("#add-home") as HTMLButtonElement).hidden = homes.length >= 3;
+}
+
+function wireInput(row: HTMLElement, i: number) {
+  const input = row.querySelector("input")!;
+  const list = row.querySelector(".sugg") as HTMLUListElement;
+  let hits: Hit[] = [], active = -1, timer = 0, seq = 0;
+  const close = () => { list.hidden = true; active = -1; };
+  const choose = (hit: Hit) => {
+    close();
+    homes[i].query = "";
+    input.value = hit.label;
+    setHome(i, hit.label, hit.lon, hit.lat);
+  };
+  const paint = () => {
+    list.innerHTML = hits.length
+      ? hits.map((h, k) => `<li role="option" class="${k === active ? "on" : ""}" data-k="${k}">${esc(h.label)}</li>`).join("")
+      : `<li class="none">No match in Boston / Cambridge / Somerville / Brookline. Try the street name only, or click the map.</li>`;
+    list.hidden = false;
+  };
+  input.addEventListener("focus", () => { if (selected !== i) { selected = i; renderMapLayers(); markHomeSelection(); } });
+  input.addEventListener("input", () => {
+    homes[i].query = input.value;
+    clearTimeout(timer);
+    const q = input.value.trim();
+    if (parseQuery(q).street.length < 2) { close(); return; }
+    const my = ++seq;
+    timer = window.setTimeout(async () => {
+      const res = await geocode(q);
+      if (my !== seq) return;
+      hits = res; active = hits.length ? 0 : -1; paint();
+    }, 120);
+  });
+  input.addEventListener("keydown", (e) => {
+    if (list.hidden) return;
+    if (e.key === "ArrowDown") { active = Math.min(hits.length - 1, active + 1); paint(); e.preventDefault(); }
+    else if (e.key === "ArrowUp") { active = Math.max(0, active - 1); paint(); e.preventDefault(); }
+    else if (e.key === "Enter" && hits[active]) { choose(hits[active]); e.preventDefault(); }
+    else if (e.key === "Escape") close();
+  });
+  input.addEventListener("blur", () => setTimeout(close, 150));
+  list.addEventListener("mousedown", (e) => {
+    const li = (e.target as HTMLElement).closest("li[data-k]") as HTMLElement | null;
+    if (li) { e.preventDefault(); choose(hits[+li.dataset.k!]); }
+  });
+}
+
+function markHomeSelection() {
+  document.querySelectorAll("#homes .home").forEach((el, i) => el.classList.toggle("sel", i === selected));
+  document.querySelectorAll("#results th[data-h]").forEach((el) => el.classList.toggle("sel", +(el as HTMLElement).dataset.h! === selected));
+}
+
+function renderNeeds() {
+  $("#needs").innerHTML = NEEDS.map((n) =>
+    `<button type="button" class="chip ${needs.has(n.id) ? "on" : ""}" data-id="${n.id}" aria-pressed="${needs.has(n.id)}" style="--c:${n.color}"><i></i>${n.label}</button>`).join("");
+  document.querySelectorAll("#limit button").forEach((b) => {
+    const on = +(b as HTMLElement).dataset.min! === limit;
+    b.classList.toggle("on", on); b.setAttribute("aria-checked", String(on)); b.setAttribute("role", "radio");
+  });
+}
+
+function renderResults() {
+  const box = $("#results");
+  const ready = homes.map((h, i) => ({ h, i })).filter((x) => x.h.reach);
+  if (!ready.length) {
+    box.innerHTML = `<div class="empty">
+      <p>Add an apartment above to see its 10-minute walk. Add up to three to compare them side by side.</p>
+      <button type="button" class="primary" id="example">Try it with three example addresses</button></div>`;
+    $("#example").addEventListener("click", runExample);
+    return;
+  }
+  const rows = NEEDS.filter((n) => needs.has(n.id));
+  const nearest = (h: Home, b: Bucket) => h.reach!.get(b)![0];
+  const within = (h: Home, b: Bucket) => h.reach!.get(b)!.filter((x) => x.min <= limit).length;
+  const essentials = rows.filter((r) => r.id !== "food");
+  const scores = ready.map(({ h }) => essentials.filter((r) => (nearest(h, r.id)?.min ?? Infinity) <= limit).length);
+  const best = Math.max(...scores);
+
+  let verdict = "";
+  if (ready.length > 1 && essentials.length) {
+    const winners = ready.filter((_, k) => scores[k] === best).map((x) => LETTERS[x.i]);
+    verdict = winners.length === ready.length
+      ? `All ${ready.length} cover the same number of your needs within ${limit} min. Compare the times below.`
+      : `<b>${winners.join(" & ")}</b> ${winners.length > 1 ? "cover" : "covers"} the most of what you need within ${limit} minutes.`;
+  }
+
+  let html = verdict ? `<p class="verdict">${verdict}</p>` : "";
+  html += `<div class="tablewrap"><table><thead><tr><th scope="col"><span class="sr">Need</span></th>`;
+  ready.forEach(({ i }, k) => {
+    html += `<th scope="col" data-h="${i}" class="${i === selected ? "sel" : ""}" style="--c:${HOME_COLORS[i]}">
+      <button type="button" class="hbtn" data-h="${i}"><span class="badge sm">${LETTERS[i]}</span>
+      ${essentials.length ? `<span class="score">${scores[k]}/${essentials.length}</span><span class="muted">within ${limit} min</span>` : ""}</button></th>`;
+  });
+  html += `</tr></thead><tbody>`;
+  for (const r of rows) {
+    const mins = ready.map(({ h }) => nearest(h, r.id)?.min ?? Infinity);
+    const bestMin = Math.min(...mins);
+    html += `<tr><th scope="row"><i class="dot" style="--c:${r.color}"></i>${r.label}</th>`;
+    ready.forEach(({ h, i }, k) => {
+      const n = nearest(h, r.id);
+      const cnt = within(h, r.id);
+      if (!n) { html += `<td class="miss"><span class="t">${MAX_MIN}+ min</span><span class="muted">none nearby</span></td>`; return; }
+      const ok = n.min <= limit;
+      const isBest = ready.length > 1 && isFinite(bestMin) && Math.ceil(mins[k]) === Math.ceil(bestMin);
+      const isRoute = route && route.home === i && route.place === n.p;
+      html += `<td class="${ok ? "ok" : "far"}${isBest ? " best" : ""}${isRoute ? " routed" : ""}">
+        <button type="button" class="cell" data-h="${i}" data-b="${r.id}" title="Show the walk to ${esc(n.p[1])}">
+          <span class="t">${r.id === "food" ? `${cnt}` : fmtMin(n.min)}</span>
+          <span class="muted">${r.id === "food" ? `within ${limit} min` : esc(n.p[1])}</span>
+          ${r.id !== "food" && cnt > 1 ? `<span class="more">+${cnt - 1} more within ${limit} min</span>` : ""}
+        </button></td>`;
+    });
+    html += `</tr>`;
+  }
+  html += `</tbody></table></div>
+    <p class="hint">Click any time to draw the walking route. Green = within ${limit} min. Coloured lines on the map are every street you can reach from <b style="color:${HOME_COLORS[selected]}">${LETTERS[selected]}</b> in ${limit} minutes.</p>
+    <div class="share"><button type="button" class="ghost" id="copy">Copy link to this comparison</button></div>`;
+  box.innerHTML = html;
+
+  box.querySelectorAll<HTMLButtonElement>("button.cell").forEach((b) => b.addEventListener("click", () => {
+    const i = +b.dataset.h!, bucket = b.dataset.b as Bucket;
+    selected = i;
+    const n = nearest(homes[i], bucket);
+    route = n ? { home: i, place: n.p } : null;
+    renderAll();
+    if (route) fitRoute();
+  }));
+  box.querySelectorAll<HTMLButtonElement>("button.hbtn").forEach((b) => b.addEventListener("click", () => {
+    selected = +b.dataset.h!; route = null; renderAll(); fitToHome(homes[selected]);
+  }));
+  $("#copy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(location.href); toast("Link copied. Anyone with it sees this same comparison."); }
+    catch { toast("Copy the address bar to share this comparison."); }
+  });
+}
+
+function renderMapLayers() {
+  if (!map.getSource("walkshed") || !graph) return;
+  const h = homes[selected];
+  const shed: GeoJSON.Feature[] = [];
+  const pts: GeoJSON.Feature[] = [];
+  if (h?.walk) {
+    const lim = limit * WALK_M_PER_MIN, { dist } = h.walk, color = HOME_COLORS[selected];
+    for (let u = 0; u < graph.n; u++) {
+      const du = dist[u];
+      if (!(du <= lim)) continue;
+      for (let k = graph.off[u]; k < graph.off[u + 1]; k++) {
+        const v = graph.to[k];
+        if (v < u && dist[v] <= lim) continue; // draw each undirected edge once
+        const dv = dist[v];
+        if (dv <= lim || du + graph.w[k] <= lim + 40) {
+          shed.push({ type: "Feature", properties: { f: Math.max(du, Math.min(dv, lim)) / lim, c: color },
+            geometry: { type: "LineString", coordinates: [[graph.lon[u], graph.lat[u]], [graph.lon[v], graph.lat[v]]] } });
+        }
+      }
+    }
+    for (const [b, list] of h.reach!) {
+      if (!needs.has(b)) continue;
+      for (const { p, min } of list) {
+        if (min > limit) break;
+        pts.push({ type: "Feature", properties: { i: placeIdx.get(p), c: NEED[b].color, name: p[1], min: fmtMin(min) },
+          geometry: { type: "Point", coordinates: [p[2], p[3]] } });
+      }
+    }
+  }
+  (map.getSource("walkshed") as GeoJSONSource).setData({ type: "FeatureCollection", features: shed });
+  (map.getSource("places") as GeoJSONSource).setData({ type: "FeatureCollection", features: pts });
+  drawRoute();
+
+  homes.forEach((hh, i) => {
+    if (!hh.walk) { hh.marker?.remove(); hh.marker = undefined; return; }
+    if (!hh.marker) {
+      const el = document.createElement("div");
+      el.className = "pin";
+      el.innerHTML = `<span>${LETTERS[i]}</span>`;
+      el.style.setProperty("--c", HOME_COLORS[i]);
+      el.addEventListener("click", (e) => { e.stopPropagation(); selected = i; route = null; renderAll(); });
+      hh.marker = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([hh.lon, hh.lat]).addTo(map);
+    }
+    hh.marker.setLngLat([hh.lon, hh.lat]);
+    hh.marker.getElement().classList.toggle("sel", i === selected);
+  });
+}
+
+function drawRoute() {
+  const src = map.getSource("route") as GeoJSONSource | undefined;
+  if (!src) return;
+  const h = route && homes[route.home];
+  if (!route || !h?.walk) { src.setData({ type: "FeatureCollection", features: [] }); return; }
+  const p = route.place;
+  const coords = [[h.lon, h.lat], ...pathTo(graph, h.walk, p[4]), ...routeEnd(p)];
+  src.setData({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: coords } });
+}
+
+// parks are reached at their edge (the access node); everything else at the place itself
+const routeEnd = (p: Place): [number, number][] => (p[0] === "park" ? [] : [[p[2], p[3]]]);
+
+function fitRoute() {
+  if (!route) return;
+  const h = homes[route.home], p = route.place;
+  const coords = [[h.lon, h.lat], ...pathTo(graph, h.walk!, p[4]), ...routeEnd(p)] as [number, number][];
+  const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
+  coords.forEach((c) => b.extend(c));
+  map.fitBounds(b, { padding: 60, duration: 600, maxZoom: 17 });
+}
+
+function renderAll() {
+  renderHomes();
+  renderNeeds();
+  renderResults();
+  renderMapLayers();
+}
+
+let toastTimer = 0;
+function toast(msg: string) {
+  let el = document.getElementById("toast");
+  if (!el) { el = document.createElement("div"); el.id = "toast"; el.setAttribute("role", "status"); document.body.appendChild(el); }
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(() => el!.classList.remove("show"), 3500);
+}
+
+// ------------------------------------------------------------------ URL state
+function saveHash() {
+  const hs = homes.filter((h) => h.walk).map((h) => `${h.lat.toFixed(5)},${h.lon.toFixed(5)},${encodeURIComponent(h.label)}`);
+  const parts = [];
+  if (hs.length) parts.push("h=" + hs.join("~"));
+  if (limit !== 10) parts.push("t=" + limit);
+  const defaults = NEEDS.filter((n) => n.on).map((n) => n.id).join(",");
+  const cur = NEEDS.filter((n) => needs.has(n.id)).map((n) => n.id).join(",");
+  if (cur !== defaults) parts.push("n=" + cur);
+  history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname);
+}
+
+function loadHash() {
+  const q = new URLSearchParams(location.hash.slice(1));
+  const t = +(q.get("t") ?? 10);
+  if ([5, 10, 15].includes(t)) limit = t;
+  if (q.has("n")) {
+    needs.clear();
+    q.get("n")!.split(",").forEach((id) => { if (id in NEED) needs.add(id as Bucket); });
+  }
+  const hs = (q.get("h") ?? "").split("~").filter(Boolean).slice(0, 3);
+  if (hs.length) {
+    homes = hs.map((s) => {
+      const [lat, lon, ...rest] = s.split(",");
+      return { lat: +lat, lon: +lon, label: decodeURIComponent(rest.join(",")), query: "" };
+    }).filter((h) => isFinite(h.lat) && isFinite(h.lon));
+    homes.forEach((h) => { if (analyse(h)) h.label = ""; });
+    if (!homes.length) homes = [{ label: "", lon: 0, lat: 0, query: "" }];
+  }
+}
+
+async function runExample() {
+  homes.forEach((h) => h.marker?.remove());
+  homes = [];
+  for (const ex of EXAMPLE) {
+    const [hit] = await geocode(ex.q);
+    if (hit) { const h: Home = { label: hit.label, lon: hit.lon, lat: hit.lat, query: "" }; if (!analyse(h)) homes.push(h); }
+  }
+  if (!homes.length) homes = [{ label: "", lon: 0, lat: 0, query: "" }];
+  selected = 0; route = null;
+  renderAll(); saveHash();
+  const b = new maplibregl.LngLatBounds();
+  homes.forEach((h) => h.walk && b.extend([h.lon, h.lat]));
+  if (!b.isEmpty()) map.fitBounds(b, { padding: 80, duration: 600, maxZoom: 15 });
+}
+
+// ------------------------------------------------------------------ wiring
+$("#add-home").addEventListener("click", () => {
+  if (homes.length >= 3) return;
+  homes.push({ label: "", lon: 0, lat: 0, query: "" });
+  selected = homes.length - 1;
+  renderAll();
+  (document.querySelectorAll("#homes input")[selected] as HTMLInputElement)?.focus();
+});
+$("#needs").addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest("button.chip") as HTMLElement | null;
+  if (!b) return;
+  const id = b.dataset.id as Bucket;
+  needs.has(id) ? needs.delete(id) : needs.add(id);
+  renderNeeds(); renderResults(); renderMapLayers(); saveHash();
+});
+$("#limit").addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest("button") as HTMLElement | null;
+  if (!b) return;
+  limit = +b.dataset.min!;
+  renderNeeds(); renderResults(); renderMapLayers(); saveHash();
+  if (homes[selected]?.walk) fitToHome(homes[selected]);
+});
+
+renderNeeds();
+// The comparison works without the basemap: render it as soon as our data is in, and add
+// map layers whenever the tiles finish (or never, if the tile server is down).
+loadData().then(() => {
+  loadHash();
+  $("#loading").remove();
+  renderAll();
+  mapReady.then(() => {
+    renderMapLayers();
+    const b = new maplibregl.LngLatBounds();
+    homes.forEach((h) => h.walk && b.extend([h.lon, h.lat]));
+    if (!b.isEmpty()) map.fitBounds(b, { padding: 100, duration: 0, maxZoom: 15 });
+  });
+}).catch((err) => {
+  console.error(err);
+  $("#loading").textContent = "Couldn't load the map data. Please refresh.";
+});

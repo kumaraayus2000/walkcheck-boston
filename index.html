@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Walkcheck Boston</title>
+  <meta name="description" content="Compare Boston-area apartments by what you can actually walk to in 10 minutes: groceries, pharmacy, laundromat, the T." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23155eef'/><path d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+</head>
+<body>
+  <div id="app">
+    <aside id="panel">
+      <header>
+        <h1>Walkcheck <span>Boston</span></h1>
+        <p class="lede">Shortlisted a few apartments? See what each one is <em>actually</em> a short walk from, measured along real streets and paths, not as the crow flies.</p>
+      </header>
+
+      <section id="homes" aria-label="Apartments to compare"></section>
+      <button id="add-home" class="ghost" type="button">+ Add another apartment</button>
+      <p class="hint" id="pin-hint">Tip: can't find the address? Click the map to drop a pin for the selected apartment.</p>
+
+      <section class="controls">
+        <div class="ctl">
+          <label for="limit">Walking time I'm OK with</label>
+          <div class="seg" id="limit" role="radiogroup">
+            <button type="button" data-min="5">5 min</button>
+            <button type="button" data-min="10">10 min</button>
+            <button type="button" data-min="15">15 min</button>
+          </div>
+        </div>
+        <div class="ctl">
+          <span class="lbl">What I need nearby</span>
+          <div id="needs" class="chips"></div>
+        </div>
+      </section>
+
+      <section id="results" aria-live="polite"></section>
+
+      <footer>
+        <p>Walking at 4.8 km/h along <span id="meta-net"></span> Data: <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps</a> release <span id="meta-rel"></span> (places, transportation, addresses). Places can be missing, closed or mislabelled: check before you sign a lease.</p>
+      </footer>
+    </aside>
+    <main id="map" aria-label="Map"></main>
+    <div id="loading">Loading Boston's walking network…</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

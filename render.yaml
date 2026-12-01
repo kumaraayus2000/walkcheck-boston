@@ -1,0 +1,14 @@
+# Render Blueprint: one free static site. Data files are pre-built and committed (see README).
+services:
+  - type: web
+    name: walkcheck-boston
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    headers:
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
