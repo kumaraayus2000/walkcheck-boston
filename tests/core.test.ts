@@ -82,3 +82,32 @@ test("no business-registry records leak into grocery", () => {
   const bad = places.filter((p: any) => p[0] === "grocery" && /\b(inc|llc)\.?$|office|wholesale/i.test(p[1]));
   assert.deepEqual(bad, []);
 });
+
+import { percentile, cityOf, computeHood, describe } from "../src/hood.ts";
+const hood = JSON.parse(readFileSync(new URL("../public/data/hood.json", import.meta.url), "utf8"));
+
+test("percentile handles ties and the ends of the table", () => {
+  const q = [0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 5, 6, 7, 8, 10, 12, 15, 20, 30, 50];
+  assert.equal(percentile(0, q), 10);   // 0–20th percentile all share 0 -> middle of the tie
+  assert.equal(percentile(-1, q), 0);
+  assert.equal(percentile(99, q), 100);
+  assert.equal(percentile(4, q), 50);
+  assert.ok(percentile(9, q) > 70 && percentile(9, q) < 75);
+});
+
+test("city boundaries from Overture divisions", () => {
+  assert.equal(cityOf(hood, -71.1167, 42.3744), "Cambridge");   // Harvard Yard
+  assert.equal(cityOf(hood, -71.0995, 42.3876), "Somerville");  // Union Square
+  assert.equal(cityOf(hood, -71.0589, 42.3601), "Boston");      // City Hall
+  assert.equal(cityOf(hood, -71.1212, 42.3420), "Brookline");   // Coolidge Corner
+});
+
+test("Central Square reads as lively, and crime is compared within Cambridge", () => {
+  const s = nearestNode(g, -71.1036, 42.3655)!;
+  const w = walkFrom(g, s.node, s.dist, 2000);
+  const r = computeHood(hood, w.dist, 5, -71.1036, 42.3655);
+  assert.equal(r.city, "Cambridge");
+  assert.ok(r.vibe.nightlife.pct >= 80, `nightlife pct ${r.vibe.nightlife.pct}`);
+  assert.ok(r.crime && r.crime.person.n > 0);
+  assert.match(describe(r).join(" "), /Lively at night/);
+});

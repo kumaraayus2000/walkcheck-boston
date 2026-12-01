@@ -3,6 +3,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import "./style.css";
 import { Graph, Walk, parseGraph, nearestNode, walkFrom, pathTo, WALK_M_PER_MIN } from "./graph";
 import { Street, Hit, search, shardFor, parseQuery } from "./geocode";
+import { HoodData, HoodResult, computeHood, describe } from "./hood";
 
 // ------------------------------------------------------------------ config
 type Bucket = "grocery" | "pharmacy" | "laundry" | "transit" | "bus" | "bikeshare" | "coffee" | "gym" | "park" | "convenience" | "food";
@@ -36,6 +37,7 @@ interface Home {
   label: string; lon: number; lat: number;
   node?: number; offset?: number; walk?: Walk;
   reach?: Map<Bucket, { p: Place; min: number }[]>;
+  hood?: HoodResult;
   marker?: maplibregl.Marker;
   query: string;
 }
@@ -44,6 +46,7 @@ interface Home {
 let graph: Graph;
 let places: Place[] = [];
 let placeIdx = new Map<Place, number>();
+let hood: HoodData | null = null;
 let homes: Home[] = [{ label: "", lon: 0, lat: 0, query: "" }];
 let selected = 0;
 let limit = 10;
@@ -142,6 +145,8 @@ async function loadData() {
     fetch("/data/places.json").then((r) => r.json()),
     fetch("/data/meta.json").then((r) => r.json()),
   ]);
+  // optional layer: the core comparison still works if it fails to load
+  hood = await fetch("/data/hood.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
   graph = parseGraph(g);
   places = p;
   placeIdx = new Map(places.map((x, i) => [x, i]));
@@ -183,6 +188,10 @@ function analyse(h: Home): string | null {
   for (const x of bestByGroup.values()) reach.get(x.p[0])!.push(x);
   for (const list of reach.values()) list.sort((a, b) => a.min - b.min);
   h.reach = reach;
+  if (hood) {
+    const parks = reach.get("park")!.filter((x) => x.min <= hood!.radius_m / WALK_M_PER_MIN).length;
+    h.hood = computeHood(hood, h.walk.dist, parks, h.lon, h.lat);
+  }
   return null;
 }
 
@@ -352,6 +361,7 @@ function renderResults() {
   }
   html += `</tbody></table></div>
     <p class="hint">Click any time to draw the walking route. Green = within ${limit} min. Coloured lines on the map are every street you can reach from <b style="color:${HOME_COLORS[selected]}">${LETTERS[selected]}</b> in ${limit} minutes.</p>
+    ${renderHood(ready)}
     <div class="share"><button type="button" class="ghost" id="copy">Copy link to this comparison</button></div>`;
   box.innerHTML = html;
 
@@ -370,6 +380,71 @@ function renderResults() {
     try { await navigator.clipboard.writeText(location.href); toast("Link copied. Anyone with it sees this same comparison."); }
     catch { toast("Copy the address bar to share this comparison."); }
   });
+}
+
+const VIBE_ROWS: [string, string, string][] = [
+  ["nightlife", "Nightlife", "bars, pubs, music venues"],
+  ["dining", "Places to eat", "restaurants, cafés, bakeries"],
+  ["shops", "Shops", "any retail"],
+  ["family", "Family", "schools, daycare, playgrounds"],
+  ["students", "Students", "college & campus buildings"],
+  ["arts", "Arts & culture", "museums, galleries, theatres"],
+  ["parks", "Green space", "parks you can reach"],
+];
+const CRIME_ROWS: [string, string, string][] = [
+  ["person", "Against people", "assault, robbery, threats"],
+  ["property", "Property", "break-ins, car & bike theft, vandalism"],
+];
+
+function pctCell(n: number, pct: number, cmp: string, warn = false) {
+  const p = Math.round(pct);
+  const word = p >= 55 ? `higher than ${p}% of ${cmp}` : p <= 45 ? `lower than ${100 - p}% of ${cmp}` : `typical for ${cmp}`;
+  const cls = warn ? (p >= 75 ? "hi" : p <= 35 ? "lo" : "") : "";
+  return `<td><div class="pc ${cls}"><span class="t">${n}</span>
+    <span class="pbar" aria-hidden="true"><i style="width:${Math.max(3, p)}%"></i></span>
+    <span class="muted">${word}</span></div></td>`;
+}
+
+function crimeNote(city: string | null) {
+  if (!hood || !city) return "Outside the four cities we cover";
+  if (city === "Brookline") return "Brookline doesn't publish where incidents happen, so we can't show this";
+  if (!hood.base.crime[city]) return `${city}'s open-data portal was offline at the last refresh (${hood.crime_meta.fetched}). It's retried weekly`;
+  return "";
+}
+
+function renderHood(ready: { h: Home; i: number }[]): string {
+  if (!hood || !ready.some(({ h }) => h.hood)) return "";
+  const R = Math.round(hood.radius_m / WALK_M_PER_MIN);
+  let t = `<h2 class="sec">What it's like to live there</h2>
+    <p class="hint">Everything within a ${R}-minute walk, compared with thousands of real homes across Boston, Cambridge, Somerville and Brookline.</p>
+    <div class="tablewrap"><table class="hood"><thead><tr><th scope="col"><span class="sr">Measure</span></th>`;
+  ready.forEach(({ i }) => (t += `<th scope="col" style="--c:${HOME_COLORS[i]}"><span class="badge sm">${LETTERS[i]}</span></th>`));
+  t += `</tr></thead><tbody><tr class="tags"><th scope="row">In short</th>`;
+  ready.forEach(({ h }) => (t += `<td><ul>${h.hood ? describe(h.hood).map((d) => `<li>${esc(d)}</li>`).join("") : ""}</ul></td>`));
+  t += `</tr>`;
+  for (const [k, label, sub] of VIBE_ROWS) {
+    t += `<tr><th scope="row">${label}<span class="sub">${sub}</span></th>`;
+    ready.forEach(({ h }) => (t += h.hood ? pctCell(h.hood.vibe[k].n, h.hood.vibe[k].pct, "homes") : "<td></td>"));
+    t += `</tr>`;
+  }
+  const since = hood.crime_meta.since, fetched = hood.crime_meta.fetched;
+  t += `<tr class="grp"><th scope="rowgroup" colspan="${ready.length + 1}">Reported crime, last 12 months
+    <span class="sub">city police open data, ${since} to ${fetched}</span></th></tr>`;
+  for (const [k, label, sub] of CRIME_ROWS) {
+    t += `<tr><th scope="row">${label}<span class="sub">${sub}</span></th>`;
+    ready.forEach(({ h }) => {
+      const c = h.hood?.crime;
+      t += c ? pctCell(c[k].n, c[k].pct, `${h.hood!.city} homes`, true)
+             : (k === "person" ? `<td rowspan="2" class="na"><span class="muted wrap">${crimeNote(h.hood?.city ?? null)}</span></td>` : "");
+    });
+    t += `</tr>`;
+  }
+  t += `</tbody></table></div>
+    <p class="hint caveat"><b>How to read crime numbers:</b> these are police <em>reports</em>, not risk. Busy streets and
+    shopping areas get more reports simply because more people pass through, and each city records crime differently,
+    so a home is only compared with homes in the same city. Shoplifting, fraud, drug and traffic reports are left out
+    because they say little about living somewhere. Cambridge locations are block-level; Somerville's are census blocks.</p>`;
+  return t;
 }
 
 function renderMapLayers() {

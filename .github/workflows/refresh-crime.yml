@@ -1,0 +1,33 @@
+# Weekly: re-pull the last 12 months of city crime records and rebuild the neighbourhood layer.
+# A city whose portal is down keeps its previous rows (see scripts/03_crime.py), and the commit
+# below triggers Render to redeploy.
+name: Refresh crime data
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # Mondays 09:17 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install duckdb==2.0.1 shapely numpy scipy
+      - name: Overture slices (needed to geocode Cambridge and for baselines)
+        run: python scripts/01_download.py
+      - name: Crime records
+        run: python scripts/03_crime.py
+      - name: Neighbourhood layer
+        run: python scripts/04_neighbourhood.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/crime.csv data/crime_meta.json public/data/hood.json
+          git diff --cached --quiet || git commit -m "Refresh crime data ($(date -u +%F))"
+          git push

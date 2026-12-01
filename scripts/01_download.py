@@ -33,3 +33,6 @@ grab("addresses", "address", "id, number, street, unit, postcode, postal_city, a
 grab("base", "infrastructure", "id, subtype, class, names.primary AS name, geometry", "AND subtype = 'transit'", "infrastructure_transit")
 # park polygons, so we can measure the walk to a park's edge rather than its centroid
 grab("base", "land_use", "id, subtype, class, names.primary AS name, geometry", "AND subtype IN ('park','recreation')", "land_use_park")
+# city boundaries, so each home's crime numbers are compared with homes in the same city
+grab("divisions", "division_area", "id, subtype, class, names.primary AS name, region, country, geometry",
+     "AND country = 'US' AND subtype IN ('locality','county','neighborhood','macrohood')")
