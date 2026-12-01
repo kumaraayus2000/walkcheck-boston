@@ -222,6 +222,31 @@ NOT_A_STOREFRONT = re.compile(
     r"(\b(inc|llc|corp|corporation|co)\.?$)|office|headquarters|wholesale|distribut|foodservice|"
     r"library|warehouse|supplier|\bltd\b", re.I)
 
+# Overture's grocery_store category also holds corner stores, liquor stores and delis, and its pharmacy
+# category holds hospital programs and consultancies; a renter asking "nearest grocery?" means a supermarket.
+LOOKS_CONVENIENCE = re.compile(r"\b(variety|convenience|smoke|tobacco|vape|mini ?mart|food ?mart|cigar|pantry|"
+                               r"corner store|deli|news|bodega|tedeschi|white hen|7-eleven|cumberland farms)\b", re.I)
+REALLY_GROCERY = re.compile(r"supermarket|super market|grocery|groceries|marketplace|\bfoods\b", re.I)
+LIQUOR = re.compile(r"\b(liquors?|spirits|wines?|package store|package and|beer)\b", re.I)
+NOT_GROCERY = re.compile(r"^sandwich$|coffee bar|bakery$|cafe$", re.I)
+NOT_RETAIL_PHARMACY = re.compile(r"outreach|program|residency|universit|hospital|outpatient|consult|solutions|"
+                                 r"admixture|services?\b|compound|pharma service|hearing|research|institute", re.I)
+
+
+def refine(bucket, name):
+    """Second opinion on a bucket from the name. Returns the bucket to use, or None to drop."""
+    if bucket == "grocery":
+        if NOT_GROCERY.search(name):
+            return None
+        if LIQUOR.search(name) and not REALLY_GROCERY.search(name):
+            return None
+        if LOOKS_CONVENIENCE.search(name) and not REALLY_GROCERY.search(name):
+            return "convenience"
+    if bucket == "pharmacy" and NOT_RETAIL_PHARMACY.search(name):
+        return None
+    return bucket
+
+
 out = []
 for name, cat, hier, basic, plon, plat, addr in c.sql(f"""
     SELECT name, taxonomy.primary, taxonomy.hierarchy, basic_category, ST_X(geometry), ST_Y(geometry),
@@ -241,7 +266,9 @@ for name, cat, hier, basic, plon, plat, addr in c.sql(f"""
         if bucket == "laundry" and hit and cat == "dry_cleaning" and "laund" not in lname:
             hit = False
         if hit:
-            out.append([bucket, name, plon, plat, addr or ""])
+            bucket = refine(bucket, name)
+            if bucket:
+                out.append([bucket, name, plon, plat, addr or ""])
             break
 log("places bucketed:", len(out))
 

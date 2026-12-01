@@ -3,960 +3,6 @@
 "source": "FBI Crime Data Explorer, NIBRS incident data for Massachusetts",
 "towns_with_full_year": 272,
 "towns": {
-"Carver": {
-"pop": 11831,
-"months": 12,
-"ok": true,
-"person": 5.41,
-"property": 6.17,
-"pct_person": 59,
-"pct_property": 47
-},
-"Mansfield": {
-"pop": 24070,
-"months": 12,
-"ok": true,
-"person": 6.07,
-"property": 6.9,
-"pct_person": 67,
-"pct_property": 54
-},
-"Bellingham": {
-"pop": 18222,
-"months": 12,
-"ok": true,
-"person": 5.93,
-"property": 9.33,
-"pct_person": 64,
-"pct_property": 74
-},
-"Stoughton": {
-"pop": 29430,
-"months": 12,
-"ok": true,
-"person": 8.53,
-"property": 10.53,
-"pct_person": 80,
-"pct_property": 82
-},
-"Tyngsborough": {
-"pop": 12843,
-"months": 12,
-"ok": true,
-"person": 2.65,
-"property": 5.06,
-"pct_person": 25,
-"pct_property": 34
-},
-"Wakefield": {
-"pop": 29706,
-"months": 12,
-"ok": true,
-"person": 2.9,
-"property": 4.65,
-"pct_person": 29,
-"pct_property": 28
-},
-"Waltham": {
-"pop": 66089,
-"months": 12,
-"ok": true,
-"person": 6.9,
-"property": 9.37,
-"pct_person": 73,
-"pct_property": 74
-},
-"Brockton": {
-"pop": 105571,
-"months": 12,
-"ok": true,
-"person": 15.08,
-"property": 18.09,
-"pct_person": 95,
-"pct_property": 96
-},
-"Canton": {
-"pop": 25290,
-"months": 12,
-"ok": true,
-"person": 5.26,
-"property": 7.2,
-"pct_person": 57,
-"pct_property": 57
-},
-"Hinsdale": {
-"pop": 1886,
-"months": 8,
-"ok": false,
-"person": 6.36,
-"property": 1.59,
-"pct_person": null,
-"pct_property": null
-},
-"Medway": {
-"pop": 13993,
-"months": 12,
-"ok": true,
-"person": 2.79,
-"property": 3.29,
-"pct_person": 27,
-"pct_property": 14
-},
-"East Bridgewater": {
-"pop": 14502,
-"months": 12,
-"ok": true,
-"person": 3.03,
-"property": 4.34,
-"pct_person": 31,
-"pct_property": 25
-},
-"Wellesley": {
-"pop": 31811,
-"months": 12,
-"ok": true,
-"person": 1.82,
-"property": 3.9,
-"pct_person": 12,
-"pct_property": 18
-},
-"Hingham": {
-"pop": 24385,
-"months": 12,
-"ok": true,
-"person": 3.77,
-"property": 6.68,
-"pct_person": 38,
-"pct_property": 53
-},
-"Marshfield": {
-"pop": 26033,
-"months": 12,
-"ok": true,
-"person": 1.96,
-"property": 3.42,
-"pct_person": 15,
-"pct_property": 15
-},
-"Wales": {
-"pop": 1823,
-"months": 5,
-"ok": false,
-"person": 0.0,
-"property": 3.95,
-"pct_person": null,
-"pct_property": null
-},
-"Revere": {
-"pop": 60265,
-"months": 12,
-"ok": true,
-"person": 9.14,
-"property": 11.53,
-"pct_person": 82,
-"pct_property": 86
-},
-"Berlin": {
-"pop": 3524,
-"months": 9,
-"ok": false,
-"person": 1.14,
-"property": 1.14,
-"pct_person": null,
-"pct_property": null
-},
-"Blackstone": {
-"pop": 9395,
-"months": 12,
-"ok": true,
-"person": 4.15,
-"property": 3.41,
-"pct_person": 42,
-"pct_property": 14
-},
-"Chicopee": {
-"pop": 55222,
-"months": 12,
-"ok": true,
-"person": 16.84,
-"property": 15.66,
-"pct_person": 97,
-"pct_property": 93
-},
-"Pepperell": {
-"pop": 11924,
-"months": 12,
-"ok": true,
-"person": 4.95,
-"property": 4.95,
-"pct_person": 51,
-"pct_property": 32
-},
-"Sturbridge": {
-"pop": 10129,
-"months": 12,
-"ok": true,
-"person": 6.71,
-"property": 10.76,
-"pct_person": 72,
-"pct_property": 83
-},
-"Weston": {
-"pop": 11975,
-"months": 12,
-"ok": true,
-"person": 1.67,
-"property": 5.18,
-"pct_person": 9,
-"pct_property": 35
-},
-"Warren": {
-"pop": 5103,
-"months": 12,
-"ok": true,
-"person": 6.86,
-"property": 6.07,
-"pct_person": 73,
-"pct_property": 46
-},
-"Sharon": {
-"pop": 18765,
-"months": 12,
-"ok": true,
-"person": 0.8,
-"property": 3.04,
-"pct_person": 0,
-"pct_property": 11
-},
-"Worcester": {
-"pop": 212985,
-"months": 9,
-"ok": false,
-"person": 1.28,
-"property": 1.01,
-"pct_person": null,
-"pct_property": null
-},
-"Dover": {
-"pop": 6077,
-"months": 11,
-"ok": true,
-"person": 1.62,
-"property": 5.03,
-"pct_person": 8,
-"pct_property": 33
-},
-"Adams": {
-"pop": 7954,
-"months": 12,
-"ok": true,
-"person": 11.32,
-"property": 16.72,
-"pct_person": 89,
-"pct_property": 94
-},
-"Abington": {
-"pop": 17052,
-"months": 12,
-"ok": true,
-"person": 5.86,
-"property": 7.62,
-"pct_person": 63,
-"pct_property": 61
-},
-"Norton": {
-"pop": 19383,
-"months": 12,
-"ok": true,
-"person": 3.04,
-"property": 1.24,
-"pct_person": 31,
-"pct_property": 0
-},
-"Sutton": {
-"pop": 9637,
-"months": 12,
-"ok": true,
-"person": 4.46,
-"property": 2.49,
-"pct_person": 46,
-"pct_property": 5
-},
-"Chelmsford": {
-"pop": 37003,
-"months": 12,
-"ok": true,
-"person": 4.08,
-"property": 5.4,
-"pct_person": 42,
-"pct_property": 37
-},
-"North Brookfield": {
-"pop": 4796,
-"months": 12,
-"ok": true,
-"person": 5.0,
-"property": 3.54,
-"pct_person": 53,
-"pct_property": 16
-},
-"Acushnet": {
-"pop": 10708,
-"months": 12,
-"ok": true,
-"person": 5.6,
-"property": 5.23,
-"pct_person": 61,
-"pct_property": 36
-},
-"Bedford": {
-"pop": 14988,
-"months": 12,
-"ok": true,
-"person": 1.87,
-"property": 4.14,
-"pct_person": 13,
-"pct_property": 22
-},
-"Brookfield": {
-"pop": 3507,
-"months": 11,
-"ok": true,
-"person": 7.78,
-"property": 5.29,
-"pct_person": 76,
-"pct_property": 36
-},
-"Dracut": {
-"pop": 32999,
-"months": 12,
-"ok": true,
-"person": 3.97,
-"property": 4.73,
-"pct_person": 40,
-"pct_property": 29
-},
-"Essex": {
-"pop": 3771,
-"months": 12,
-"ok": true,
-"person": 2.39,
-"property": 3.71,
-"pct_person": 22,
-"pct_property": 18
-},
-"Avon": {
-"pop": 4795,
-"months": 12,
-"ok": true,
-"person": 6.26,
-"property": 13.56,
-"pct_person": 67,
-"pct_property": 89
-},
-"Sherborn": {
-"pop": 4496,
-"months": 11,
-"ok": true,
-"person": 1.94,
-"property": 1.46,
-"pct_person": 15,
-"pct_property": 1
-},
-"Hubbardston": {
-"pop": 4450,
-"months": 12,
-"ok": true,
-"person": 2.7,
-"property": 5.62,
-"pct_person": 25,
-"pct_property": 39
-},
-"Amherst": {
-"pop": 45764,
-"months": 12,
-"ok": true,
-"person": 3.39,
-"property": 4.02,
-"pct_person": 34,
-"pct_property": 19
-},
-"Chesterfield": {
-"pop": 1171,
-"months": 4,
-"ok": false,
-"person": 0.0,
-"property": 5.12,
-"pct_person": null,
-"pct_property": null
-},
-"Yarmouth": {
-"pop": 25197,
-"months": 12,
-"ok": true,
-"person": 8.45,
-"property": 9.45,
-"pct_person": 79,
-"pct_property": 76
-},
-"Wareham": {
-"pop": 23525,
-"months": 12,
-"ok": true,
-"person": 10.71,
-"property": 13.6,
-"pct_person": 88,
-"pct_property": 90
-},
-"Dartmouth": {
-"pop": 34759,
-"months": 12,
-"ok": true,
-"person": 12.23,
-"property": 10.04,
-"pct_person": 91,
-"pct_property": 79
-},
-"Lanesborough": {
-"pop": 2996,
-"months": 12,
-"ok": true,
-"person": 8.01,
-"property": 7.34,
-"pct_person": 77,
-"pct_property": 58
-},
-"Natick": {
-"pop": 37320,
-"months": 12,
-"ok": true,
-"person": 5.98,
-"property": 10.69,
-"pct_person": 66,
-"pct_property": 82
-},
-"Foxborough": {
-"pop": 18788,
-"months": 12,
-"ok": true,
-"person": 8.36,
-"property": 8.25,
-"pct_person": 78,
-"pct_property": 66
-},
-"Holbrook": {
-"pop": 11467,
-"months": 12,
-"ok": true,
-"person": 10.12,
-"property": 13.52,
-"pct_person": 86,
-"pct_property": 89
-},
-"Hanson": {
-"pop": 10712,
-"months": 12,
-"ok": true,
-"person": 4.29,
-"property": 4.11,
-"pct_person": 44,
-"pct_property": 21
-},
-"Scituate": {
-"pop": 19677,
-"months": 12,
-"ok": true,
-"person": 1.47,
-"property": 1.73,
-"pct_person": 5,
-"pct_property": 3
-},
-"West Bridgewater": {
-"pop": 7764,
-"months": 12,
-"ok": true,
-"person": 4.77,
-"property": 6.57,
-"pct_person": 49,
-"pct_property": 52
-},
-"Dighton": {
-"pop": 8291,
-"months": 12,
-"ok": true,
-"person": 3.74,
-"property": 4.58,
-"pct_person": 38,
-"pct_property": 27
-},
-"Worthington": {
-"pop": 1178,
-"months": 1,
-"ok": false,
-"person": 0.0,
-"property": 10.19,
-"pct_person": null,
-"pct_property": null
-},
-"Brimfield": {
-"pop": 3734,
-"months": 12,
-"ok": true,
-"person": 1.61,
-"property": 2.41,
-"pct_person": 8,
-"pct_property": 5
-},
-"East Longmeadow": {
-"pop": 16499,
-"months": 12,
-"ok": true,
-"person": 4.91,
-"property": 8.55,
-"pct_person": 50,
-"pct_property": 68
-},
-"Millbury": {
-"pop": 14227,
-"months": 12,
-"ok": true,
-"person": 5.13,
-"property": 6.47,
-"pct_person": 53,
-"pct_property": 50
-},
-"Sterling": {
-"pop": 8374,
-"months": 12,
-"ok": true,
-"person": 4.06,
-"property": 2.51,
-"pct_person": 41,
-"pct_property": 6
-},
-"Quincy": {
-"pop": 103649,
-"months": 12,
-"ok": true,
-"person": 9.55,
-"property": 15.6,
-"pct_person": 84,
-"pct_property": 93
-},
-"Harvard": {
-"pop": 7025,
-"months": 12,
-"ok": true,
-"person": 1.57,
-"property": 5.55,
-"pct_person": 7,
-"pct_property": 38
-},
-"Hampden": {
-"pop": 4953,
-"months": 12,
-"ok": true,
-"person": 3.84,
-"property": 3.03,
-"pct_person": 39,
-"pct_property": 11
-},
-"Otis": {
-"pop": 1615,
-"months": 8,
-"ok": false,
-"person": 6.5,
-"property": 8.36,
-"pct_person": null,
-"pct_property": null
-},
-"Easton": {
-"pop": 25625,
-"months": 12,
-"ok": true,
-"person": 5.74,
-"property": 7.14,
-"pct_person": 62,
-"pct_property": 57
-},
-"Phillipston": {
-"pop": 1763,
-"months": 6,
-"ok": false,
-"person": 0.0,
-"property": 4.54,
-"pct_person": null,
-"pct_property": null
-},
-"Boxford": {
-"pop": 8348,
-"months": 7,
-"ok": false,
-"person": 0.21,
-"property": 1.44,
-"pct_person": null,
-"pct_property": null
-},
-"Ashfield": {
-"pop": 1685,
-"months": 7,
-"ok": false,
-"person": 0.0,
-"property": 8.14,
-"pct_person": null,
-"pct_property": null
-},
-"Longmeadow": {
-"pop": 15646,
-"months": 12,
-"ok": true,
-"person": 1.6,
-"property": 5.18,
-"pct_person": 7,
-"pct_property": 35
-},
-"Burlington": {
-"pop": 27159,
-"months": 12,
-"ok": true,
-"person": 4.16,
-"property": 11.12,
-"pct_person": 43,
-"pct_property": 83
-},
-"Swampscott": {
-"pop": 15761,
-"months": 12,
-"ok": true,
-"person": 3.55,
-"property": 8.06,
-"pct_person": 35,
-"pct_property": 64
-},
-"Wilbraham": {
-"pop": 14645,
-"months": 12,
-"ok": true,
-"person": 6.96,
-"property": 9.08,
-"pct_person": 74,
-"pct_property": 72
-},
-"Wenham": {
-"pop": 4934,
-"months": 11,
-"ok": true,
-"person": 2.65,
-"property": 1.99,
-"pct_person": 25,
-"pct_property": 3
-},
-"Andover": {
-"pop": 36920,
-"months": 12,
-"ok": true,
-"person": 3.3,
-"property": 6.37,
-"pct_person": 33,
-"pct_property": 49
-},
-"Lawrence": {
-"pop": 89201,
-"months": 12,
-"ok": true,
-"person": 9.41,
-"property": 11.1,
-"pct_person": 82,
-"pct_property": 83
-},
-"Groton": {
-"pop": 11615,
-"months": 12,
-"ok": true,
-"person": 1.46,
-"property": 3.53,
-"pct_person": 4,
-"pct_property": 15
-},
-"Hopkinton": {
-"pop": 20233,
-"months": 12,
-"ok": true,
-"person": 2.72,
-"property": 2.87,
-"pct_person": 26,
-"pct_property": 9
-},
-"Winchester": {
-"pop": 24154,
-"months": 12,
-"ok": true,
-"person": 0.87,
-"property": 4.39,
-"pct_person": 0,
-"pct_property": 25
-},
-"Colrain": {
-"pop": 1653,
-"months": 0,
-"ok": false,
-"person": 0.0,
-"property": 0.0,
-"pct_person": null,
-"pct_property": null
-},
-"Boston": {
-"pop": 671262,
-"months": 12,
-"ok": true,
-"person": 20.76,
-"property": 18.66,
-"pct_person": 97,
-"pct_property": 96
-},
-"Chelsea": {
-"pop": 40069,
-"months": 12,
-"ok": true,
-"person": 21.24,
-"property": 17.17,
-"pct_person": 98,
-"pct_property": 94
-},
-"Granby": {
-"pop": 6055,
-"months": 12,
-"ok": true,
-"person": 2.15,
-"property": 2.15,
-"pct_person": 18,
-"pct_property": 4
-},
-"Athol": {
-"pop": 12117,
-"months": 12,
-"ok": true,
-"person": 8.75,
-"property": 8.34,
-"pct_person": 81,
-"pct_property": 67
-},
-"Princeton": {
-"pop": 3614,
-"months": 8,
-"ok": false,
-"person": 4.15,
-"property": 3.74,
-"pct_person": null,
-"pct_property": null
-},
-"Upton": {
-"pop": 8574,
-"months": 12,
-"ok": true,
-"person": 2.33,
-"property": 2.8,
-"pct_person": 20,
-"pct_property": 8
-},
-"Marlborough": {
-"pop": 42184,
-"months": 12,
-"ok": true,
-"person": 13.54,
-"property": 10.19,
-"pct_person": 93,
-"pct_property": 80
-},
-"Harwich": {
-"pop": 13632,
-"months": 12,
-"ok": true,
-"person": 4.47,
-"property": 6.97,
-"pct_person": 46,
-"pct_property": 56
-},
-"Marblehead": {
-"pop": 20563,
-"months": 12,
-"ok": true,
-"person": 2.33,
-"property": 6.08,
-"pct_person": 20,
-"pct_property": 46
-},
-"Southbridge": {
-"pop": 18160,
-"months": 12,
-"ok": true,
-"person": 12.0,
-"property": 12.22,
-"pct_person": 91,
-"pct_property": 88
-},
-"Hanover": {
-"pop": 14863,
-"months": 12,
-"ok": true,
-"person": 2.09,
-"property": 5.92,
-"pct_person": 17,
-"pct_property": 42
-},
-"Orange": {
-"pop": 7587,
-"months": 12,
-"ok": true,
-"person": 9.23,
-"property": 6.72,
-"pct_person": 82,
-"pct_property": 53
-},
-"Provincetown": {
-"pop": 3737,
-"months": 12,
-"ok": true,
-"person": 14.99,
-"property": 27.83,
-"pct_person": 95,
-"pct_property": 99
-},
-"Lenox": {
-"pop": 5067,
-"months": 12,
-"ok": true,
-"person": 3.95,
-"property": 8.09,
-"pct_person": 39,
-"pct_property": 65
-},
-"Amesbury": {
-"pop": 17607,
-"months": 12,
-"ok": true,
-"person": 5.51,
-"property": 9.26,
-"pct_person": 60,
-"pct_property": 73
-},
-"Raynham": {
-"pop": 15992,
-"months": 12,
-"ok": true,
-"person": 5.25,
-"property": 5.19,
-"pct_person": 56,
-"pct_property": 36
-},
-"Beverly": {
-"pop": 43268,
-"months": 12,
-"ok": true,
-"person": 5.27,
-"property": 6.1,
-"pct_person": 57,
-"pct_property": 46
-},
-"Sandwich": {
-"pop": 20517,
-"months": 12,
-"ok": true,
-"person": 5.26,
-"property": 4.09,
-"pct_person": 57,
-"pct_property": 20
-},
-"Ashby": {
-"pop": 3284,
-"months": 12,
-"ok": true,
-"person": 3.65,
-"property": 9.14,
-"pct_person": 36,
-"pct_property": 73
-},
-"Pittsfield": {
-"pop": 42944,
-"months": 12,
-"ok": true,
-"person": 8.43,
-"property": 13.65,
-"pct_person": 79,
-"pct_property": 90
-},
-"Greenfield": {
-"pop": 17457,
-"months": 12,
-"ok": true,
-"person": 16.15,
-"property": 20.56,
-"pct_person": 96,
-"pct_property": 97
-},
-"North Andover": {
-"pop": 32340,
-"months": 12,
-"ok": true,
-"person": 2.81,
-"property": 4.42,
-"pct_person": 28,
-"pct_property": 26
-},
-"Fairhaven": {
-"pop": 15986,
-"months": 12,
-"ok": true,
-"person": 8.51,
-"property": 8.19,
-"pct_person": 80,
-"pct_property": 65
-},
-"Deerfield": {
-"pop": 5198,
-"months": 12,
-"ok": true,
-"person": 4.23,
-"property": 6.93,
-"pct_person": 43,
-"pct_property": 55
-},
-"Boxborough": {
-"pop": 5569,
-"months": 12,
-"ok": true,
-"person": 3.23,
-"property": 4.67,
-"pct_person": 32,
-"pct_property": 28
-},
-"Westfield": {
-"pop": 40357,
-"months": 12,
-"ok": true,
-"person": 5.15,
-"property": 8.77,
-"pct_person": 54,
-"pct_property": 70
-},
-"Framingham": {
-"pop": 73485,
-"months": 12,
-"ok": true,
-"person": 5.73,
-"property": 9.93,
-"pct_person": 62,
-"pct_property": 78
-},
-"Sudbury": {
-"pop": 19994,
-"months": 12,
-"ok": true,
-"person": 2.05,
-"property": 3.9,
-"pct_person": 15,
-"pct_property": 18
-},
 "Merrimac": {
 "pop": 6814,
 "months": 12,
@@ -965,141 +11,6 @@
 "property": 4.11,
 "pct_person": 5,
 "pct_property": 21
-},
-"Nantucket": {
-"pop": 14742,
-"months": 12,
-"ok": true,
-"person": 11.94,
-"property": 18.04,
-"pct_person": 90,
-"pct_property": 95
-},
-"Franklin": {
-"pop": 34015,
-"months": 12,
-"ok": true,
-"person": 2.88,
-"property": 2.53,
-"pct_person": 28,
-"pct_property": 6
-},
-"Milton": {
-"pop": 28787,
-"months": 12,
-"ok": true,
-"person": 2.15,
-"property": 5.94,
-"pct_person": 18,
-"pct_property": 42
-},
-"Whitman": {
-"pop": 15501,
-"months": 12,
-"ok": true,
-"person": 5.23,
-"property": 7.55,
-"pct_person": 56,
-"pct_property": 60
-},
-"Plymouth": {
-"pop": 67967,
-"months": 12,
-"ok": true,
-"person": 11.14,
-"property": 8.61,
-"pct_person": 89,
-"pct_property": 68
-},
-"Swansea": {
-"pop": 17582,
-"months": 12,
-"ok": true,
-"person": 6.43,
-"property": 8.02,
-"pct_person": 69,
-"pct_property": 64
-},
-"Weymouth": {
-"pop": 60691,
-"months": 12,
-"ok": true,
-"person": 5.95,
-"property": 6.38,
-"pct_person": 64,
-"pct_property": 49
-},
-"Eastham": {
-"pop": 5829,
-"months": 12,
-"ok": true,
-"person": 4.63,
-"property": 8.75,
-"pct_person": 47,
-"pct_property": 70
-},
-"Leominster": {
-"pop": 44206,
-"months": 12,
-"ok": true,
-"person": 14.66,
-"property": 11.24,
-"pct_person": 93,
-"pct_property": 85
-},
-"Northborough": {
-"pop": 15865,
-"months": 12,
-"ok": true,
-"person": 1.39,
-"property": 3.03,
-"pct_person": 3,
-"pct_property": 11
-},
-"Shrewsbury": {
-"pop": 39861,
-"months": 12,
-"ok": true,
-"person": 2.73,
-"property": 4.49,
-"pct_person": 26,
-"pct_property": 27
-},
-"Russell": {
-"pop": 1636,
-"months": 7,
-"ok": false,
-"person": 4.19,
-"property": 4.19,
-"pct_person": null,
-"pct_property": null
-},
-"West Brookfield": {
-"pop": 3929,
-"months": 11,
-"ok": true,
-"person": 1.11,
-"property": 4.44,
-"pct_person": 1,
-"pct_property": 26
-},
-"Westminster": {
-"pop": 8557,
-"months": 12,
-"ok": true,
-"person": 4.09,
-"property": 3.86,
-"pct_person": 42,
-"pct_property": 18
-},
-"Holden": {
-"pop": 20379,
-"months": 12,
-"ok": true,
-"person": 1.91,
-"property": 1.62,
-"pct_person": 14,
-"pct_property": 2
 },
 "Peabody": {
 "pop": 55523,
@@ -1380,6 +291,141 @@
 "pct_person": 51,
 "pct_property": 33
 },
+"Nantucket": {
+"pop": 14742,
+"months": 12,
+"ok": true,
+"person": 11.94,
+"property": 18.04,
+"pct_person": 90,
+"pct_property": 95
+},
+"Franklin": {
+"pop": 34015,
+"months": 12,
+"ok": true,
+"person": 2.88,
+"property": 2.53,
+"pct_person": 28,
+"pct_property": 6
+},
+"Milton": {
+"pop": 28787,
+"months": 12,
+"ok": true,
+"person": 2.15,
+"property": 5.94,
+"pct_person": 18,
+"pct_property": 42
+},
+"Whitman": {
+"pop": 15501,
+"months": 12,
+"ok": true,
+"person": 5.23,
+"property": 7.55,
+"pct_person": 56,
+"pct_property": 60
+},
+"Plymouth": {
+"pop": 67967,
+"months": 12,
+"ok": true,
+"person": 11.14,
+"property": 8.61,
+"pct_person": 89,
+"pct_property": 68
+},
+"Swansea": {
+"pop": 17582,
+"months": 12,
+"ok": true,
+"person": 6.43,
+"property": 8.02,
+"pct_person": 69,
+"pct_property": 64
+},
+"Weymouth": {
+"pop": 60691,
+"months": 12,
+"ok": true,
+"person": 5.95,
+"property": 6.38,
+"pct_person": 64,
+"pct_property": 49
+},
+"Eastham": {
+"pop": 5829,
+"months": 12,
+"ok": true,
+"person": 4.63,
+"property": 8.75,
+"pct_person": 47,
+"pct_property": 70
+},
+"Leominster": {
+"pop": 44206,
+"months": 12,
+"ok": true,
+"person": 14.66,
+"property": 11.24,
+"pct_person": 93,
+"pct_property": 85
+},
+"Northborough": {
+"pop": 15865,
+"months": 12,
+"ok": true,
+"person": 1.39,
+"property": 3.03,
+"pct_person": 3,
+"pct_property": 11
+},
+"Shrewsbury": {
+"pop": 39861,
+"months": 12,
+"ok": true,
+"person": 2.73,
+"property": 4.49,
+"pct_person": 26,
+"pct_property": 27
+},
+"Russell": {
+"pop": 1636,
+"months": 7,
+"ok": false,
+"person": 4.19,
+"property": 4.19,
+"pct_person": null,
+"pct_property": null
+},
+"West Brookfield": {
+"pop": 3929,
+"months": 11,
+"ok": true,
+"person": 1.11,
+"property": 4.44,
+"pct_person": 1,
+"pct_property": 26
+},
+"Westminster": {
+"pop": 8557,
+"months": 12,
+"ok": true,
+"person": 4.09,
+"property": 3.86,
+"pct_person": 42,
+"pct_property": 18
+},
+"Holden": {
+"pop": 20379,
+"months": 12,
+"ok": true,
+"person": 1.91,
+"property": 1.62,
+"pct_person": 14,
+"pct_property": 2
+},
 "Chester": {
 "pop": 1217,
 "months": 0,
@@ -1388,690 +434,6 @@
 "property": 0.0,
 "pct_person": null,
 "pct_property": null
-},
-"East Brookfield": {
-"pop": 2235,
-"months": 12,
-"ok": true,
-"person": 4.03,
-"property": 10.29,
-"pct_person": 41,
-"pct_property": 81
-},
-"Grafton": {
-"pop": 20477,
-"months": 12,
-"ok": true,
-"person": 2.34,
-"property": 2.1,
-"pct_person": 21,
-"pct_property": 4
-},
-"Brookline": {
-"pop": 63981,
-"months": 12,
-"ok": true,
-"person": 2.92,
-"property": 5.89,
-"pct_person": 29,
-"pct_property": 41
-},
-"Braintree": {
-"pop": 39044,
-"months": 12,
-"ok": true,
-"person": 6.38,
-"property": 10.55,
-"pct_person": 68,
-"pct_property": 82
-},
-"Randolph": {
-"pop": 35056,
-"months": 12,
-"ok": true,
-"person": 7.02,
-"property": 11.32,
-"pct_person": 74,
-"pct_property": 85
-},
-"Newton": {
-"pop": 90939,
-"months": 12,
-"ok": true,
-"person": 2.55,
-"property": 5.53,
-"pct_person": 24,
-"pct_property": 38
-},
-"Duxbury": {
-"pop": 16407,
-"months": 12,
-"ok": true,
-"person": 2.07,
-"property": 4.27,
-"pct_person": 16,
-"pct_property": 23
-},
-"Rockland": {
-"pop": 17643,
-"months": 12,
-"ok": true,
-"person": 5.67,
-"property": 4.14,
-"pct_person": 62,
-"pct_property": 22
-},
-"Norwell": {
-"pop": 11480,
-"months": 11,
-"ok": true,
-"person": 2.38,
-"property": 3.04,
-"pct_person": 22,
-"pct_property": 11
-},
-"Hardwick": {
-"pop": 2730,
-"months": 10,
-"ok": false,
-"person": 6.15,
-"property": 3.08,
-"pct_person": null,
-"pct_property": null
-},
-"Great Barrington": {
-"pop": 7263,
-"months": 12,
-"ok": true,
-"person": 10.74,
-"property": 7.71,
-"pct_person": 88,
-"pct_property": 62
-},
-"New Braintree": {
-"pop": 1012,
-"months": 8,
-"ok": false,
-"person": 8.89,
-"property": 8.89,
-"pct_person": null,
-"pct_property": null
-},
-"Northbridge": {
-"pop": 16776,
-"months": 12,
-"ok": true,
-"person": 3.22,
-"property": 5.13,
-"pct_person": 32,
-"pct_property": 35
-},
-"Royalston": {
-"pop": 1298,
-"months": 5,
-"ok": false,
-"person": 0.0,
-"property": 3.7,
-"pct_person": null,
-"pct_property": null
-},
-"Rutland": {
-"pop": 9754,
-"months": 12,
-"ok": true,
-"person": 4.92,
-"property": 5.02,
-"pct_person": 51,
-"pct_property": 32
-},
-"Williamsburg": {
-"pop": 2469,
-"months": 11,
-"ok": true,
-"person": 1.77,
-"property": 6.19,
-"pct_person": 11,
-"pct_property": 47
-},
-"Dedham": {
-"pop": 25484,
-"months": 12,
-"ok": true,
-"person": 5.06,
-"property": 9.38,
-"pct_person": 53,
-"pct_property": 75
-},
-"Bernardston": {
-"pop": 2847,
-"months": 11,
-"ok": true,
-"person": 1.92,
-"property": 5.36,
-"pct_person": 14,
-"pct_property": 37
-},
-"Dennis": {
-"pop": 14870,
-"months": 12,
-"ok": true,
-"person": 9.62,
-"property": 10.02,
-"pct_person": 85,
-"pct_property": 78
-},
-"Falmouth": {
-"pop": 33315,
-"months": 12,
-"ok": true,
-"person": 9.67,
-"property": 10.33,
-"pct_person": 85,
-"pct_property": 81
-},
-"Granville": {
-"pop": 1537,
-"months": 5,
-"ok": false,
-"person": 4.68,
-"property": 4.68,
-"pct_person": null,
-"pct_property": null
-},
-"New Marlborough": {
-"pop": 1497,
-"months": 7,
-"ok": false,
-"person": 8.02,
-"property": 5.73,
-"pct_person": null,
-"pct_property": null
-},
-"Ashburnham": {
-"pop": 6559,
-"months": 12,
-"ok": true,
-"person": 5.34,
-"property": 6.56,
-"pct_person": 58,
-"pct_property": 51
-},
-"Lincoln": {
-"pop": 6983,
-"months": 10,
-"ok": false,
-"person": 1.37,
-"property": 2.75,
-"pct_person": null,
-"pct_property": null
-},
-"Salem": {
-"pop": 46067,
-"months": 12,
-"ok": true,
-"person": 10.57,
-"property": 14.44,
-"pct_person": 87,
-"pct_property": 93
-},
-"Seekonk": {
-"pop": 15965,
-"months": 12,
-"ok": true,
-"person": 5.95,
-"property": 10.08,
-"pct_person": 64,
-"pct_property": 79
-},
-"Arlington": {
-"pop": 47223,
-"months": 12,
-"ok": true,
-"person": 1.8,
-"property": 4.76,
-"pct_person": 12,
-"pct_property": 29
-},
-"Methuen": {
-"pop": 54591,
-"months": 12,
-"ok": true,
-"person": 4.32,
-"property": 4.25,
-"pct_person": 45,
-"pct_property": 23
-},
-"Newbury": {
-"pop": 6902,
-"months": 12,
-"ok": true,
-"person": 4.93,
-"property": 5.65,
-"pct_person": 51,
-"pct_property": 39
-},
-"Everett": {
-"pop": 52437,
-"months": 12,
-"ok": true,
-"person": 6.45,
-"property": 12.21,
-"pct_person": 69,
-"pct_property": 88
-},
-"Reading": {
-"pop": 26103,
-"months": 12,
-"ok": true,
-"person": 1.46,
-"property": 5.63,
-"pct_person": 4,
-"pct_property": 39
-},
-"Carlisle": {
-"pop": 5324,
-"months": 12,
-"ok": true,
-"person": 2.07,
-"property": 4.88,
-"pct_person": 16,
-"pct_property": 31
-},
-"Holliston": {
-"pop": 15399,
-"months": 12,
-"ok": true,
-"person": 1.56,
-"property": 1.56,
-"pct_person": 6,
-"pct_property": 2
-},
-"Mendon": {
-"pop": 6479,
-"months": 12,
-"ok": true,
-"person": 4.78,
-"property": 8.33,
-"pct_person": 49,
-"pct_property": 67
-},
-"Milford": {
-"pop": 30634,
-"months": 12,
-"ok": true,
-"person": 8.32,
-"property": 8.19,
-"pct_person": 78,
-"pct_property": 65
-},
-"Ludlow": {
-"pop": 21153,
-"months": 12,
-"ok": true,
-"person": 3.59,
-"property": 5.81,
-"pct_person": 36,
-"pct_property": 40
-},
-"Hull": {
-"pop": 10302,
-"months": 12,
-"ok": true,
-"person": 5.92,
-"property": 8.83,
-"pct_person": 64,
-"pct_property": 71
-},
-"North Reading": {
-"pop": 16563,
-"months": 12,
-"ok": true,
-"person": 2.11,
-"property": 3.62,
-"pct_person": 17,
-"pct_property": 17
-},
-"Tewksbury": {
-"pop": 31883,
-"months": 12,
-"ok": true,
-"person": 7.43,
-"property": 6.77,
-"pct_person": 75,
-"pct_property": 54
-},
-"Maynard": {
-"pop": 10815,
-"months": 12,
-"ok": true,
-"person": 6.29,
-"property": 8.04,
-"pct_person": 67,
-"pct_property": 64
-},
-"Walpole": {
-"pop": 26289,
-"months": 12,
-"ok": true,
-"person": 5.17,
-"property": 6.58,
-"pct_person": 55,
-"pct_property": 52
-},
-"Southampton": {
-"pop": 6171,
-"months": 12,
-"ok": true,
-"person": 2.43,
-"property": 7.29,
-"pct_person": 23,
-"pct_property": 58
-},
-"Wayland": {
-"pop": 14051,
-"months": 12,
-"ok": true,
-"person": 1.71,
-"property": 4.34,
-"pct_person": 10,
-"pct_property": 25
-},
-"Halifax": {
-"pop": 7775,
-"months": 12,
-"ok": true,
-"person": 4.63,
-"property": 6.05,
-"pct_person": 47,
-"pct_property": 44
-},
-"Needham": {
-"pop": 33018,
-"months": 12,
-"ok": true,
-"person": 2.76,
-"property": 6.63,
-"pct_person": 26,
-"pct_property": 53
-},
-"Lakeville": {
-"pop": 12414,
-"months": 12,
-"ok": true,
-"person": 3.3,
-"property": 4.27,
-"pct_person": 33,
-"pct_property": 23
-},
-"Monson": {
-"pop": 8151,
-"months": 12,
-"ok": true,
-"person": 8.96,
-"property": 4.78,
-"pct_person": 81,
-"pct_property": 30
-},
-"Millville": {
-"pop": 3184,
-"months": 10,
-"ok": false,
-"person": 3.02,
-"property": 3.02,
-"pct_person": null,
-"pct_property": null
-},
-"Uxbridge": {
-"pop": 14793,
-"months": 12,
-"ok": true,
-"person": 4.26,
-"property": 4.12,
-"pct_person": 44,
-"pct_property": 21
-},
-"Webster": {
-"pop": 17790,
-"months": 12,
-"ok": true,
-"person": 15.29,
-"property": 10.23,
-"pct_person": 96,
-"pct_property": 80
-},
-"Westborough": {
-"pop": 22871,
-"months": 12,
-"ok": true,
-"person": 10.23,
-"property": 7.56,
-"pct_person": 87,
-"pct_property": 60
-},
-"Plainville": {
-"pop": 10074,
-"months": 12,
-"ok": true,
-"person": 7.74,
-"property": 11.81,
-"pct_person": 76,
-"pct_property": 87
-},
-"Easthampton": {
-"pop": 16018,
-"months": 12,
-"ok": true,
-"person": 3.68,
-"property": 6.49,
-"pct_person": 37,
-"pct_property": 51
-},
-"Brewster": {
-"pop": 10453,
-"months": 12,
-"ok": true,
-"person": 1.82,
-"property": 6.03,
-"pct_person": 12,
-"pct_property": 44
-},
-"Wellfleet": {
-"pop": 3655,
-"months": 12,
-"ok": true,
-"person": 3.01,
-"property": 7.39,
-"pct_person": 31,
-"pct_property": 58
-},
-"North Adams": {
-"pop": 12427,
-"months": 12,
-"ok": true,
-"person": 27.92,
-"property": 25.75,
-"pct_person": 99,
-"pct_property": 99
-},
-"Sunderland": {
-"pop": 3621,
-"months": 11,
-"ok": true,
-"person": 6.33,
-"property": 6.33,
-"pct_person": 68,
-"pct_property": 48
-},
-"South Hadley": {
-"pop": 18513,
-"months": 12,
-"ok": true,
-"person": 6.75,
-"property": 8.16,
-"pct_person": 72,
-"pct_property": 65
-},
-"Gloucester": {
-"pop": 30595,
-"months": 12,
-"ok": true,
-"person": 6.9,
-"property": 8.73,
-"pct_person": 73,
-"pct_property": 69
-},
-"Lynn": {
-"pop": 103819,
-"months": 12,
-"ok": true,
-"person": 14.76,
-"property": 13.99,
-"pct_person": 94,
-"pct_property": 92
-},
-"Acton": {
-"pop": 24622,
-"months": 12,
-"ok": true,
-"person": 2.32,
-"property": 4.22,
-"pct_person": 20,
-"pct_property": 22
-},
-"Cheshire": {
-"pop": 3174,
-"months": 10,
-"ok": false,
-"person": 3.4,
-"property": 3.02,
-"pct_person": null,
-"pct_property": null
-},
-"Charlton": {
-"pop": 13647,
-"months": 12,
-"ok": true,
-"person": 4.62,
-"property": 5.79,
-"pct_person": 47,
-"pct_property": 40
-},
-"Taunton": {
-"pop": 62418,
-"months": 12,
-"ok": true,
-"person": 9.47,
-"property": 11.52,
-"pct_person": 83,
-"pct_property": 86
-},
-"Manchester-by-the-Sea": {
-"pop": 5473,
-"months": 12,
-"ok": true,
-"person": 1.46,
-"property": 2.92,
-"pct_person": 4,
-"pct_property": 10
-},
-"Rockport": {
-"pop": 7097,
-"months": 11,
-"ok": true,
-"person": 1.84,
-"property": 1.38,
-"pct_person": 13,
-"pct_property": 1
-},
-"West Newbury": {
-"pop": 4712,
-"months": 12,
-"ok": true,
-"person": 2.33,
-"property": 5.73,
-"pct_person": 20,
-"pct_property": 40
-},
-"Edgartown": {
-"pop": 5370,
-"months": 10,
-"ok": false,
-"person": 4.47,
-"property": 11.4,
-"pct_person": null,
-"pct_property": null
-},
-"Concord": {
-"pop": 17979,
-"months": 12,
-"ok": true,
-"person": 3.34,
-"property": 7.56,
-"pct_person": 33,
-"pct_property": 60
-},
-"Danvers": {
-"pop": 28648,
-"months": 12,
-"ok": true,
-"person": 6.7,
-"property": 8.52,
-"pct_person": 71,
-"pct_property": 68
-},
-"Lowell": {
-"pop": 121283,
-"months": 12,
-"ok": true,
-"person": 14.7,
-"property": 16.65,
-"pct_person": 94,
-"pct_property": 94
-},
-"Dunstable": {
-"pop": 3526,
-"months": 10,
-"ok": false,
-"person": 1.02,
-"property": 4.76,
-"pct_person": null,
-"pct_property": null
-},
-"Shirley": {
-"pop": 6980,
-"months": 12,
-"ok": true,
-"person": 4.01,
-"property": 3.01,
-"pct_person": 40,
-"pct_property": 10
-},
-"Clinton": {
-"pop": 15781,
-"months": 12,
-"ok": true,
-"person": 1.27,
-"property": 0.63,
-"pct_person": 3,
-"pct_property": 0
-},
-"Douglas": {
-"pop": 9544,
-"months": 12,
-"ok": true,
-"person": 4.19,
-"property": 2.62,
-"pct_person": 43,
-"pct_property": 7
-},
-"Westwood": {
-"pop": 16565,
-"months": 12,
-"ok": true,
-"person": 2.41,
-"property": 9.3,
-"pct_person": 22,
-"pct_property": 74
 },
 "Dudley": {
 "pop": 11971,
@@ -2108,168 +470,6 @@
 "property": 11.2,
 "pct_person": 83,
 "pct_property": 84
-},
-"Westhampton": {
-"pop": 1633,
-"months": 8,
-"ok": false,
-"person": 2.76,
-"property": 2.76,
-"pct_person": null,
-"pct_property": null
-},
-"Melrose": {
-"pop": 29912,
-"months": 12,
-"ok": true,
-"person": 5.95,
-"property": 7.46,
-"pct_person": 64,
-"pct_property": 59
-},
-"Townsend": {
-"pop": 9225,
-"months": 12,
-"ok": true,
-"person": 3.58,
-"property": 5.53,
-"pct_person": 36,
-"pct_property": 38
-},
-"Wrentham": {
-"pop": 12572,
-"months": 12,
-"ok": true,
-"person": 4.45,
-"property": 11.45,
-"pct_person": 46,
-"pct_property": 85
-},
-"Shutesbury": {
-"pop": 1716,
-"months": 1,
-"ok": false,
-"person": 6.99,
-"property": 0.0,
-"pct_person": null,
-"pct_property": null
-},
-"Mattapoisett": {
-"pop": 6809,
-"months": 12,
-"ok": true,
-"person": 2.79,
-"property": 6.02,
-"pct_person": 27,
-"pct_property": 44
-},
-"Pembroke": {
-"pop": 18398,
-"months": 12,
-"ok": true,
-"person": 2.23,
-"property": 4.08,
-"pct_person": 19,
-"pct_property": 20
-},
-"Winthrop": {
-"pop": 18566,
-"months": 12,
-"ok": true,
-"person": 5.76,
-"property": 7.76,
-"pct_person": 63,
-"pct_property": 62
-},
-"Auburn": {
-"pop": 17394,
-"months": 12,
-"ok": true,
-"person": 6.55,
-"property": 9.37,
-"pct_person": 70,
-"pct_property": 74
-},
-"Barre": {
-"pop": 5643,
-"months": 12,
-"ok": true,
-"person": 9.92,
-"property": 7.97,
-"pct_person": 85,
-"pct_property": 63
-},
-"Boylston": {
-"pop": 5104,
-"months": 11,
-"ok": true,
-"person": 3.85,
-"property": 2.78,
-"pct_person": 39,
-"pct_property": 8
-},
-"Lancaster": {
-"pop": 9119,
-"months": 11,
-"ok": true,
-"person": 4.31,
-"property": 4.79,
-"pct_person": 45,
-"pct_property": 30
-},
-"Lunenburg": {
-"pop": 12029,
-"months": 12,
-"ok": true,
-"person": 4.57,
-"property": 6.4,
-"pct_person": 47,
-"pct_property": 50
-},
-"Spencer": {
-"pop": 12090,
-"months": 12,
-"ok": true,
-"person": 1.49,
-"property": 3.31,
-"pct_person": 6,
-"pct_property": 14
-},
-"Marion": {
-"pop": 5328,
-"months": 12,
-"ok": true,
-"person": 6.57,
-"property": 12.01,
-"pct_person": 71,
-"pct_property": 87
-},
-"West Boylston": {
-"pop": 7994,
-"months": 12,
-"ok": true,
-"person": 1.75,
-"property": 2.63,
-"pct_person": 10,
-"pct_property": 7
-},
-"Norwood": {
-"pop": 31727,
-"months": 12,
-"ok": true,
-"person": 4.95,
-"property": 7.41,
-"pct_person": 51,
-"pct_property": 59
-},
-"Oakham": {
-"pop": 1925,
-"months": 10,
-"ok": false,
-"person": 3.74,
-"property": 3.74,
-"pct_person": null,
-"pct_property": null
 },
 "Hopedale": {
 "pop": 6061,
@@ -2487,6 +687,1554 @@
 "pct_person": 54,
 "pct_property": 72
 },
+"Westhampton": {
+"pop": 1633,
+"months": 8,
+"ok": false,
+"person": 2.76,
+"property": 2.76,
+"pct_person": null,
+"pct_property": null
+},
+"Melrose": {
+"pop": 29912,
+"months": 12,
+"ok": true,
+"person": 5.95,
+"property": 7.46,
+"pct_person": 64,
+"pct_property": 59
+},
+"Townsend": {
+"pop": 9225,
+"months": 12,
+"ok": true,
+"person": 3.58,
+"property": 5.53,
+"pct_person": 36,
+"pct_property": 38
+},
+"Wrentham": {
+"pop": 12572,
+"months": 12,
+"ok": true,
+"person": 4.45,
+"property": 11.45,
+"pct_person": 46,
+"pct_property": 85
+},
+"Shutesbury": {
+"pop": 1716,
+"months": 1,
+"ok": false,
+"person": 6.99,
+"property": 0.0,
+"pct_person": null,
+"pct_property": null
+},
+"Mattapoisett": {
+"pop": 6809,
+"months": 12,
+"ok": true,
+"person": 2.79,
+"property": 6.02,
+"pct_person": 27,
+"pct_property": 44
+},
+"Pembroke": {
+"pop": 18398,
+"months": 12,
+"ok": true,
+"person": 2.23,
+"property": 4.08,
+"pct_person": 19,
+"pct_property": 20
+},
+"Winthrop": {
+"pop": 18566,
+"months": 12,
+"ok": true,
+"person": 5.76,
+"property": 7.76,
+"pct_person": 63,
+"pct_property": 62
+},
+"Auburn": {
+"pop": 17394,
+"months": 12,
+"ok": true,
+"person": 6.55,
+"property": 9.37,
+"pct_person": 70,
+"pct_property": 74
+},
+"Barre": {
+"pop": 5643,
+"months": 12,
+"ok": true,
+"person": 9.92,
+"property": 7.97,
+"pct_person": 85,
+"pct_property": 63
+},
+"Boylston": {
+"pop": 5104,
+"months": 11,
+"ok": true,
+"person": 3.85,
+"property": 2.78,
+"pct_person": 39,
+"pct_property": 8
+},
+"Lancaster": {
+"pop": 9119,
+"months": 11,
+"ok": true,
+"person": 4.31,
+"property": 4.79,
+"pct_person": 45,
+"pct_property": 30
+},
+"Lunenburg": {
+"pop": 12029,
+"months": 12,
+"ok": true,
+"person": 4.57,
+"property": 6.4,
+"pct_person": 47,
+"pct_property": 50
+},
+"Spencer": {
+"pop": 12090,
+"months": 12,
+"ok": true,
+"person": 1.49,
+"property": 3.31,
+"pct_person": 6,
+"pct_property": 14
+},
+"Marion": {
+"pop": 5328,
+"months": 12,
+"ok": true,
+"person": 6.57,
+"property": 12.01,
+"pct_person": 71,
+"pct_property": 87
+},
+"West Boylston": {
+"pop": 7994,
+"months": 12,
+"ok": true,
+"person": 1.75,
+"property": 2.63,
+"pct_person": 10,
+"pct_property": 7
+},
+"Norwood": {
+"pop": 31727,
+"months": 12,
+"ok": true,
+"person": 4.95,
+"property": 7.41,
+"pct_person": 51,
+"pct_property": 59
+},
+"Oakham": {
+"pop": 1925,
+"months": 10,
+"ok": false,
+"person": 3.74,
+"property": 3.74,
+"pct_person": null,
+"pct_property": null
+},
+"Amherst": {
+"pop": 45764,
+"months": 12,
+"ok": true,
+"person": 3.39,
+"property": 4.02,
+"pct_person": 34,
+"pct_property": 19
+},
+"Chesterfield": {
+"pop": 1171,
+"months": 4,
+"ok": false,
+"person": 0.0,
+"property": 5.12,
+"pct_person": null,
+"pct_property": null
+},
+"Yarmouth": {
+"pop": 25197,
+"months": 12,
+"ok": true,
+"person": 8.45,
+"property": 9.45,
+"pct_person": 79,
+"pct_property": 76
+},
+"Wareham": {
+"pop": 23525,
+"months": 12,
+"ok": true,
+"person": 10.71,
+"property": 13.6,
+"pct_person": 88,
+"pct_property": 90
+},
+"Dartmouth": {
+"pop": 34759,
+"months": 12,
+"ok": true,
+"person": 12.23,
+"property": 10.04,
+"pct_person": 91,
+"pct_property": 79
+},
+"Hampden": {
+"pop": 4953,
+"months": 12,
+"ok": true,
+"person": 3.84,
+"property": 3.03,
+"pct_person": 39,
+"pct_property": 11
+},
+"Otis": {
+"pop": 1615,
+"months": 8,
+"ok": false,
+"person": 6.5,
+"property": 8.36,
+"pct_person": null,
+"pct_property": null
+},
+"Easton": {
+"pop": 25625,
+"months": 12,
+"ok": true,
+"person": 5.74,
+"property": 7.14,
+"pct_person": 62,
+"pct_property": 57
+},
+"Phillipston": {
+"pop": 1763,
+"months": 6,
+"ok": false,
+"person": 0.0,
+"property": 4.54,
+"pct_person": null,
+"pct_property": null
+},
+"Boxford": {
+"pop": 8348,
+"months": 7,
+"ok": false,
+"person": 0.21,
+"property": 1.44,
+"pct_person": null,
+"pct_property": null
+},
+"Ashfield": {
+"pop": 1685,
+"months": 7,
+"ok": false,
+"person": 0.0,
+"property": 8.14,
+"pct_person": null,
+"pct_property": null
+},
+"Longmeadow": {
+"pop": 15646,
+"months": 12,
+"ok": true,
+"person": 1.6,
+"property": 5.18,
+"pct_person": 7,
+"pct_property": 35
+},
+"Burlington": {
+"pop": 27159,
+"months": 12,
+"ok": true,
+"person": 4.16,
+"property": 11.12,
+"pct_person": 43,
+"pct_property": 83
+},
+"Swampscott": {
+"pop": 15761,
+"months": 12,
+"ok": true,
+"person": 3.55,
+"property": 8.06,
+"pct_person": 35,
+"pct_property": 64
+},
+"Wilbraham": {
+"pop": 14645,
+"months": 12,
+"ok": true,
+"person": 6.96,
+"property": 9.08,
+"pct_person": 74,
+"pct_property": 72
+},
+"Wenham": {
+"pop": 4934,
+"months": 11,
+"ok": true,
+"person": 2.65,
+"property": 1.99,
+"pct_person": 25,
+"pct_property": 3
+},
+"Andover": {
+"pop": 36920,
+"months": 12,
+"ok": true,
+"person": 3.3,
+"property": 6.37,
+"pct_person": 33,
+"pct_property": 49
+},
+"Lawrence": {
+"pop": 89201,
+"months": 12,
+"ok": true,
+"person": 9.41,
+"property": 11.1,
+"pct_person": 82,
+"pct_property": 83
+},
+"Groton": {
+"pop": 11615,
+"months": 12,
+"ok": true,
+"person": 1.46,
+"property": 3.53,
+"pct_person": 4,
+"pct_property": 15
+},
+"Hopkinton": {
+"pop": 20233,
+"months": 12,
+"ok": true,
+"person": 2.72,
+"property": 2.87,
+"pct_person": 26,
+"pct_property": 9
+},
+"Winchester": {
+"pop": 24154,
+"months": 12,
+"ok": true,
+"person": 0.87,
+"property": 4.39,
+"pct_person": 0,
+"pct_property": 25
+},
+"Lanesborough": {
+"pop": 2996,
+"months": 12,
+"ok": true,
+"person": 8.01,
+"property": 7.34,
+"pct_person": 77,
+"pct_property": 58
+},
+"Natick": {
+"pop": 37320,
+"months": 12,
+"ok": true,
+"person": 5.98,
+"property": 10.69,
+"pct_person": 66,
+"pct_property": 82
+},
+"Foxborough": {
+"pop": 18788,
+"months": 12,
+"ok": true,
+"person": 8.36,
+"property": 8.25,
+"pct_person": 78,
+"pct_property": 66
+},
+"Holbrook": {
+"pop": 11467,
+"months": 12,
+"ok": true,
+"person": 10.12,
+"property": 13.52,
+"pct_person": 86,
+"pct_property": 89
+},
+"Hanson": {
+"pop": 10712,
+"months": 12,
+"ok": true,
+"person": 4.29,
+"property": 4.11,
+"pct_person": 44,
+"pct_property": 21
+},
+"Scituate": {
+"pop": 19677,
+"months": 12,
+"ok": true,
+"person": 1.47,
+"property": 1.73,
+"pct_person": 5,
+"pct_property": 3
+},
+"West Bridgewater": {
+"pop": 7764,
+"months": 12,
+"ok": true,
+"person": 4.77,
+"property": 6.57,
+"pct_person": 49,
+"pct_property": 52
+},
+"Dighton": {
+"pop": 8291,
+"months": 12,
+"ok": true,
+"person": 3.74,
+"property": 4.58,
+"pct_person": 38,
+"pct_property": 27
+},
+"Worthington": {
+"pop": 1178,
+"months": 1,
+"ok": false,
+"person": 0.0,
+"property": 10.19,
+"pct_person": null,
+"pct_property": null
+},
+"Brimfield": {
+"pop": 3734,
+"months": 12,
+"ok": true,
+"person": 1.61,
+"property": 2.41,
+"pct_person": 8,
+"pct_property": 5
+},
+"East Longmeadow": {
+"pop": 16499,
+"months": 12,
+"ok": true,
+"person": 4.91,
+"property": 8.55,
+"pct_person": 50,
+"pct_property": 68
+},
+"Millbury": {
+"pop": 14227,
+"months": 12,
+"ok": true,
+"person": 5.13,
+"property": 6.47,
+"pct_person": 53,
+"pct_property": 50
+},
+"Sterling": {
+"pop": 8374,
+"months": 12,
+"ok": true,
+"person": 4.06,
+"property": 2.51,
+"pct_person": 41,
+"pct_property": 6
+},
+"Quincy": {
+"pop": 103649,
+"months": 12,
+"ok": true,
+"person": 9.55,
+"property": 15.6,
+"pct_person": 84,
+"pct_property": 93
+},
+"Harvard": {
+"pop": 7025,
+"months": 12,
+"ok": true,
+"person": 1.57,
+"property": 5.55,
+"pct_person": 7,
+"pct_property": 38
+},
+"Colrain": {
+"pop": 1653,
+"months": 0,
+"ok": false,
+"person": 0.0,
+"property": 0.0,
+"pct_person": null,
+"pct_property": null
+},
+"East Brookfield": {
+"pop": 2235,
+"months": 12,
+"ok": true,
+"person": 4.03,
+"property": 10.29,
+"pct_person": 41,
+"pct_property": 81
+},
+"Grafton": {
+"pop": 20477,
+"months": 12,
+"ok": true,
+"person": 2.34,
+"property": 2.1,
+"pct_person": 21,
+"pct_property": 4
+},
+"Williamsburg": {
+"pop": 2469,
+"months": 11,
+"ok": true,
+"person": 1.77,
+"property": 6.19,
+"pct_person": 11,
+"pct_property": 47
+},
+"Dedham": {
+"pop": 25484,
+"months": 12,
+"ok": true,
+"person": 5.06,
+"property": 9.38,
+"pct_person": 53,
+"pct_property": 75
+},
+"Bernardston": {
+"pop": 2847,
+"months": 11,
+"ok": true,
+"person": 1.92,
+"property": 5.36,
+"pct_person": 14,
+"pct_property": 37
+},
+"Dennis": {
+"pop": 14870,
+"months": 12,
+"ok": true,
+"person": 9.62,
+"property": 10.02,
+"pct_person": 85,
+"pct_property": 78
+},
+"Falmouth": {
+"pop": 33315,
+"months": 12,
+"ok": true,
+"person": 9.67,
+"property": 10.33,
+"pct_person": 85,
+"pct_property": 81
+},
+"Granville": {
+"pop": 1537,
+"months": 5,
+"ok": false,
+"person": 4.68,
+"property": 4.68,
+"pct_person": null,
+"pct_property": null
+},
+"New Marlborough": {
+"pop": 1497,
+"months": 7,
+"ok": false,
+"person": 8.02,
+"property": 5.73,
+"pct_person": null,
+"pct_property": null
+},
+"Ashburnham": {
+"pop": 6559,
+"months": 12,
+"ok": true,
+"person": 5.34,
+"property": 6.56,
+"pct_person": 58,
+"pct_property": 51
+},
+"Lincoln": {
+"pop": 6983,
+"months": 10,
+"ok": false,
+"person": 1.37,
+"property": 2.75,
+"pct_person": null,
+"pct_property": null
+},
+"Salem": {
+"pop": 46067,
+"months": 12,
+"ok": true,
+"person": 10.57,
+"property": 14.44,
+"pct_person": 87,
+"pct_property": 93
+},
+"Seekonk": {
+"pop": 15965,
+"months": 12,
+"ok": true,
+"person": 5.95,
+"property": 10.08,
+"pct_person": 64,
+"pct_property": 79
+},
+"Arlington": {
+"pop": 47223,
+"months": 12,
+"ok": true,
+"person": 1.8,
+"property": 4.76,
+"pct_person": 12,
+"pct_property": 29
+},
+"Methuen": {
+"pop": 54591,
+"months": 12,
+"ok": true,
+"person": 4.32,
+"property": 4.25,
+"pct_person": 45,
+"pct_property": 23
+},
+"Newbury": {
+"pop": 6902,
+"months": 12,
+"ok": true,
+"person": 4.93,
+"property": 5.65,
+"pct_person": 51,
+"pct_property": 39
+},
+"Everett": {
+"pop": 52437,
+"months": 12,
+"ok": true,
+"person": 6.45,
+"property": 12.21,
+"pct_person": 69,
+"pct_property": 88
+},
+"Reading": {
+"pop": 26103,
+"months": 12,
+"ok": true,
+"person": 1.46,
+"property": 5.63,
+"pct_person": 4,
+"pct_property": 39
+},
+"Carlisle": {
+"pop": 5324,
+"months": 12,
+"ok": true,
+"person": 2.07,
+"property": 4.88,
+"pct_person": 16,
+"pct_property": 31
+},
+"Holliston": {
+"pop": 15399,
+"months": 12,
+"ok": true,
+"person": 1.56,
+"property": 1.56,
+"pct_person": 6,
+"pct_property": 2
+},
+"Brookline": {
+"pop": 63981,
+"months": 12,
+"ok": true,
+"person": 2.92,
+"property": 5.89,
+"pct_person": 29,
+"pct_property": 41
+},
+"Braintree": {
+"pop": 39044,
+"months": 12,
+"ok": true,
+"person": 6.38,
+"property": 10.55,
+"pct_person": 68,
+"pct_property": 82
+},
+"Randolph": {
+"pop": 35056,
+"months": 12,
+"ok": true,
+"person": 7.02,
+"property": 11.32,
+"pct_person": 74,
+"pct_property": 85
+},
+"Newton": {
+"pop": 90939,
+"months": 12,
+"ok": true,
+"person": 2.55,
+"property": 5.53,
+"pct_person": 24,
+"pct_property": 38
+},
+"Duxbury": {
+"pop": 16407,
+"months": 12,
+"ok": true,
+"person": 2.07,
+"property": 4.27,
+"pct_person": 16,
+"pct_property": 23
+},
+"Rockland": {
+"pop": 17643,
+"months": 12,
+"ok": true,
+"person": 5.67,
+"property": 4.14,
+"pct_person": 62,
+"pct_property": 22
+},
+"Norwell": {
+"pop": 11480,
+"months": 11,
+"ok": true,
+"person": 2.38,
+"property": 3.04,
+"pct_person": 22,
+"pct_property": 11
+},
+"Hardwick": {
+"pop": 2730,
+"months": 10,
+"ok": false,
+"person": 6.15,
+"property": 3.08,
+"pct_person": null,
+"pct_property": null
+},
+"Great Barrington": {
+"pop": 7263,
+"months": 12,
+"ok": true,
+"person": 10.74,
+"property": 7.71,
+"pct_person": 88,
+"pct_property": 62
+},
+"New Braintree": {
+"pop": 1012,
+"months": 8,
+"ok": false,
+"person": 8.89,
+"property": 8.89,
+"pct_person": null,
+"pct_property": null
+},
+"Northbridge": {
+"pop": 16776,
+"months": 12,
+"ok": true,
+"person": 3.22,
+"property": 5.13,
+"pct_person": 32,
+"pct_property": 35
+},
+"Royalston": {
+"pop": 1298,
+"months": 5,
+"ok": false,
+"person": 0.0,
+"property": 3.7,
+"pct_person": null,
+"pct_property": null
+},
+"Rutland": {
+"pop": 9754,
+"months": 12,
+"ok": true,
+"person": 4.92,
+"property": 5.02,
+"pct_person": 51,
+"pct_property": 32
+},
+"Carver": {
+"pop": 11831,
+"months": 12,
+"ok": true,
+"person": 5.41,
+"property": 6.17,
+"pct_person": 59,
+"pct_property": 47
+},
+"Mansfield": {
+"pop": 24070,
+"months": 12,
+"ok": true,
+"person": 6.07,
+"property": 6.9,
+"pct_person": 67,
+"pct_property": 54
+},
+"Dover": {
+"pop": 6077,
+"months": 11,
+"ok": true,
+"person": 1.62,
+"property": 5.03,
+"pct_person": 8,
+"pct_property": 33
+},
+"Adams": {
+"pop": 7954,
+"months": 12,
+"ok": true,
+"person": 11.32,
+"property": 16.72,
+"pct_person": 89,
+"pct_property": 94
+},
+"Abington": {
+"pop": 17052,
+"months": 12,
+"ok": true,
+"person": 5.86,
+"property": 7.62,
+"pct_person": 63,
+"pct_property": 61
+},
+"Norton": {
+"pop": 19383,
+"months": 12,
+"ok": true,
+"person": 3.04,
+"property": 1.24,
+"pct_person": 31,
+"pct_property": 0
+},
+"Sutton": {
+"pop": 9637,
+"months": 12,
+"ok": true,
+"person": 4.46,
+"property": 2.49,
+"pct_person": 46,
+"pct_property": 5
+},
+"Chelmsford": {
+"pop": 37003,
+"months": 12,
+"ok": true,
+"person": 4.08,
+"property": 5.4,
+"pct_person": 42,
+"pct_property": 37
+},
+"North Brookfield": {
+"pop": 4796,
+"months": 12,
+"ok": true,
+"person": 5.0,
+"property": 3.54,
+"pct_person": 53,
+"pct_property": 16
+},
+"Acushnet": {
+"pop": 10708,
+"months": 12,
+"ok": true,
+"person": 5.6,
+"property": 5.23,
+"pct_person": 61,
+"pct_property": 36
+},
+"Bedford": {
+"pop": 14988,
+"months": 12,
+"ok": true,
+"person": 1.87,
+"property": 4.14,
+"pct_person": 13,
+"pct_property": 22
+},
+"Brookfield": {
+"pop": 3507,
+"months": 11,
+"ok": true,
+"person": 7.78,
+"property": 5.29,
+"pct_person": 76,
+"pct_property": 36
+},
+"Dracut": {
+"pop": 32999,
+"months": 12,
+"ok": true,
+"person": 3.97,
+"property": 4.73,
+"pct_person": 40,
+"pct_property": 29
+},
+"Essex": {
+"pop": 3771,
+"months": 12,
+"ok": true,
+"person": 2.39,
+"property": 3.71,
+"pct_person": 22,
+"pct_property": 18
+},
+"Avon": {
+"pop": 4795,
+"months": 12,
+"ok": true,
+"person": 6.26,
+"property": 13.56,
+"pct_person": 67,
+"pct_property": 89
+},
+"Sherborn": {
+"pop": 4496,
+"months": 11,
+"ok": true,
+"person": 1.94,
+"property": 1.46,
+"pct_person": 15,
+"pct_property": 1
+},
+"Hubbardston": {
+"pop": 4450,
+"months": 12,
+"ok": true,
+"person": 2.7,
+"property": 5.62,
+"pct_person": 25,
+"pct_property": 39
+},
+"Bellingham": {
+"pop": 18222,
+"months": 12,
+"ok": true,
+"person": 5.93,
+"property": 9.33,
+"pct_person": 64,
+"pct_property": 74
+},
+"Stoughton": {
+"pop": 29430,
+"months": 12,
+"ok": true,
+"person": 8.53,
+"property": 10.53,
+"pct_person": 80,
+"pct_property": 82
+},
+"Tyngsborough": {
+"pop": 12843,
+"months": 12,
+"ok": true,
+"person": 2.65,
+"property": 5.06,
+"pct_person": 25,
+"pct_property": 34
+},
+"Wakefield": {
+"pop": 29706,
+"months": 12,
+"ok": true,
+"person": 2.9,
+"property": 4.65,
+"pct_person": 29,
+"pct_property": 28
+},
+"Waltham": {
+"pop": 66089,
+"months": 12,
+"ok": true,
+"person": 6.9,
+"property": 9.37,
+"pct_person": 73,
+"pct_property": 74
+},
+"Brockton": {
+"pop": 105571,
+"months": 12,
+"ok": true,
+"person": 15.08,
+"property": 18.09,
+"pct_person": 95,
+"pct_property": 96
+},
+"Canton": {
+"pop": 25290,
+"months": 12,
+"ok": true,
+"person": 5.26,
+"property": 7.2,
+"pct_person": 57,
+"pct_property": 57
+},
+"Hinsdale": {
+"pop": 1886,
+"months": 8,
+"ok": false,
+"person": 6.36,
+"property": 1.59,
+"pct_person": null,
+"pct_property": null
+},
+"Medway": {
+"pop": 13993,
+"months": 12,
+"ok": true,
+"person": 2.79,
+"property": 3.29,
+"pct_person": 27,
+"pct_property": 14
+},
+"East Bridgewater": {
+"pop": 14502,
+"months": 12,
+"ok": true,
+"person": 3.03,
+"property": 4.34,
+"pct_person": 31,
+"pct_property": 25
+},
+"Wellesley": {
+"pop": 31811,
+"months": 12,
+"ok": true,
+"person": 1.82,
+"property": 3.9,
+"pct_person": 12,
+"pct_property": 18
+},
+"Hingham": {
+"pop": 24385,
+"months": 12,
+"ok": true,
+"person": 3.77,
+"property": 6.68,
+"pct_person": 38,
+"pct_property": 53
+},
+"Marshfield": {
+"pop": 26033,
+"months": 12,
+"ok": true,
+"person": 1.96,
+"property": 3.42,
+"pct_person": 15,
+"pct_property": 15
+},
+"Wales": {
+"pop": 1823,
+"months": 5,
+"ok": false,
+"person": 0.0,
+"property": 3.95,
+"pct_person": null,
+"pct_property": null
+},
+"Revere": {
+"pop": 60265,
+"months": 12,
+"ok": true,
+"person": 9.14,
+"property": 11.53,
+"pct_person": 82,
+"pct_property": 86
+},
+"Berlin": {
+"pop": 3524,
+"months": 9,
+"ok": false,
+"person": 1.14,
+"property": 1.14,
+"pct_person": null,
+"pct_property": null
+},
+"Blackstone": {
+"pop": 9395,
+"months": 12,
+"ok": true,
+"person": 4.15,
+"property": 3.41,
+"pct_person": 42,
+"pct_property": 14
+},
+"Chicopee": {
+"pop": 55222,
+"months": 12,
+"ok": true,
+"person": 16.84,
+"property": 15.66,
+"pct_person": 97,
+"pct_property": 93
+},
+"Pepperell": {
+"pop": 11924,
+"months": 12,
+"ok": true,
+"person": 4.95,
+"property": 4.95,
+"pct_person": 51,
+"pct_property": 32
+},
+"Sturbridge": {
+"pop": 10129,
+"months": 12,
+"ok": true,
+"person": 6.71,
+"property": 10.76,
+"pct_person": 72,
+"pct_property": 83
+},
+"Weston": {
+"pop": 11975,
+"months": 12,
+"ok": true,
+"person": 1.67,
+"property": 5.18,
+"pct_person": 9,
+"pct_property": 35
+},
+"Warren": {
+"pop": 5103,
+"months": 12,
+"ok": true,
+"person": 6.86,
+"property": 6.07,
+"pct_person": 73,
+"pct_property": 46
+},
+"Sharon": {
+"pop": 18765,
+"months": 12,
+"ok": true,
+"person": 0.8,
+"property": 3.04,
+"pct_person": 0,
+"pct_property": 11
+},
+"Worcester": {
+"pop": 212985,
+"months": 9,
+"ok": false,
+"person": 1.28,
+"property": 1.01,
+"pct_person": null,
+"pct_property": null
+},
+"Mendon": {
+"pop": 6479,
+"months": 12,
+"ok": true,
+"person": 4.78,
+"property": 8.33,
+"pct_person": 49,
+"pct_property": 67
+},
+"Milford": {
+"pop": 30634,
+"months": 12,
+"ok": true,
+"person": 8.32,
+"property": 8.19,
+"pct_person": 78,
+"pct_property": 65
+},
+"Ludlow": {
+"pop": 21153,
+"months": 12,
+"ok": true,
+"person": 3.59,
+"property": 5.81,
+"pct_person": 36,
+"pct_property": 40
+},
+"Easthampton": {
+"pop": 16018,
+"months": 12,
+"ok": true,
+"person": 3.68,
+"property": 6.49,
+"pct_person": 37,
+"pct_property": 51
+},
+"Brewster": {
+"pop": 10453,
+"months": 12,
+"ok": true,
+"person": 1.82,
+"property": 6.03,
+"pct_person": 12,
+"pct_property": 44
+},
+"Wellfleet": {
+"pop": 3655,
+"months": 12,
+"ok": true,
+"person": 3.01,
+"property": 7.39,
+"pct_person": 31,
+"pct_property": 58
+},
+"North Adams": {
+"pop": 12427,
+"months": 12,
+"ok": true,
+"person": 27.92,
+"property": 25.75,
+"pct_person": 99,
+"pct_property": 99
+},
+"Sunderland": {
+"pop": 3621,
+"months": 11,
+"ok": true,
+"person": 6.33,
+"property": 6.33,
+"pct_person": 68,
+"pct_property": 48
+},
+"South Hadley": {
+"pop": 18513,
+"months": 12,
+"ok": true,
+"person": 6.75,
+"property": 8.16,
+"pct_person": 72,
+"pct_property": 65
+},
+"Gloucester": {
+"pop": 30595,
+"months": 12,
+"ok": true,
+"person": 6.9,
+"property": 8.73,
+"pct_person": 73,
+"pct_property": 69
+},
+"Lynn": {
+"pop": 103819,
+"months": 12,
+"ok": true,
+"person": 14.76,
+"property": 13.99,
+"pct_person": 94,
+"pct_property": 92
+},
+"Acton": {
+"pop": 24622,
+"months": 12,
+"ok": true,
+"person": 2.32,
+"property": 4.22,
+"pct_person": 20,
+"pct_property": 22
+},
+"Cheshire": {
+"pop": 3174,
+"months": 10,
+"ok": false,
+"person": 3.4,
+"property": 3.02,
+"pct_person": null,
+"pct_property": null
+},
+"Charlton": {
+"pop": 13647,
+"months": 12,
+"ok": true,
+"person": 4.62,
+"property": 5.79,
+"pct_person": 47,
+"pct_property": 40
+},
+"Taunton": {
+"pop": 62418,
+"months": 12,
+"ok": true,
+"person": 9.47,
+"property": 11.52,
+"pct_person": 83,
+"pct_property": 86
+},
+"Manchester-by-the-Sea": {
+"pop": 5473,
+"months": 12,
+"ok": true,
+"person": 1.46,
+"property": 2.92,
+"pct_person": 4,
+"pct_property": 10
+},
+"Rockport": {
+"pop": 7097,
+"months": 11,
+"ok": true,
+"person": 1.84,
+"property": 1.38,
+"pct_person": 13,
+"pct_property": 1
+},
+"West Newbury": {
+"pop": 4712,
+"months": 12,
+"ok": true,
+"person": 2.33,
+"property": 5.73,
+"pct_person": 20,
+"pct_property": 40
+},
+"Edgartown": {
+"pop": 5370,
+"months": 10,
+"ok": false,
+"person": 4.47,
+"property": 11.4,
+"pct_person": null,
+"pct_property": null
+},
+"Concord": {
+"pop": 17979,
+"months": 12,
+"ok": true,
+"person": 3.34,
+"property": 7.56,
+"pct_person": 33,
+"pct_property": 60
+},
+"Danvers": {
+"pop": 28648,
+"months": 12,
+"ok": true,
+"person": 6.7,
+"property": 8.52,
+"pct_person": 71,
+"pct_property": 68
+},
+"Lowell": {
+"pop": 121283,
+"months": 12,
+"ok": true,
+"person": 14.7,
+"property": 16.65,
+"pct_person": 94,
+"pct_property": 94
+},
+"Dunstable": {
+"pop": 3526,
+"months": 10,
+"ok": false,
+"person": 1.02,
+"property": 4.76,
+"pct_person": null,
+"pct_property": null
+},
+"Shirley": {
+"pop": 6980,
+"months": 12,
+"ok": true,
+"person": 4.01,
+"property": 3.01,
+"pct_person": 40,
+"pct_property": 10
+},
+"Clinton": {
+"pop": 15781,
+"months": 12,
+"ok": true,
+"person": 1.27,
+"property": 0.63,
+"pct_person": 3,
+"pct_property": 0
+},
+"Douglas": {
+"pop": 9544,
+"months": 12,
+"ok": true,
+"person": 4.19,
+"property": 2.62,
+"pct_person": 43,
+"pct_property": 7
+},
+"Westwood": {
+"pop": 16565,
+"months": 12,
+"ok": true,
+"person": 2.41,
+"property": 9.3,
+"pct_person": 22,
+"pct_property": 74
+},
+"Hull": {
+"pop": 10302,
+"months": 12,
+"ok": true,
+"person": 5.92,
+"property": 8.83,
+"pct_person": 64,
+"pct_property": 71
+},
+"North Reading": {
+"pop": 16563,
+"months": 12,
+"ok": true,
+"person": 2.11,
+"property": 3.62,
+"pct_person": 17,
+"pct_property": 17
+},
+"Tewksbury": {
+"pop": 31883,
+"months": 12,
+"ok": true,
+"person": 7.43,
+"property": 6.77,
+"pct_person": 75,
+"pct_property": 54
+},
+"Maynard": {
+"pop": 10815,
+"months": 12,
+"ok": true,
+"person": 6.29,
+"property": 8.04,
+"pct_person": 67,
+"pct_property": 64
+},
+"Walpole": {
+"pop": 26289,
+"months": 12,
+"ok": true,
+"person": 5.17,
+"property": 6.58,
+"pct_person": 55,
+"pct_property": 52
+},
+"Southampton": {
+"pop": 6171,
+"months": 12,
+"ok": true,
+"person": 2.43,
+"property": 7.29,
+"pct_person": 23,
+"pct_property": 58
+},
+"Wayland": {
+"pop": 14051,
+"months": 12,
+"ok": true,
+"person": 1.71,
+"property": 4.34,
+"pct_person": 10,
+"pct_property": 25
+},
+"Halifax": {
+"pop": 7775,
+"months": 12,
+"ok": true,
+"person": 4.63,
+"property": 6.05,
+"pct_person": 47,
+"pct_property": 44
+},
+"Needham": {
+"pop": 33018,
+"months": 12,
+"ok": true,
+"person": 2.76,
+"property": 6.63,
+"pct_person": 26,
+"pct_property": 53
+},
+"Lakeville": {
+"pop": 12414,
+"months": 12,
+"ok": true,
+"person": 3.3,
+"property": 4.27,
+"pct_person": 33,
+"pct_property": 23
+},
+"Monson": {
+"pop": 8151,
+"months": 12,
+"ok": true,
+"person": 8.96,
+"property": 4.78,
+"pct_person": 81,
+"pct_property": 30
+},
+"Millville": {
+"pop": 3184,
+"months": 10,
+"ok": false,
+"person": 3.02,
+"property": 3.02,
+"pct_person": null,
+"pct_property": null
+},
+"Uxbridge": {
+"pop": 14793,
+"months": 12,
+"ok": true,
+"person": 4.26,
+"property": 4.12,
+"pct_person": 44,
+"pct_property": 21
+},
+"Webster": {
+"pop": 17790,
+"months": 12,
+"ok": true,
+"person": 15.29,
+"property": 10.23,
+"pct_person": 96,
+"pct_property": 80
+},
+"Westborough": {
+"pop": 22871,
+"months": 12,
+"ok": true,
+"person": 10.23,
+"property": 7.56,
+"pct_person": 87,
+"pct_property": 60
+},
+"Plainville": {
+"pop": 10074,
+"months": 12,
+"ok": true,
+"person": 7.74,
+"property": 11.81,
+"pct_person": 76,
+"pct_property": 87
+},
 "Fitchburg": {
 "pop": 42153,
 "months": 12,
@@ -2522,132 +2270,6 @@
 "property": 2.36,
 "pct_person": 14,
 "pct_property": 4
-},
-"Lexington": {
-"pop": 34738,
-"months": 12,
-"ok": true,
-"person": 1.61,
-"property": 6.3,
-"pct_person": 8,
-"pct_property": 48
-},
-"Medford": {
-"pop": 59842,
-"months": 12,
-"ok": true,
-"person": 6.75,
-"property": 8.44,
-"pct_person": 72,
-"pct_property": 67
-},
-"Egremont": {
-"pop": 1376,
-"months": 7,
-"ok": false,
-"person": 9.97,
-"property": 2.49,
-"pct_person": null,
-"pct_property": null
-},
-"Watertown": {
-"pop": 35871,
-"months": 12,
-"ok": true,
-"person": 5.63,
-"property": 11.51,
-"pct_person": 61,
-"pct_property": 86
-},
-"Ware": {
-"pop": 10169,
-"months": 12,
-"ok": true,
-"person": 11.8,
-"property": 5.02,
-"pct_person": 90,
-"pct_property": 32
-},
-"Cohasset": {
-"pop": 8548,
-"months": 12,
-"ok": true,
-"person": 2.92,
-"property": 4.45,
-"pct_person": 29,
-"pct_property": 26
-},
-"Medfield": {
-"pop": 13434,
-"months": 12,
-"ok": true,
-"person": 2.16,
-"property": 3.42,
-"pct_person": 18,
-"pct_property": 15
-},
-"Kingston": {
-"pop": 14615,
-"months": 12,
-"ok": true,
-"person": 5.95,
-"property": 8.69,
-"pct_person": 64,
-"pct_property": 69
-},
-"Norfolk": {
-"pop": 12033,
-"months": 12,
-"ok": true,
-"person": 1.75,
-"property": 3.24,
-"pct_person": 10,
-"pct_property": 12
-},
-"Plympton": {
-"pop": 2965,
-"months": 11,
-"ok": true,
-"person": 5.52,
-"property": 5.89,
-"pct_person": 60,
-"pct_property": 41
-},
-"Middleborough": {
-"pop": 24927,
-"months": 12,
-"ok": true,
-"person": 10.15,
-"property": 9.75,
-"pct_person": 86,
-"pct_property": 77
-},
-"West Tisbury": {
-"pop": 3662,
-"months": 10,
-"ok": false,
-"person": 3.28,
-"property": 2.62,
-"pct_person": null,
-"pct_property": null
-},
-"Bolton": {
-"pop": 5830,
-"months": 12,
-"ok": true,
-"person": 2.57,
-"property": 6.17,
-"pct_person": 24,
-"pct_property": 47
-},
-"Leicester": {
-"pop": 11234,
-"months": 12,
-"ok": true,
-"person": 5.34,
-"property": 7.12,
-"pct_person": 58,
-"pct_property": 57
 },
 "Barnstable": {
 "pop": 49944,
@@ -2810,6 +2432,384 @@
 "property": 14.31,
 "pct_person": null,
 "pct_property": null
+},
+"Lexington": {
+"pop": 34738,
+"months": 12,
+"ok": true,
+"person": 1.61,
+"property": 6.3,
+"pct_person": 8,
+"pct_property": 48
+},
+"Medford": {
+"pop": 59842,
+"months": 12,
+"ok": true,
+"person": 6.75,
+"property": 8.44,
+"pct_person": 72,
+"pct_property": 67
+},
+"Egremont": {
+"pop": 1376,
+"months": 7,
+"ok": false,
+"person": 9.97,
+"property": 2.49,
+"pct_person": null,
+"pct_property": null
+},
+"Watertown": {
+"pop": 35871,
+"months": 12,
+"ok": true,
+"person": 5.63,
+"property": 11.51,
+"pct_person": 61,
+"pct_property": 86
+},
+"Ware": {
+"pop": 10169,
+"months": 12,
+"ok": true,
+"person": 11.8,
+"property": 5.02,
+"pct_person": 90,
+"pct_property": 32
+},
+"Cohasset": {
+"pop": 8548,
+"months": 12,
+"ok": true,
+"person": 2.92,
+"property": 4.45,
+"pct_person": 29,
+"pct_property": 26
+},
+"Medfield": {
+"pop": 13434,
+"months": 12,
+"ok": true,
+"person": 2.16,
+"property": 3.42,
+"pct_person": 18,
+"pct_property": 15
+},
+"Kingston": {
+"pop": 14615,
+"months": 12,
+"ok": true,
+"person": 5.95,
+"property": 8.69,
+"pct_person": 64,
+"pct_property": 69
+},
+"Norfolk": {
+"pop": 12033,
+"months": 12,
+"ok": true,
+"person": 1.75,
+"property": 3.24,
+"pct_person": 10,
+"pct_property": 12
+},
+"Plympton": {
+"pop": 2965,
+"months": 11,
+"ok": true,
+"person": 5.52,
+"property": 5.89,
+"pct_person": 60,
+"pct_property": 41
+},
+"Middleborough": {
+"pop": 24927,
+"months": 12,
+"ok": true,
+"person": 10.15,
+"property": 9.75,
+"pct_person": 86,
+"pct_property": 77
+},
+"West Tisbury": {
+"pop": 3662,
+"months": 10,
+"ok": false,
+"person": 3.28,
+"property": 2.62,
+"pct_person": null,
+"pct_property": null
+},
+"Bolton": {
+"pop": 5830,
+"months": 12,
+"ok": true,
+"person": 2.57,
+"property": 6.17,
+"pct_person": 24,
+"pct_property": 47
+},
+"Leicester": {
+"pop": 11234,
+"months": 12,
+"ok": true,
+"person": 5.34,
+"property": 7.12,
+"pct_person": 58,
+"pct_property": 57
+},
+"Boston": {
+"pop": 671262,
+"months": 12,
+"ok": true,
+"person": 20.76,
+"property": 18.66,
+"pct_person": 97,
+"pct_property": 96
+},
+"Chelsea": {
+"pop": 40069,
+"months": 12,
+"ok": true,
+"person": 21.24,
+"property": 17.17,
+"pct_person": 98,
+"pct_property": 94
+},
+"Granby": {
+"pop": 6055,
+"months": 12,
+"ok": true,
+"person": 2.15,
+"property": 2.15,
+"pct_person": 18,
+"pct_property": 4
+},
+"Athol": {
+"pop": 12117,
+"months": 12,
+"ok": true,
+"person": 8.75,
+"property": 8.34,
+"pct_person": 81,
+"pct_property": 67
+},
+"Princeton": {
+"pop": 3614,
+"months": 8,
+"ok": false,
+"person": 4.15,
+"property": 3.74,
+"pct_person": null,
+"pct_property": null
+},
+"Upton": {
+"pop": 8574,
+"months": 12,
+"ok": true,
+"person": 2.33,
+"property": 2.8,
+"pct_person": 20,
+"pct_property": 8
+},
+"Hanover": {
+"pop": 14863,
+"months": 12,
+"ok": true,
+"person": 2.09,
+"property": 5.92,
+"pct_person": 17,
+"pct_property": 42
+},
+"Orange": {
+"pop": 7587,
+"months": 12,
+"ok": true,
+"person": 9.23,
+"property": 6.72,
+"pct_person": 82,
+"pct_property": 53
+},
+"Provincetown": {
+"pop": 3737,
+"months": 12,
+"ok": true,
+"person": 14.99,
+"property": 27.83,
+"pct_person": 95,
+"pct_property": 99
+},
+"Lenox": {
+"pop": 5067,
+"months": 12,
+"ok": true,
+"person": 3.95,
+"property": 8.09,
+"pct_person": 39,
+"pct_property": 65
+},
+"Amesbury": {
+"pop": 17607,
+"months": 12,
+"ok": true,
+"person": 5.51,
+"property": 9.26,
+"pct_person": 60,
+"pct_property": 73
+},
+"Raynham": {
+"pop": 15992,
+"months": 12,
+"ok": true,
+"person": 5.25,
+"property": 5.19,
+"pct_person": 56,
+"pct_property": 36
+},
+"Beverly": {
+"pop": 43268,
+"months": 12,
+"ok": true,
+"person": 5.27,
+"property": 6.1,
+"pct_person": 57,
+"pct_property": 46
+},
+"Sandwich": {
+"pop": 20517,
+"months": 12,
+"ok": true,
+"person": 5.26,
+"property": 4.09,
+"pct_person": 57,
+"pct_property": 20
+},
+"Ashby": {
+"pop": 3284,
+"months": 12,
+"ok": true,
+"person": 3.65,
+"property": 9.14,
+"pct_person": 36,
+"pct_property": 73
+},
+"Pittsfield": {
+"pop": 42944,
+"months": 12,
+"ok": true,
+"person": 8.43,
+"property": 13.65,
+"pct_person": 79,
+"pct_property": 90
+},
+"Greenfield": {
+"pop": 17457,
+"months": 12,
+"ok": true,
+"person": 16.15,
+"property": 20.56,
+"pct_person": 96,
+"pct_property": 97
+},
+"North Andover": {
+"pop": 32340,
+"months": 12,
+"ok": true,
+"person": 2.81,
+"property": 4.42,
+"pct_person": 28,
+"pct_property": 26
+},
+"Fairhaven": {
+"pop": 15986,
+"months": 12,
+"ok": true,
+"person": 8.51,
+"property": 8.19,
+"pct_person": 80,
+"pct_property": 65
+},
+"Deerfield": {
+"pop": 5198,
+"months": 12,
+"ok": true,
+"person": 4.23,
+"property": 6.93,
+"pct_person": 43,
+"pct_property": 55
+},
+"Boxborough": {
+"pop": 5569,
+"months": 12,
+"ok": true,
+"person": 3.23,
+"property": 4.67,
+"pct_person": 32,
+"pct_property": 28
+},
+"Westfield": {
+"pop": 40357,
+"months": 12,
+"ok": true,
+"person": 5.15,
+"property": 8.77,
+"pct_person": 54,
+"pct_property": 70
+},
+"Framingham": {
+"pop": 73485,
+"months": 12,
+"ok": true,
+"person": 5.73,
+"property": 9.93,
+"pct_person": 62,
+"pct_property": 78
+},
+"Sudbury": {
+"pop": 19994,
+"months": 12,
+"ok": true,
+"person": 2.05,
+"property": 3.9,
+"pct_person": 15,
+"pct_property": 18
+},
+"Marlborough": {
+"pop": 42184,
+"months": 12,
+"ok": true,
+"person": 13.54,
+"property": 10.19,
+"pct_person": 93,
+"pct_property": 80
+},
+"Harwich": {
+"pop": 13632,
+"months": 12,
+"ok": true,
+"person": 4.47,
+"property": 6.97,
+"pct_person": 46,
+"pct_property": 56
+},
+"Marblehead": {
+"pop": 20563,
+"months": 12,
+"ok": true,
+"person": 2.33,
+"property": 6.08,
+"pct_person": 20,
+"pct_property": 46
+},
+"Southbridge": {
+"pop": 18160,
+"months": 12,
+"ok": true,
+"person": 12.0,
+"property": 12.22,
+"pct_person": 91,
+"pct_property": 88
 }
 }
 }
