@@ -128,9 +128,17 @@ mapReady.then(() => {
 });
 
 // ------------------------------------------------------------------ data
+// Some servers label .gz files "Content-Encoding: gzip" (the browser then inflates them for us),
+// others serve the raw bytes. Inflate only if the gzip magic number is still there.
+async function gunzipIfNeeded(buf: ArrayBuffer): Promise<ArrayBuffer> {
+  const b = new Uint8Array(buf, 0, 2);
+  if (b[0] !== 0x1f || b[1] !== 0x8b) return buf;
+  return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+}
+
 async function loadData() {
   const [g, p, meta] = await Promise.all([
-    fetch("/data/graph.bin").then((r) => r.arrayBuffer()),
+    fetch("/data/graph.bin.gz").then((r) => r.arrayBuffer()).then(gunzipIfNeeded),
     fetch("/data/places.json").then((r) => r.json()),
     fetch("/data/meta.json").then((r) => r.json()),
   ]);

@@ -1,10 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { gunzipSync } from "node:zlib";
 import { parseGraph, nearestNode, walkFrom, pathTo, metres } from "../src/graph.ts";
 import { search, shardFor, parseQuery, normalise } from "../src/geocode.ts";
 
-const buf = readFileSync(new URL("../public/data/graph.bin", import.meta.url));
+const buf = gunzipSync(readFileSync(new URL("../public/data/graph.bin.gz", import.meta.url)));
 const g = parseGraph(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 const shard = (k: string) => JSON.parse(readFileSync(new URL(`../public/data/addr/${k}.json`, import.meta.url), "utf8"));
 

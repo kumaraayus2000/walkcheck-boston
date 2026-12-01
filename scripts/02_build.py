@@ -1,14 +1,14 @@
 """Turn the raw Overture slices into the small static files the web app loads.
 
 Outputs (public/data/):
-  graph.bin       walking network: nodes (int32 lon/lat * 1e6) + edges (uint32 u, v, uint16 decimetres)
+  graph.bin.gz    walking network (gzipped): nodes (int32 lon/lat * 1e6) + edges (uint32 u, v, uint16 decimetres)
   places.json     everyday essentials, bucketed, de-duplicated, snapped to graph nodes
   addr/<x>.json   address index sharded by first letter of the street name
   meta.json       release, bbox, counts
 
 Run:  .venv/bin/python scripts/02_build.py
 """
-import json, math, os, re, struct, collections
+import gzip, json, math, os, re, struct, collections
 import duckdb, numpy as np
 from shapely import wkb
 from shapely.geometry import LineString
@@ -132,7 +132,9 @@ lat = np.array(node_lat)[keep]
 E = [(int(remap[u]), int(remap[v]), w) for u, v, w in edges if keep[u] and u != v]
 print("main component nodes:", len(lon), "edges:", len(E))
 
-with open(os.path.join(OUT, "graph.bin"), "wb") as f:
+# gzip ourselves: hosts (incl. Render static) compress JSON on the fly but serve binaries raw.
+# The browser inflates it with DecompressionStream.
+with gzip.open(os.path.join(OUT, "graph.bin.gz"), "wb", compresslevel=9) as f:
     f.write(struct.pack("<II", len(lon), len(E)))
     f.write(np.round(lon * 1e6).astype("<i4").tobytes())
     f.write(np.round(lat * 1e6).astype("<i4").tobytes())

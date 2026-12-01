@@ -2,7 +2,7 @@
 
 **Paste the apartments you're choosing between and see, side by side, how many minutes each one is from a grocery store, pharmacy, laundromat, the T and more. Times are measured along real streets and paths, not as the crow flies.**
 
-Live: _<deployed URL>_ · Built on [Overture Maps](https://overturemaps.org) release `2026-11-18.0`.
+**Live: https://walkcheck-boston.onrender.com** · Repo: https://github.com/kumaraayus2000/walkcheck-boston · Built on [Overture Maps](https://overturemaps.org) release `2026-11-18.0`.
 
 ## Why this
 
@@ -26,7 +26,7 @@ Overture S3 (GeoParquet) ──DuckDB──▶ data/raw/*.parquet ──Python�
    addresses, base (infra, land_use)
 ```
 
-- **Walking network** (`graph.bin`, 4.4 MB, 2.1 MB gzipped): Overture `transportation/segment` roads, footways, sidewalks, paths and steps. Motorways are dropped. Segments are split at their Overture `connectors` into a graph, curves are simplified to ~4 m, and only the largest connected component is kept. That leaves 199k nodes and 278k edges in a compact binary format.
+- **Walking network** (`graph.bin.gz`, 2.1 MB; pre-gzipped because static hosts serve binaries uncompressed, inflated in the browser with `DecompressionStream`): Overture `transportation/segment` roads, footways, sidewalks, paths and steps. Motorways are dropped. Segments are split at their Overture `connectors` into a graph, curves are simplified to ~4 m, and only the largest connected component is kept. That leaves 199k nodes and 278k edges in a compact binary format.
 - **Routing**: Dijkstra runs client-side from each apartment (≈10–15 ms for a 25-minute radius), at 4.8 km/h. No server and no routing API, so the site is free to host and never cold-starts.
 - **Destinations** (`places.json`), each bucket from the Overture source that's actually reliable for it:
   - Grocery, pharmacy, laundromat, coffee, gym, corner store, restaurants come from `places`, using the taxonomy *plus* brand-name rules, because Overture tags many CVS stores as "shopping" and Trader Joe's as "specialty_foods_store". Closed places and confidence < 0.5 are excluded. Business-registry records ("… Inc", "… LLC", offices, wholesalers) are filtered out.
