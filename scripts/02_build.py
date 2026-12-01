@@ -410,7 +410,8 @@ for key, streets in shards.items():
     biggest = max(biggest, os.path.getsize(path))
 log(f"address shards: {len(shards)}, biggest {biggest / 1e6:.1f} MB raw")
 
-meta = dict(release=RELEASE, grid=dict(x0=X0, y0=Y0, w=TW, h=TH, nx=NX), tiles=sorted(tiles.tolist()),
+# `build` versions every data URL the app fetches, so a redeploy never mixes old cached files with new ones
+meta = dict(release=RELEASE, build=time.strftime("%Y%m%d%H%M%S"), grid=dict(x0=X0, y0=Y0, w=TW, h=TH, nx=NX), tiles=sorted(tiles.tolist()),
             nodes=int(N), edges=int(len(eu)), places=dict(counts), towns=len(towns),
             vibe_groups=VG, shards=sorted(shards.keys()))
 json.dump(meta, open(os.path.join(OUT, "meta.json"), "w"), separators=(",", ":"))

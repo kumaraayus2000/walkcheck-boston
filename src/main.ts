@@ -47,7 +47,7 @@ interface Home {
 }
 
 // ------------------------------------------------------------------ state
-interface Meta { release: string; grid: GridSpec; tiles: number[]; nodes: number; edges: number; places: Record<string, number> }
+interface Meta { release: string; build: string; grid: GridSpec; tiles: number[]; nodes: number; edges: number; places: Record<string, number> }
 let meta: Meta;
 let towns: [string, string][] = [];   // index = town id stored per node in the tiles
 let tileSet = new Set<number>();
@@ -145,16 +145,22 @@ async function gunzipIfNeeded(buf: ArrayBuffer): Promise<ArrayBuffer> {
 }
 
 async function loadData() {
-  [meta, towns] = await Promise.all([
-    fetch("/data/meta.json").then((r) => r.json()),
-    fetch("/data/towns.json").then((r) => r.json()),
+  // meta.json and hood.json are always revalidated; everything else is fetched as ?v=<build>, so a
+  // browser or CDN holding files from a previous deploy can never mix them with the new ones
+  const fresh = { cache: "no-cache" as RequestCache };
+  meta = await fetch("/data/meta.json", fresh).then((r) => r.json());
+  if (!meta.grid) throw new Error("stale meta.json");
+  [towns, hood] = await Promise.all([
+    fetch(dataUrl("towns.json")).then((r) => r.json()),
+    // optional layer: the core comparison still works if it fails to load
+    fetch("/data/hood.json", fresh).then((r) => (r.ok ? r.json() : null)).catch(() => null),
   ]);
   tileSet = new Set(meta.tiles);
-  // optional layer: the core comparison still works if it fails to load
-  hood = await fetch("/data/hood.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
   $("#meta-rel").textContent = meta.release + ".";
   $("#meta-net").textContent = `${(meta.edges / 1e6).toFixed(1)} million street, sidewalk and path segments across Massachusetts.`;
 }
+
+const dataUrl = (path: string, v = meta.build) => `/data/${path}?v=${v}`;
 
 // Tiles: walking network (binary), places + neighbourhood points (JSON), walk-level crime (JSON, few tiles)
 interface LoadedTile { tile: Tile; json: TileJson; crime: number[] }
@@ -164,9 +170,9 @@ function loadTile(id: number): Promise<LoadedTile | null> {
   if (!tileCache.has(id)) {
     const hasCrime = hood?.crime_tiles.includes(id);
     const p = Promise.all([
-      fetch(`/data/t/${id}.bin.gz`).then((r) => r.arrayBuffer()).then(gunzipIfNeeded).then(parseTile),
-      fetch(`/data/t/${id}.json`).then((r) => r.json() as Promise<TileJson>),
-      hasCrime ? fetch(`/data/c/${id}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []) : Promise.resolve([]),
+      fetch(dataUrl(`t/${id}.bin.gz`)).then((r) => r.arrayBuffer()).then(gunzipIfNeeded).then(parseTile),
+      fetch(dataUrl(`t/${id}.json`)).then((r) => r.json() as Promise<TileJson>),
+      hasCrime ? fetch(dataUrl(`c/${id}.json`, hood!.crime_meta.fetched)).then((r) => (r.ok ? r.json() : [])).catch(() => []) : Promise.resolve([]),
     ]).then(([tile, json, crime]) => ({ tile, json, crime }));
     p.catch(() => tileCache.delete(id)); // let a later attempt retry after a network blip
     tileCache.set(id, p);
@@ -176,7 +182,7 @@ function loadTile(id: number): Promise<LoadedTile | null> {
 
 function loadShard(key: string): Promise<Street[]> {
   if (!shards.has(key)) {
-    shards.set(key, fetch(`/data/addr/${key}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []));
+    shards.set(key, fetch(dataUrl(`addr/${key}.json`)).then((r) => (r.ok ? r.json() : [])).catch(() => []));
   }
   return shards.get(key)!;
 }
