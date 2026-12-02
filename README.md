@@ -12,7 +12,7 @@ So Walkcheck answers one concrete question per need, for each apartment, with a 
 
 ## How to use it
 
-1. Type an apartment address (offline autocomplete over 2.3 million Overture addresses in Massachusetts), or click the map to drop a pin.
+1. Type an apartment address (offline autocomplete over 2.3 million Overture addresses in Massachusetts), or click the map to drop a pin. Drag any pin to fine-tune the spot, and everything recalculates.
 2. Add up to three apartments. They can be in different towns.
 3. Pick your walking limit (5 / 10 / 15 min) and the things you care about. On by default: grocery store, pharmacy, T / train station, laundromat, coffee, gym and park. You can also turn on bus stop, bike share dock, corner store, restaurants and **police station**.
 4. The table shows the nearest of each, how many more are within your limit, and ★ marks the best apartment for each row. Click any cell to draw the walking route. The coloured lines on the map are every street you can reach within your limit. The "6/7 within 10 min" score counts everyday errands only; restaurants and the police station are shown but don't change it.

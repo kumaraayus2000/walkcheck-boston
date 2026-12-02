@@ -573,14 +573,32 @@ function renderMapLayers() {
   drawRoute();
 
   homes.forEach((hh, i) => {
-    if (!hh.walk) { hh.marker?.remove(); hh.marker = undefined; return; }
+    // keep the pin while a new spot is loading (label set, walk not ready yet)
+    if (!hh.walk && !hh.label) { hh.marker?.remove(); hh.marker = undefined; return; }
     if (!hh.marker) {
       const el = document.createElement("div");
       el.className = "pin";
       el.innerHTML = `<span>${LETTERS[i]}</span>`;
+      el.title = `Apartment ${LETTERS[i]}: drag to move`;
       el.style.setProperty("--c", HOME_COLORS[i]);
-      el.addEventListener("click", (e) => { e.stopPropagation(); selected = i; route = null; renderAll(); });
-      hh.marker = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([hh.lon, hh.lat]).addTo(map);
+      let dragged = false;
+      el.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (dragged) { dragged = false; return; } // the click that ends a drag isn't a selection
+        selected = homes.indexOf(hh); route = null; renderAll();
+      });
+      const m = new maplibregl.Marker({ element: el, anchor: "bottom", draggable: true }).setLngLat([hh.lon, hh.lat]).addTo(map);
+      m.on("dragstart", () => { dragged = true; });
+      // drag a pin to fine-tune where the apartment is: everything is recomputed for the new spot
+      m.on("dragend", () => {
+        const k = homes.indexOf(hh);
+        if (k < 0) return;
+        const { lng, lat } = m.getLngLat();
+        hh.query = "";
+        setHome(k, `Dropped pin (${lat.toFixed(4)}, ${lng.toFixed(4)})`, lng, lat);
+        setTimeout(() => (dragged = false), 0);
+      });
+      hh.marker = m;
     }
     hh.marker.setLngLat([hh.lon, hh.lat]);
     hh.marker.getElement().classList.toggle("sel", i === selected);
