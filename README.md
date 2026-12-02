@@ -14,8 +14,9 @@ So Walkcheck answers one concrete question per need, for each apartment, with a 
 
 1. Type an apartment address (offline autocomplete over 2.3 million Overture addresses in Massachusetts), or click the map to drop a pin.
 2. Add up to three apartments. They can be in different towns.
-3. Pick your walking limit (5 / 10 / 15 min) and the things you care about.
-4. The table shows the nearest of each, how many more are within your limit, and ★ marks the best apartment for each row. Click any cell to draw the walking route. The coloured lines on the map are every street you can reach within your limit.
+3. Pick your walking limit (5 / 10 / 15 min) and the things you care about. On by default: grocery store, pharmacy, T / train station, laundromat, coffee, gym and park. You can also turn on bus stop, bike share dock, corner store, restaurants and **police station**.
+4. The table shows the nearest of each, how many more are within your limit, and ★ marks the best apartment for each row. Click any cell to draw the walking route. The coloured lines on the map are every street you can reach within your limit. The "6/7 within 10 min" score counts everyday errands only; restaurants and the police station are shown but don't change it.
+   - **Nearest police station** gives each apartment its nearest real station and the walk there: Fenway → Boston Police Headquarters (20 min), Inman Square → Somerville Police (13 min, closer than Cambridge's own HQ), Main St Northampton → Northampton Police (5 min). It pairs with the crime numbers below, and the filtering behind it is under [How it works](#how-it-works).
 5. **What it's like to live there** covers the area within a 10-minute walk: nightlife, places to eat, shops, family amenities, students, arts, green space and reported crime. Each apartment gets a few words of summary ("Lively at night: expect noise", "Family-friendly").
 6. "Copy link" shares the exact comparison (state lives in the URL hash) with a roommate.
 
@@ -63,7 +64,8 @@ Overture S3 (GeoParquet) ─DuckDB─▶ data/raw ─Python─▶ public/data/t/
 ```bash
 npm install
 npm run dev            # http://localhost:5173
-npm test               # tile stitching, geocoder, ground truth (Savin Hill, Worcester, Springfield stations; towns; rural blanks)
+npm test               # tile stitching, geocoder, ground truth (Savin Hill, Worcester, Springfield stations; nearest police
+                       # station to Union Square is Somerville Police and no academy/union/sheriff anywhere; towns; rural blanks)
 ```
 
 Rebuild the data (about 5 min, about 900 MB download, about 3 GB RAM):
