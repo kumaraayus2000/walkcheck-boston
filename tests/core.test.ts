@@ -146,3 +146,11 @@ test("an address can leave by its front door, not just the nearest parking aisle
   const one = (a.w.dist[cvs[4]] + cvs[5]) / 80, many = (multi.dist[cvs[4]] + cvs[5]) / 80;
   assert.ok(many < one - 1.5, `multi-entry ${many.toFixed(1)} vs single ${one.toFixed(1)} min`);
 });
+
+test("nearest police station is a real station, not the academy or a union", () => {
+  const r = nearestOf(around(-71.0937, 42.3795), "police"); // Union Square, Somerville
+  assert.match(r.name, /Somerville Police/);
+  assert.ok(r.min <= 15, `${r.min.toFixed(1)} min`);
+  for (const id of meta.tiles) for (const p of json(`t/${id}.json`).places)
+    if (p[0] === "police") assert.doesNotMatch(p[1], /academy|union|foundation|sheriff|hotline|mystic falls/i);
+});

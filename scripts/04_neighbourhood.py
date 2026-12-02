@@ -189,7 +189,7 @@ if not CRIME_ONLY and os.path.exists(os.path.join(nibrs_dir, "agencies.csv")):
         for k in KINDS:
             r["pct_" + k] = round(100 * sum(1 for g in good if g[k] < r[k]) / len(good)) if r["ok"] else None
     json.dump({"year": int(data_year), "source": "FBI Crime Data Explorer, NIBRS incident data for Massachusetts",
-               "towns_with_full_year": len(good), "towns": rates}, open(town_path, "w"), indent=0)
+               "towns_with_full_year": len(good), "towns": rates}, open(town_path, "w"), indent=0, sort_keys=True)
     log(f"town crime: {len(good)} towns with a full year, {len(rates) - len(good)} incomplete, unmatched {unmatched}")
 town_crime = json.load(open(town_path))
 

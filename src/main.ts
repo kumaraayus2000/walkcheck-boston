@@ -6,7 +6,7 @@ import { Street, Hit, search, shardsFor, parseQuery } from "./geocode";
 import { HoodData, HoodResult, computeHood, describe } from "./hood";
 
 // ------------------------------------------------------------------ config
-type Bucket = "grocery" | "pharmacy" | "laundry" | "transit" | "bus" | "bikeshare" | "coffee" | "gym" | "park" | "convenience" | "food";
+type Bucket = "grocery" | "pharmacy" | "laundry" | "transit" | "bus" | "bikeshare" | "coffee" | "gym" | "park" | "convenience" | "food" | "police";
 const NEEDS: { id: Bucket; label: string; color: string; on: boolean }[] = [
   { id: "grocery", label: "Grocery store", color: "#2f9e44", on: true },
   { id: "pharmacy", label: "Pharmacy", color: "#e03131", on: true },
@@ -19,6 +19,7 @@ const NEEDS: { id: Bucket; label: string; color: string; on: boolean }[] = [
   { id: "bikeshare", label: "Bike share dock", color: "#1098ad", on: false },
   { id: "convenience", label: "Corner store", color: "#0b7285", on: false },
   { id: "food", label: "Restaurants", color: "#c2255c", on: false },
+  { id: "police", label: "Police station", color: "#364fc7", on: false },
 ];
 const NEED = Object.fromEntries(NEEDS.map((n) => [n.id, n])) as Record<Bucket, (typeof NEEDS)[number]>;
 const HOME_COLORS = ["#155eef", "#e8590c", "#0f9d74"];
@@ -378,7 +379,8 @@ function renderResults() {
   const rows = NEEDS.filter((n) => needs.has(n.id));
   const nearest = (h: Home, b: Bucket) => h.reach!.get(b)![0];
   const within = (h: Home, b: Bucket) => h.reach!.get(b)!.filter((x) => x.min <= limit).length;
-  const essentials = rows.filter((r) => r.id !== "food");
+  // the score counts everyday errands; restaurants and police stations are shown but not scored
+  const essentials = rows.filter((r) => r.id !== "food" && r.id !== "police");
   const scores = ready.map(({ h }) => essentials.filter((r) => (nearest(h, r.id)?.min ?? Infinity) <= limit).length);
   const best = Math.max(...scores);
 

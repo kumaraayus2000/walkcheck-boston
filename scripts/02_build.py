@@ -247,6 +247,22 @@ def refine(bucket, name):
     return bucket
 
 
+# Police stations: Overture's police_station category also holds the police academy, unions, evidence
+# depots, sheriff's offices and even a fictional town's department, so the name must say police and
+# must not be one of those.
+IS_POLICE = re.compile(r"police|trooper|barracks", re.I)
+NOT_A_STATION = re.compile(r"academy|garage|evidence|supply|union|federation|foundation|association|league|"
+                           r"gaelic|junior|detective|resource officer|school police|911|sheriff|correction|"
+                           r"constable|customs|code enforcement|harbor patrol|mystic falls|credit|auxiliary|"
+                           r"benevolent|fraternal|retire|museum|training|records|explorer|beat|hotline|crime line|"
+                           r"community|relations|review|advisory|accountability|animal control|dog warden|canine|"
+                           r"crime prevention|dispatch|cadets|youth|patches|tag division|investigation|irish american|"
+                           r"emergency$|^police depot$|mounted|"
+                           # campus/hospital police serve their institution, not the neighbourhood
+                           r"universit|college|campus|school|institute|hospital|medical|\bmit\b|harvard|tufts|"
+                           r"northeastern|simmons|suffolk|emerson|berklee|wentworth|umass|amherst college|wpi|"
+                           r"^(wit|bu|bc|umb|mcphs|massart|lasell|bentley|brandeis|clark|holy cross|smith|wellesley)\b", re.I)
+
 out = []
 for name, cat, hier, basic, plon, plat, addr in c.sql(f"""
     SELECT name, taxonomy.primary, taxonomy.hierarchy, basic_category, ST_X(geometry), ST_Y(geometry),
@@ -255,9 +271,13 @@ for name, cat, hier, basic, plon, plat, addr in c.sql(f"""
     WHERE name IS NOT NULL AND coalesce(operating_status, 'open') = 'open' AND confidence >= 0.5
 """).fetchall():
     name = name.strip()
+    h = set(hier or []) | {cat, basic}
+    if "police_station" in h or (cat == "government_office" and IS_POLICE.search(name)):
+        if IS_POLICE.search(name) and not NOT_A_STATION.search(name) and name not in DROP:
+            out.append(["police", name, plon, plat, addr or ""])
+        continue
     if name in DROP or NOT_A_STOREFRONT.search(name):
         continue
-    h = set(hier or []) | {cat, basic}
     lname = name.lower()
     for bucket, (cats, name_re) in BUCKETS.items():
         hit = bool(h & set(cats))
