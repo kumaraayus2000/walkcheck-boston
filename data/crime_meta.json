@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-01",
- "since": "2025-12-01",
+ "fetched": "2026-12-07",
+ "since": "2025-12-07",
  "counts": {
   "Boston": 0,
-  "Cambridge": 2965,
-  "Somerville": 1269
+  "Cambridge": 2899,
+  "Somerville": 1270
  }
 }
