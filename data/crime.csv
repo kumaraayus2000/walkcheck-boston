@@ -1,48 +1,4 @@
 city,date,kind,offense,lon,lat,precision
-Cambridge,2025-12-15,property,Larceny from Residence,-71.096461,42.366965,block
-Cambridge,2025-12-15,property,Larceny of Bicycle,-71.078476,42.372963,block
-Cambridge,2025-12-15,person,Street Robbery,-71.1014,42.3629,area
-Cambridge,2025-12-15,property,Larceny from Building,-71.101244,42.363354,block
-Cambridge,2025-12-15,property,Larceny from Residence,-71.092681,42.373343,block
-Cambridge,2025-12-15,person,Threats,-71.106017,42.368712,block
-Cambridge,2025-12-15,property,Larceny (Misc),-71.14012,42.392472,block
-Cambridge,2025-12-15,property,Auto Theft,-71.1017,42.3648,area
-Cambridge,2025-12-16,person,Threats,-71.11496,42.384444,block
-Cambridge,2025-12-16,property,Commercial Break,-71.140309,42.388082,block
-Cambridge,2025-12-16,property,Commercial Break,-71.077348,42.366532,block
-Cambridge,2025-12-16,property,Commercial Break,-71.119036,42.387825,block
-Cambridge,2025-12-16,property,Housebreak,-71.134111,42.38194,block
-Cambridge,2025-12-16,property,Larceny from MV,-71.122882,42.389862,block
-Cambridge,2025-12-16,property,Larceny of Bicycle,-71.113426,42.374021,block
-Cambridge,2025-12-16,property,Larceny from Residence,-71.09505,42.369891,block
-Cambridge,2025-12-17,person,Simple Assault,-71.101534,42.357958,block
-Cambridge,2025-12-17,property,Mal. Dest. Property,-71.089405,42.36657,block
-Cambridge,2025-12-17,person,Street Robbery,-71.14012,42.392472,block
-Cambridge,2025-12-17,property,Larceny from Residence,-71.11568,42.361819,block
-Cambridge,2025-12-17,property,Larceny from Residence,-71.108236,42.374058,block
-Cambridge,2025-12-17,property,Trespassing,-71.131001,42.389263,block
-Cambridge,2025-12-17,person,Simple Assault,-71.102679,42.364364,block
-Cambridge,2025-12-18,person,Aggravated Assault,-71.127093,42.394037,block
-Cambridge,2025-12-18,person,Simple Assault,-71.1179,42.3724,area
-Cambridge,2025-12-18,property,Housebreak,-71.10154,42.366594,block
-Cambridge,2025-12-18,property,Larceny from Residence,-71.149074,42.392945,block
-Cambridge,2025-12-18,person,Threats,-71.071823,42.369731,block
-Cambridge,2025-12-18,property,Larceny from Person,-71.101534,42.357958,block
-Cambridge,2025-12-18,property,Larceny from Building,-71.101244,42.363354,block
-Cambridge,2025-12-18,person,Simple Assault,-71.113578,42.365299,block
-Cambridge,2025-12-18,property,Larceny from Building,-71.103969,42.364995,block
-Cambridge,2025-12-19,property,Trespassing,-71.080272,42.371236,block
-Cambridge,2025-12-19,person,Threats,-71.108061,42.366833,block
-Cambridge,2025-12-19,property,Larceny from Residence,-71.11169,42.364851,block
-Cambridge,2025-12-19,property,Larceny (Misc),-71.106984,42.367672,block
-Cambridge,2025-12-19,person,Aggravated Assault,-71.14012,42.392472,block
-Cambridge,2025-12-19,property,Larceny from MV,-71.123198,42.38396,block
-Cambridge,2025-12-19,person,Threats,-71.103969,42.364995,block
-Cambridge,2025-12-19,property,Larceny from Building,-71.112084,42.369874,block
-Cambridge,2025-12-19,property,Auto Theft,-71.1294,42.3947,area
-Cambridge,2025-12-19,person,Aggravated Assault,-71.077152,42.367507,block
-Cambridge,2025-12-20,property,Larceny of Bicycle,-71.120101,42.389991,block
-Cambridge,2025-12-20,property,Larceny from Person,-71.111211,42.358559,block
 Cambridge,2025-12-21,person,Aggravated Assault,-71.12099,42.373981,block
 Cambridge,2025-12-22,property,Mal. Dest. Property,-71.157346,42.39519,block
 Cambridge,2025-12-22,property,Larceny (Misc),-71.115393,42.36562,block
