@@ -1,47 +1,4 @@
 city,date,kind,offense,lon,lat,precision
-Cambridge,2025-12-21,person,Aggravated Assault,-71.12099,42.373981,block
-Cambridge,2025-12-22,property,Mal. Dest. Property,-71.157346,42.39519,block
-Cambridge,2025-12-22,property,Larceny (Misc),-71.115393,42.36562,block
-Cambridge,2025-12-22,property,Larceny from MV,-71.113368,42.368373,block
-Cambridge,2025-12-22,property,Larceny of Bicycle,-71.119968,42.391278,block
-Cambridge,2025-12-22,person,Simple Assault,-71.106529,42.374296,block
-Cambridge,2025-12-22,property,Larceny from Building,-71.120647,42.374429,block
-Cambridge,2025-12-22,property,Larceny from MV,-71.091822,42.367294,block
-Cambridge,2025-12-22,person,Simple Assault,-71.142187,42.388596,block
-Cambridge,2025-12-23,property,Larceny from Residence,-71.110546,42.37189,block
-Cambridge,2025-12-23,property,Larceny from Residence,-71.101476,42.372572,block
-Cambridge,2025-12-23,property,Larceny from Residence,-71.100793,42.364465,block
-Cambridge,2025-12-23,property,Housebreak,-71.086163,42.370998,block
-Cambridge,2025-12-23,person,Aggravated Assault,-71.1021,42.364,area
-Cambridge,2025-12-23,property,Larceny from Building,-71.146151,42.394443,block
-Cambridge,2025-12-23,person,Aggravated Assault,-71.116615,42.381778,block
-Cambridge,2025-12-23,property,Larceny from Residence,-71.109372,42.368409,block
-Cambridge,2025-12-23,property,Mal. Dest. Property,-71.094979,42.367814,block
-Cambridge,2025-12-24,person,Simple Assault,-71.0825,42.3666,area
-Cambridge,2025-12-24,property,Mal. Dest. Property,-71.134609,42.393713,block
-Cambridge,2025-12-24,property,Larceny from Person,-71.118039,42.388981,block
-Cambridge,2025-12-24,property,Larceny from Building,-71.103969,42.364995,block
-Cambridge,2025-12-24,person,Commercial Robbery,-71.077152,42.367507,block
-Cambridge,2025-12-24,property,Larceny from MV,-71.094008,42.367522,block
-Cambridge,2025-12-24,person,Aggravated Assault,-71.11909,42.385192,block
-Cambridge,2025-12-24,person,Simple Assault,-71.121427,42.37251,block
-Cambridge,2025-12-25,property,Trespassing,-71.080272,42.371236,block
-Cambridge,2025-12-25,person,Simple Assault,-71.104164,42.36669,block
-Cambridge,2025-12-26,property,Larceny (Misc),-71.134609,42.393713,block
-Cambridge,2025-12-26,property,Larceny of Bicycle,-71.11909,42.385192,block
-Cambridge,2025-12-26,property,Larceny from Residence,-71.121519,42.380428,block
-Cambridge,2025-12-26,person,Simple Assault,-71.105658,42.365417,block
-Cambridge,2025-12-26,property,Larceny from Residence,-71.11568,42.361819,block
-Cambridge,2025-12-26,property,Housebreak,-71.14823,42.395731,block
-Cambridge,2025-12-26,property,Housebreak,-71.09841,42.373586,block
-Cambridge,2025-12-26,property,Larceny from MV,-71.099462,42.360508,block
-Cambridge,2025-12-27,property,Trespassing,-71.106529,42.374296,block
-Cambridge,2025-12-27,person,Aggravated Assault,-71.120647,42.374429,block
-Cambridge,2025-12-27,property,Larceny from Residence,-71.14823,42.395731,block
-Cambridge,2025-12-27,person,Threats,-71.104164,42.36669,block
-Cambridge,2025-12-27,person,Simple Assault,-71.108061,42.366833,block
-Cambridge,2025-12-27,property,Larceny from MV,-71.111911,42.367882,block
-Cambridge,2025-12-27,property,Trespassing,-71.1475,42.3964,area
 Cambridge,2025-12-28,property,Larceny from MV,-71.105718,42.363491,block
 Cambridge,2025-12-28,property,Larceny (Misc),-71.121306,42.387776,block
 Cambridge,2025-12-28,property,Larceny from Building,-71.119036,42.387825,block
@@ -3092,1012 +3049,1075 @@ Cambridge,2026-11-30,property,Larceny from MV,-71.10733,42.362792,block
 Cambridge,2026-11-30,property,Larceny of Bicycle,-71.1475,42.3964,area
 Cambridge,2026-11-30,person,Aggravated Assault,-71.100183,42.367514,block
 Cambridge,2026-11-30,property,Larceny from MV,-71.1064,42.3706,area
-Somerville,2025-12-19,property,Destruction/Vandalism Property,-71.0782477,42.393845,block
 Somerville,2025-12-28,person,Aggravated Assault,-71.0991661,42.3853447,block
-Somerville,2025-12-19,property,All Other Larceny,-71.0827835,42.3945624,block
-Somerville,2025-12-20,property,All Other Larceny,-71.126965,42.3977987,block
-Somerville,2025-12-22,property,Destruction/Vandalism Property,-71.0941413,42.3922587,block
-Somerville,2025-12-22,property,All Other Larceny,-71.0826514,42.3848123,block
-Somerville,2025-12-17,property,Destruction/Vandalism Property,-71.1215382,42.3956951,block
-Somerville,2025-12-20,property,Burglary/Breaking And Entering,-71.0846153,42.3938306,block
-Somerville,2025-12-25,property,All Other Larceny,-71.1001431,42.3868957,block
-Somerville,2025-12-19,property,All Other Larceny,-71.1026599,42.3759264,block
 Somerville,2025-12-30,person,Simple Assault,-71.0946106,42.3802947,block
-Somerville,2025-12-22,property,Destruction/Vandalism Property,-71.1208437,42.401899,block
-Somerville,2025-12-18,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2025-12-27,property,Burglary/Breaking And Entering,-71.121646,42.3983796,block
-Somerville,2025-12-22,property,All Other Larceny,-71.0851253,42.3740812,block
-Somerville,2025-12-27,property,Destruction/Vandalism Property,-71.1131761,42.3987759,block
-Somerville,2025-12-17,property,All Other Larceny,-71.0910349,42.3817046,block
-Somerville,2025-12-20,property,Destruction/Vandalism Property,-71.0885907,42.394509,block
 Somerville,2025-12-31,property,Theft From Motor Vehicle,-71.1139475,42.3963734,block
-Somerville,2025-12-15,person,Aggravated Assault,-71.0952901,42.3904462,block
-Somerville,2025-12-17,person,Simple Assault,-71.0843718,42.3889288,block
-Somerville,2025-12-23,property,All Other Larceny,-71.1333086,42.4055615,block
-Somerville,2025-12-15,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
-Somerville,2025-12-30,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
-Somerville,2025-12-25,property,All Other Larceny,-71.1085347,42.3810508,block
-Somerville,2025-12-30,property,Theft From Building,-71.0793736,42.3798106,block
-Somerville,2025-12-17,person,Robbery,-71.0955022,42.3924417,block
-Somerville,2025-12-30,property,All Other Larceny,-71.0968051,42.3904946,block
-Somerville,2025-12-18,property,Destruction/Vandalism Property,-71.1226276,42.3970708,block
-Somerville,2025-12-22,property,All Other Larceny,-71.1095484,42.3899789,block
-Somerville,2025-12-23,property,All Other Larceny,-71.1226276,42.3970708,block
-Somerville,2025-12-30,property,All Other Larceny,-71.1247053,42.3963125,block
 Somerville,2025-12-28,person,Simple Assault,-71.0970141,42.3789611,block
-Somerville,2025-12-15,property,Theft From Motor Vehicle,-71.1183268,42.3953698,block
-Somerville,2025-12-24,property,All Other Larceny,-71.0928437,42.3790379,block
-Somerville,2025-12-18,property,Destruction/Vandalism Property,-71.0981218,42.3810714,block
-Somerville,2025-12-18,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2025-12-23,property,All Other Larceny,-71.104584,42.3968499,block
-Somerville,2025-12-20,property,Burglary/Breaking And Entering,-71.0846153,42.3938306,block
-Somerville,2025-12-23,person,Aggravated Assault,-71.122175,42.3947008,block
-Somerville,2025-12-29,property,All Other Larceny,-71.131715,42.4071613,block
+Somerville,2025-12-30,property,All Other Larceny,-71.0968051,42.3904946,block
+Somerville,2025-12-30,property,All Other Larceny,-71.1247053,42.3963125,block
+Somerville,2025-12-30,property,Theft From Building,-71.0793736,42.3798106,block
 Somerville,2025-12-31,property,Burglary/Breaking And Entering,-71.0885109,42.3871733,block
-Somerville,2025-12-20,property,Theft From Motor Vehicle,-71.1165217,42.3925381,block
-Somerville,2025-12-24,property,Theft From Motor Vehicle,-71.1165217,42.3925381,block
-Somerville,2025-12-17,property,Destruction/Vandalism Property,-71.1024796,42.3877038,block
-Somerville,2025-12-20,property,Motor Vehicle Theft,-71.1080764,42.3954262,block
-Somerville,2025-12-23,property,Destruction/Vandalism Property,-71.0854371,42.3774023,block
-Somerville,2025-12-23,property,Theft From Motor Vehicle,-71.1226876,42.3976778,block
-Somerville,2025-12-25,property,Motor Vehicle Theft,-71.0910349,42.3817046,block
-Somerville,2025-12-16,property,Theft From Motor Vehicle,-71.1168693,42.3965228,block
 Somerville,2025-12-29,property,Burglary/Breaking And Entering,-71.0800809,42.3945812,block
-Somerville,2025-12-17,property,Theft From Building,-71.0922886,42.380391,block
-Somerville,2025-12-22,property,Theft From Building,-71.0846153,42.3938306,block
-Somerville,2026-11-09,person,Aggravated Assault,-71.0818561,42.3846027,block
-Somerville,2026-10-25,property,Motor Vehicle Theft,-71.0843718,42.3889288,block
-Somerville,2026-02-25,person,Aggravated Assault,-71.1019318,42.3957536,block
-Somerville,2026-10-19,property,All Other Larceny,-71.1035919,42.3766976,block
-Somerville,2026-10-09,property,Theft From Motor Vehicle,-71.1190725,42.3999375,block
-Somerville,2026-06-10,person,Robbery,-71.0782477,42.393845,block
-Somerville,2026-06-30,property,Destruction/Vandalism Property,-71.1074979,42.3962251,block
-Somerville,2026-07-08,property,Burglary/Breaking And Entering,-71.0926164,42.383458,block
-Somerville,2026-07-03,property,All Other Larceny,-71.1244467,42.4065238,block
-Somerville,2026-08-11,person,Aggravated Assault,-71.0955022,42.3924417,block
-Somerville,2026-08-16,property,All Other Larceny,-71.1125372,42.3941125,block
-Somerville,2026-07-02,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2026-08-28,property,All Other Larceny,-71.08039,42.395503,block
-Somerville,2026-04-23,property,Burglary/Breaking And Entering,-71.1323806,42.4048818,block
-Somerville,2026-07-10,property,Motor Vehicle Theft,-71.0782477,42.393845,block
-Somerville,2026-09-01,person,Aggravated Assault,-71.0871378,42.3901677,block
-Somerville,2026-09-21,property,Theft From Building,-71.1000614,42.3877727,block
-Somerville,2026-09-07,property,All Other Larceny,-71.0851253,42.3740812,block
-Somerville,2026-09-14,property,All Other Larceny,-71.0796879,42.3840244,block
-Somerville,2026-09-16,property,All Other Larceny,-71.1049512,42.3960905,block
-Somerville,2026-08-07,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-07-05,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-09-22,property,Motor Vehicle Theft,-71.1193373,42.3976045,block
-Somerville,2026-09-25,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-08-31,property,All Other Larceny,-71.0905632,42.3920382,block
-Somerville,2026-08-29,property,All Other Larceny,-71.102543,42.3824975,block
-Somerville,2026-10-01,property,Burglary/Breaking And Entering,-71.0903598,42.3765673,block
-Somerville,2026-10-10,property,Burglary/Breaking And Entering,-71.1179016,42.3918852,block
-Somerville,2026-08-17,property,All Other Larceny,-71.0791477,42.3892049,block
-Somerville,2026-07-04,property,Destruction/Vandalism Property,-71.109123,42.3953985,block
-Somerville,2026-10-17,property,Theft From Motor Vehicle,-71.0958931,42.3894379,block
-Somerville,2026-08-01,property,All Other Larceny,-71.0969224,42.3952069,block
-Somerville,2026-10-09,property,Theft From Building,-71.1024796,42.3877038,block
-Somerville,2026-03-24,person,Robbery,-71.0783828,42.3851281,block
-Somerville,2026-07-10,property,All Other Larceny,-71.1103585,42.3826723,block
-Somerville,2026-08-26,property,All Other Larceny,-71.0992856,42.3821032,block
-Somerville,2026-05-24,property,Theft From Motor Vehicle,-71.0816547,42.3915476,block
-Somerville,2026-10-04,property,Destruction/Vandalism Property,-71.0854769,42.3912248,block
-Somerville,2026-10-16,property,Motor Vehicle Theft,-71.0946697,42.3939733,block
-Somerville,2026-07-06,property,Motor Vehicle Theft,-71.0943241,42.387438,block
-Somerville,2026-07-10,property,Motor Vehicle Theft,-71.1075317,42.3890725,block
-Somerville,2026-07-11,property,All Other Larceny,-71.0791477,42.3892049,block
-Somerville,2026-06-17,property,Motor Vehicle Theft,-71.0928437,42.3790379,block
-Somerville,2026-10-22,property,Motor Vehicle Theft,-71.1139475,42.3963734,block
-Somerville,2026-08-12,property,All Other Larceny,-71.0791477,42.3892049,block
-Somerville,2026-08-07,property,Burglary/Breaking And Entering,-71.1034204,42.3905261,block
-Somerville,2026-10-31,property,Motor Vehicle Theft,-71.0928168,42.3916933,block
-Somerville,2026-09-05,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
-Somerville,2026-11-02,property,Theft From Motor Vehicle,-71.1269799,42.4008586,block
-Somerville,2026-11-06,property,Destruction/Vandalism Property,-71.0991809,42.3922774,block
-Somerville,2026-11-04,property,All Other Larceny,-71.0854769,42.3912248,block
-Somerville,2026-02-23,person,Simple Assault,-71.109123,42.3953985,block
-Somerville,2026-11-10,property,Destruction/Vandalism Property,-71.0816547,42.3915476,block
-Somerville,2026-11-10,property,Theft From Building,-71.0885907,42.394509,block
-Somerville,2026-11-10,property,All Other Larceny,-71.131715,42.4071613,block
-Somerville,2026-11-10,property,Theft From Motor Vehicle,-71.0903598,42.3765673,block
-Somerville,2026-11-10,property,Destruction/Vandalism Property,-71.121113,42.3962312,block
-Somerville,2026-11-08,property,Destruction/Vandalism Property,-71.0793736,42.3798106,block
-Somerville,2026-11-10,person,Aggravated Assault,-71.0952233,42.3984043,block
-Somerville,2026-11-10,property,Theft From Motor Vehicle,-71.111919,42.3907589,block
-Somerville,2026-11-10,person,Aggravated Assault,-71.1333086,42.4055615,block
-Somerville,2026-01-06,property,Destruction/Vandalism Property,-71.0984294,42.3753804,block
-Somerville,2026-10-18,property,Motor Vehicle Theft,-71.0894765,42.3950905,block
-Somerville,2026-03-16,person,Simple Assault,-71.124063,42.3957728,block
-Somerville,2026-10-16,property,Burglary/Breaking And Entering,-71.0783766,42.3948084,block
-Somerville,2026-04-09,person,Simple Assault,-71.122175,42.3947008,block
-Somerville,2026-03-18,property,Destruction/Vandalism Property,-71.0789031,42.3925392,block
-Somerville,2026-03-18,person,Simple Assault,-71.1306622,42.4061709,block
-Somerville,2026-10-04,property,All Other Larceny,-71.1280062,42.4049611,block
-Somerville,2026-03-10,person,Simple Assault,-71.0962628,42.3867866,block
-Somerville,2026-02-20,person,Simple Assault,-71.0854769,42.3912248,block
-Somerville,2026-05-14,person,Simple Assault,-71.0831725,42.3882628,block
-Somerville,2026-01-04,property,Destruction/Vandalism Property,-71.0935752,42.3900248,block
-Somerville,2026-04-24,property,Theft From Building,-71.0935777,42.3971668,block
-Somerville,2026-03-02,person,Aggravated Assault,-71.0994009,42.3782847,block
-Somerville,2026-01-10,person,Simple Assault,-71.0991661,42.3853447,block
-Somerville,2026-03-21,property,Burglary/Breaking And Entering,-71.1196951,42.3994703,block
-Somerville,2026-03-25,person,Simple Assault,-71.1173293,42.3913792,block
-Somerville,2026-05-23,person,Aggravated Assault,-71.0782477,42.393845,block
-Somerville,2026-05-24,person,Simple Assault,-71.1032952,42.3751435,block
-Somerville,2026-01-01,person,Aggravated Assault,-71.1333086,42.4055615,block
-Somerville,2026-01-05,property,Motor Vehicle Theft,-71.0952233,42.3984043,block
-Somerville,2026-05-14,property,Destruction/Vandalism Property,-71.1333086,42.4055615,block
-Somerville,2026-05-24,property,Theft From Motor Vehicle,-71.1021478,42.3888759,block
-Somerville,2026-05-25,person,Aggravated Assault,-71.0868683,42.3883062,block
-Somerville,2026-01-12,person,Simple Assault,-71.1333086,42.4055615,block
-Somerville,2026-03-24,property,Motor Vehicle Theft,-71.1333086,42.4055615,block
-Somerville,2026-02-18,property,All Other Larceny,-71.0826514,42.3848123,block
-Somerville,2026-01-04,property,Motor Vehicle Theft,-71.0968051,42.3904946,block
-Somerville,2026-01-02,property,Destruction/Vandalism Property,-71.124063,42.3957728,block
-Somerville,2026-03-08,person,Aggravated Assault,-71.1235249,42.3968961,block
-Somerville,2026-01-09,person,Simple Assault,-71.1226876,42.3976778,block
-Somerville,2026-06-07,person,Aggravated Assault,-71.0969224,42.3952069,block
-Somerville,2026-04-03,property,Theft Of M/V Parts/Accessories,-71.0791477,42.3892049,block
-Somerville,2026-01-13,property,Destruction/Vandalism Property,-71.0921775,42.3855256,block
-Somerville,2026-01-13,person,Aggravated Assault,-71.0851253,42.3740812,block
-Somerville,2026-06-12,person,Simple Assault,-71.097251,42.396921,block
-Somerville,2026-03-11,person,Robbery,-71.0920922,42.3926099,block
-Somerville,2026-03-11,property,Theft From Building,-71.1204744,42.3949086,block
-Somerville,2026-05-26,property,Theft From Building,-71.0903598,42.3765673,block
-Somerville,2026-03-17,property,Theft From Motor Vehicle,-71.1195061,42.4011844,block
-Somerville,2026-03-20,person,Kidnapping/Abduction,-71.0881654,42.3877574,block
-Somerville,2026-03-18,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-06-08,property,Destruction/Vandalism Property,-71.1017138,42.380963,block
-Somerville,2026-06-24,person,Simple Assault,-71.122175,42.3947008,block
-Somerville,2026-07-15,property,All Other Larceny,-71.0782477,42.393845,block
-Somerville,2026-01-23,person,Aggravated Assault,-71.0984294,42.3753804,block
-Somerville,2026-01-18,person,Simple Assault,-71.1333086,42.4055615,block
-Somerville,2026-06-26,property,Destruction/Vandalism Property,-71.1333086,42.4055615,block
-Somerville,2026-02-17,property,Destruction/Vandalism Property,-71.0809996,42.3878054,block
-Somerville,2026-03-11,property,Theft From Motor Vehicle,-71.1134159,42.3930478,block
-Somerville,2026-05-14,property,Theft From Building,-71.1333086,42.4055615,block
-Somerville,2026-01-01,property,Destruction/Vandalism Property,-71.0915344,42.3865707,block
-Somerville,2026-03-10,property,Burglary/Breaking And Entering,-71.0953136,42.3852387,block
-Somerville,2026-06-12,person,Simple Assault,-71.0863829,42.386178,block
-Somerville,2026-06-06,person,Robbery,-71.0928168,42.3916933,block
-Somerville,2026-07-01,person,Simple Assault,-71.1071232,42.3976284,block
-Somerville,2026-01-05,property,All Other Larceny,-71.1299186,42.4146684,block
-Somerville,2026-03-12,property,Theft From Building,-71.0922886,42.380391,block
-Somerville,2026-03-12,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2026-06-04,property,Destruction/Vandalism Property,-71.0946106,42.3802947,block
-Somerville,2026-01-06,property,Motor Vehicle Theft,-71.131715,42.4071613,block
-Somerville,2026-02-03,person,Simple Assault,-71.121646,42.3983796,block
-Somerville,2026-05-14,person,Aggravated Assault,-71.1095484,42.3899789,block
-Somerville,2026-01-03,property,Theft From Building,-71.1000614,42.3877727,block
-Somerville,2026-06-09,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2025-12-29,property,All Other Larceny,-71.131715,42.4071613,block
+Somerville,2025-12-30,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
 Somerville,2026-01-05,property,All Other Larceny,-71.0953136,42.3852387,block
-Somerville,2026-01-09,person,Aggravated Assault,-71.1035381,42.379698,block
-Somerville,2026-07-10,person,Simple Assault,-71.0946433,42.3914255,block
-Somerville,2026-01-10,property,All Other Larceny,-71.130585,42.4026105,block
-Somerville,2026-06-22,property,Burglary/Breaking And Entering,-71.0843797,42.3830023,block
-Somerville,2026-02-10,property,Destruction/Vandalism Property,-71.0922866,42.3906214,block
-Somerville,2026-02-27,property,Destruction/Vandalism Property,-71.0868683,42.3883062,block
-Somerville,2026-03-04,property,Theft From Building,-71.0800809,42.3945812,block
-Somerville,2026-03-18,property,Burglary/Breaking And Entering,-71.0952233,42.3984043,block
-Somerville,2026-03-18,property,Destruction/Vandalism Property,-71.1280062,42.4049611,block
-Somerville,2026-06-10,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-03-20,property,Burglary/Breaking And Entering,-71.1172155,42.387922,block
-Somerville,2026-07-12,person,Aggravated Assault,-71.1215382,42.3956951,block
-Somerville,2026-06-08,property,Destruction/Vandalism Property,-71.1299186,42.4146684,block
-Somerville,2026-07-15,property,Motor Vehicle Theft,-71.1193373,42.3976045,block
-Somerville,2026-02-18,property,Destruction/Vandalism Property,-71.0834749,42.3829941,block
-Somerville,2026-07-16,person,Aggravated Assault,-71.0834749,42.3829941,block
-Somerville,2026-01-08,property,Destruction/Vandalism Property,-71.0899097,42.3915769,block
-Somerville,2026-05-05,property,Motor Vehicle Theft,-71.0946106,42.3802947,block
-Somerville,2026-02-17,property,Burglary/Breaking And Entering,-71.0899097,42.3915769,block
-Somerville,2026-03-11,property,Motor Vehicle Theft,-71.0782477,42.393845,block
-Somerville,2026-06-25,property,Destruction/Vandalism Property,-71.0939679,42.3840196,block
-Somerville,2026-01-02,property,All Other Larceny,-71.1013357,42.3953671,block
-Somerville,2026-04-04,property,Burglary/Breaking And Entering,-71.124063,42.3957728,block
-Somerville,2026-04-05,person,Aggravated Assault,-71.1215382,42.3956951,block
-Somerville,2026-03-11,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2026-01-06,property,All Other Larceny,-71.1180991,42.3987532,block
-Somerville,2026-06-01,person,Simple Assault,-71.1061954,42.3776039,block
-Somerville,2026-04-02,property,All Other Larceny,-71.124063,42.3957728,block
-Somerville,2026-01-06,property,Theft From Motor Vehicle,-71.0854267,42.3844144,block
-Somerville,2026-01-06,property,Theft From Motor Vehicle,-71.0885907,42.394509,block
-Somerville,2026-01-07,property,Theft From Building,-71.121646,42.3983796,block
-Somerville,2026-03-01,person,Aggravated Assault,-71.1165217,42.3925381,block
-Somerville,2026-03-21,person,Simple Assault,-71.1215716,42.3940465,block
-Somerville,2026-04-15,property,All Other Larceny,-71.0885907,42.394509,block
-Somerville,2026-05-22,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
-Somerville,2026-06-12,person,Simple Assault,-71.0863829,42.386178,block
-Somerville,2026-01-12,property,Motor Vehicle Theft,-71.0962616,42.388801,block
-Somerville,2026-05-27,property,Motor Vehicle Theft,-71.0894765,42.3950905,block
-Somerville,2026-01-20,property,All Other Larceny,-71.1102797,42.3903553,block
-Somerville,2026-03-10,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-01-03,property,Destruction/Vandalism Property,-71.08039,42.395503,block
+Somerville,2026-11-27,property,Theft From Motor Vehicle,-71.1288699,42.4019648,block
+Somerville,2026-11-27,property,Destruction/Vandalism Property,-71.1262575,42.402369,block
+Somerville,2026-11-27,property,Destruction/Vandalism Property,-71.127131,42.3996734,block
+Somerville,2026-11-27,property,Destruction/Vandalism Property,-71.1249752,42.3983715,block
+Somerville,2026-11-27,property,Theft From Building,-71.0851253,42.3740812,block
+Somerville,2026-09-21,person,Robbery,-71.0834187,42.3850118,block
+Somerville,2026-11-16,person,Robbery,-71.0798211,42.3936294,block
+Somerville,2026-11-16,property,Destruction/Vandalism Property,-71.1284196,42.4010615,block
+Somerville,2026-09-07,property,All Other Larceny,-71.0851253,42.3740812,block
+Somerville,2026-03-11,person,Robbery,-71.0920922,42.3926099,block
+Somerville,2026-03-14,property,All Other Larceny,-71.1172155,42.387922,block
 Somerville,2026-03-10,property,All Other Larceny,-71.0946106,42.3802947,block
-Somerville,2026-03-10,property,Burglary/Breaking And Entering,-71.1150585,42.4002505,block
-Somerville,2026-04-23,property,Theft From Motor Vehicle,-71.0846153,42.3938306,block
-Somerville,2026-02-16,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
-Somerville,2026-03-11,property,Theft From Motor Vehicle,-71.0864602,42.3898147,block
-Somerville,2026-04-09,property,Burglary/Breaking And Entering,-71.1226276,42.3970708,block
-Somerville,2026-01-14,property,Destruction/Vandalism Property,-71.1087339,42.3932611,block
-Somerville,2026-01-27,property,Destruction/Vandalism Property,-71.0782477,42.393845,block
-Somerville,2026-01-13,property,Theft From Building,-71.0783766,42.3948084,block
-Somerville,2026-01-17,property,All Other Larceny,-71.1001431,42.3868957,block
-Somerville,2026-02-02,person,Kidnapping/Abduction,-71.1139008,42.3840421,block
+Somerville,2026-05-23,property,All Other Larceny,-71.0926164,42.383458,block
+Somerville,2026-04-23,property,All Other Larceny,-71.0851253,42.3740812,block
 Somerville,2026-03-15,person,Aggravated Assault,-71.1204744,42.3949086,block
-Somerville,2026-01-14,property,Destruction/Vandalism Property,-71.0806118,42.3923306,block
-Somerville,2026-04-27,property,Destruction/Vandalism Property,-71.08039,42.395503,block
-Somerville,2026-01-02,property,Burglary/Breaking And Entering,-71.1103585,42.3826723,block
-Somerville,2026-02-28,person,Simple Assault,-71.1215382,42.3956951,block
-Somerville,2026-03-17,property,Theft From Motor Vehicle,-71.1062867,42.389935,block
-Somerville,2026-04-24,property,Theft From Building,-71.131715,42.4071613,block
-Somerville,2026-05-15,property,All Other Larceny,-71.1101892,42.3891229,block
-Somerville,2026-08-02,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-02-08,person,Simple Assault,-71.124063,42.3957728,block
-Somerville,2026-03-25,property,Burglary/Breaking And Entering,-71.0816547,42.3915476,block
-Somerville,2026-07-08,property,Destruction/Vandalism Property,-71.124651,42.4009696,block
-Somerville,2026-03-26,property,Theft From Motor Vehicle,-71.090086,42.3944272,block
-Somerville,2026-02-01,property,Destruction/Vandalism Property,-71.1265125,42.3990417,block
-Somerville,2026-03-04,property,Destruction/Vandalism Property,-71.1021728,42.3860443,block
-Somerville,2026-02-13,property,All Other Larceny,-71.1333086,42.4055615,block
-Somerville,2026-05-21,property,Theft From Motor Vehicle,-71.1000614,42.3877727,block
-Somerville,2026-01-17,property,Burglary/Breaking And Entering,-71.0941413,42.3922587,block
-Somerville,2026-06-03,property,Theft From Building,-71.1204744,42.3949086,block
-Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.121646,42.3983796,block
-Somerville,2026-01-08,property,All Other Larceny,-71.1032952,42.3751435,block
-Somerville,2026-04-28,property,Motor Vehicle Theft,-71.0858876,42.3837069,block
-Somerville,2026-06-06,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-07-31,person,Aggravated Assault,-71.0952233,42.3984043,block
-Somerville,2026-01-22,property,Motor Vehicle Theft,-71.1080764,42.3954262,block
-Somerville,2026-01-25,property,Theft From Building,-71.0990972,42.3960613,block
-Somerville,2026-04-07,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
+Somerville,2026-03-18,person,Simple Assault,-71.1306622,42.4061709,block
+Somerville,2026-03-21,person,Simple Assault,-71.1215716,42.3940465,block
 Somerville,2026-04-07,person,Aggravated Assault,-71.0971393,42.3823994,block
-Somerville,2026-05-09,person,Aggravated Assault,-71.0922866,42.3906214,block
-Somerville,2026-01-29,property,All Other Larceny,-71.1129886,42.3935952,block
-Somerville,2026-02-09,property,Burglary/Breaking And Entering,-71.1049829,42.3780209,block
-Somerville,2026-02-25,person,Aggravated Assault,-71.0866362,42.382445,block
-Somerville,2026-03-14,property,All Other Larceny,-71.1269799,42.4008586,block
-Somerville,2026-03-07,property,All Other Larceny,-71.1140859,42.3912214,block
-Somerville,2026-04-13,person,Simple Assault,-71.1137144,42.3854091,block
-Somerville,2026-05-24,property,All Other Larceny,-71.1215382,42.3956951,block
-Somerville,2026-08-02,person,Simple Assault,-71.0783766,42.3948084,block
-Somerville,2026-01-07,property,Burglary/Breaking And Entering,-71.12829,42.4166044,block
-Somerville,2026-01-16,person,Simple Assault,-71.1150253,42.3867493,block
-Somerville,2026-05-11,person,Aggravated Assault,-71.0962628,42.3867866,block
-Somerville,2026-05-25,property,Theft From Motor Vehicle,-71.0789813,42.3853137,block
+Somerville,2026-04-02,property,All Other Larceny,-71.124063,42.3957728,block
+Somerville,2026-05-22,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
+Somerville,2026-06-10,property,All Other Larceny,-71.1210383,42.3968255,block
+Somerville,2026-05-08,person,Simple Assault,-71.0854267,42.3844144,block
+Somerville,2026-04-27,property,Theft From Motor Vehicle,-71.1256286,42.3987433,block
+Somerville,2026-05-27,property,Motor Vehicle Theft,-71.0894765,42.3950905,block
+Somerville,2026-01-04,property,Destruction/Vandalism Property,-71.0935752,42.3900248,block
+Somerville,2026-11-20,property,All Other Larceny,-71.0935777,42.3971668,block
+Somerville,2026-11-26,property,Destruction/Vandalism Property,-71.1297521,42.4105587,block
+Somerville,2026-11-22,property,All Other Larceny,-71.097251,42.396921,block
+Somerville,2026-11-10,property,Destruction/Vandalism Property,-71.121113,42.3962312,block
 Somerville,2026-06-15,property,Destruction/Vandalism Property,-71.0933097,42.3933033,block
+Somerville,2026-06-18,person,Aggravated Assault,-71.126965,42.3977987,block
+Somerville,2026-06-21,person,Simple Assault,-71.0794963,42.395672,block
+Somerville,2026-06-16,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-06-21,person,Simple Assault,-71.0849952,42.3874954,block
+Somerville,2026-06-30,property,Trespass Of Real Property,-71.1049512,42.3960905,block
+Somerville,2026-08-15,person,Intimidation,-71.092132,42.3775375,block
+Somerville,2026-09-18,property,Burglary/Breaking And Entering,-71.0793736,42.3798106,block
+Somerville,2026-08-23,property,All Other Larceny,-71.1249752,42.3983715,block
+Somerville,2026-06-06,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-08-27,property,Burglary/Breaking And Entering,-71.0907261,42.3939182,block
+Somerville,2026-08-31,property,Burglary/Breaking And Entering,-71.1146657,42.3965818,block
+Somerville,2026-09-02,property,Motor Vehicle Theft,-71.0935752,42.3900248,block
+Somerville,2026-09-02,property,All Other Larceny,-71.0946106,42.3802947,block
+Somerville,2026-09-02,property,Motor Vehicle Theft,-71.0952233,42.3984043,block
+Somerville,2026-06-09,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-02-18,property,Destruction/Vandalism Property,-71.1333086,42.4055615,block
+Somerville,2026-02-28,person,Simple Assault,-71.1215382,42.3956951,block
+Somerville,2026-05-09,person,Aggravated Assault,-71.0922866,42.3906214,block
+Somerville,2026-03-11,property,Motor Vehicle Theft,-71.0782477,42.393845,block
+Somerville,2026-03-10,property,Burglary/Breaking And Entering,-71.1150585,42.4002505,block
+Somerville,2026-02-03,person,Simple Assault,-71.121646,42.3983796,block
+Somerville,2026-01-23,person,Aggravated Assault,-71.0984294,42.3753804,block
+Somerville,2026-03-30,property,Burglary/Breaking And Entering,-71.0816547,42.3915476,block
+Somerville,2026-07-28,property,Theft From Motor Vehicle,-71.1183268,42.3953698,block
+Somerville,2026-02-18,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
+Somerville,2026-03-18,property,Destruction/Vandalism Property,-71.0789031,42.3925392,block
+Somerville,2026-01-01,property,Destruction/Vandalism Property,-71.0915344,42.3865707,block
+Somerville,2026-04-05,person,Simple Assault,-71.1215382,42.3956951,block
+Somerville,2026-04-10,property,Destruction/Vandalism Property,-71.1216544,42.3995862,block
+Somerville,2026-02-28,person,Aggravated Assault,-71.0877468,42.38511,block
+Somerville,2026-02-16,person,Aggravated Assault,-71.0992856,42.3821032,block
+Somerville,2026-05-24,property,Theft From Motor Vehicle,-71.0816547,42.3915476,block
+Somerville,2026-10-10,property,All Other Larceny,-71.0962628,42.3867866,block
+Somerville,2026-03-26,property,Motor Vehicle Theft,-71.0862663,42.3965334,block
+Somerville,2026-01-05,property,All Other Larceny,-71.1299186,42.4146684,block
+Somerville,2026-03-31,property,All Other Larceny,-71.0871378,42.3901677,block
+Somerville,2026-03-11,property,All Other Larceny,-71.0952233,42.3984043,block
+Somerville,2026-04-15,person,Aggravated Assault,-71.0916232,42.3965413,block
+Somerville,2026-01-10,person,Simple Assault,-71.1095484,42.3899789,block
+Somerville,2026-01-27,person,Simple Assault,-71.1215382,42.3956951,block
+Somerville,2026-07-05,property,Trespass Of Real Property,-71.1084597,42.3888331,block
+Somerville,2026-08-10,property,All Other Larceny,-71.1180991,42.3987532,block
+Somerville,2026-03-17,property,Theft From Motor Vehicle,-71.1195061,42.4011844,block
+Somerville,2026-01-06,property,Theft From Motor Vehicle,-71.0885907,42.394509,block
+Somerville,2026-07-22,property,All Other Larceny,-71.1000614,42.3877727,block
+Somerville,2026-10-27,property,All Other Larceny,-71.1249752,42.3983715,block
+Somerville,2026-04-21,person,Aggravated Assault,-71.0793736,42.3798106,block
+Somerville,2026-03-25,person,Simple Assault,-71.1173293,42.3913792,block
+Somerville,2026-05-15,property,All Other Larceny,-71.1101892,42.3891229,block
+Somerville,2026-05-21,property,Destruction/Vandalism Property,-71.1026599,42.3759264,block
+Somerville,2026-08-07,property,All Other Larceny,-71.1299186,42.4146684,block
+Somerville,2026-02-11,property,Burglary/Breaking And Entering,-71.0809996,42.3878054,block
+Somerville,2026-01-20,property,All Other Larceny,-71.1102797,42.3903553,block
+Somerville,2026-06-06,property,All Other Larceny,-71.0826594,42.3830217,block
+Somerville,2026-01-03,property,Theft From Building,-71.1000614,42.3877727,block
+Somerville,2026-01-21,property,Destruction/Vandalism Property,-71.1215382,42.3956951,block
+Somerville,2026-01-02,property,Burglary/Breaking And Entering,-71.1103585,42.3826723,block
+Somerville,2026-04-14,property,All Other Larceny,-71.1257515,42.4081678,block
+Somerville,2026-01-06,property,All Other Larceny,-71.0975419,42.3909997,block
+Somerville,2026-06-08,property,Destruction/Vandalism Property,-71.1299186,42.4146684,block
+Somerville,2026-05-24,property,Theft From Motor Vehicle,-71.1021478,42.3888759,block
+Somerville,2026-09-04,property,Destruction/Vandalism Property,-71.0854267,42.3844144,block
+Somerville,2026-01-10,person,Simple Assault,-71.0991661,42.3853447,block
+Somerville,2026-05-26,property,Theft From Building,-71.0903598,42.3765673,block
+Somerville,2026-06-05,property,All Other Larceny,-71.1196683,42.3930556,block
+Somerville,2026-02-27,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-01-17,property,Theft From Motor Vehicle,-71.1099167,42.3916073,block
+Somerville,2026-04-24,property,Theft From Building,-71.131715,42.4071613,block
+Somerville,2026-04-25,property,Destruction/Vandalism Property,-71.0975654,42.3990771,block
+Somerville,2026-10-12,property,Trespass Of Real Property,-71.0935752,42.3900248,block
+Somerville,2026-02-13,person,Simple Assault,-71.0916232,42.3965413,block
+Somerville,2026-06-20,property,Burglary/Breaking And Entering,-71.107816,42.3802268,block
+Somerville,2026-03-17,property,Theft From Motor Vehicle,-71.0995968,42.3883952,block
+Somerville,2026-05-16,property,Theft From Building,-71.0933097,42.3933033,block
+Somerville,2026-01-24,property,Burglary/Breaking And Entering,-71.0946106,42.3802947,block
+Somerville,2026-05-25,property,All Other Larceny,-71.1098209,42.3977096,block
+Somerville,2026-01-20,property,All Other Larceny,-71.092832,42.3868306,block
+Somerville,2026-06-08,property,All Other Larceny,-71.0817656,42.3830087,block
+Somerville,2026-10-21,property,All Other Larceny,-71.1049829,42.3780209,block
+Somerville,2026-03-09,property,Destruction/Vandalism Property,-71.1238884,42.3975326,block
+Somerville,2026-03-18,property,Destruction/Vandalism Property,-71.1280062,42.4049611,block
+Somerville,2026-06-07,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-02-20,person,Simple Assault,-71.0854769,42.3912248,block
+Somerville,2026-04-23,property,Theft From Motor Vehicle,-71.0846153,42.3938306,block
+Somerville,2026-02-06,property,Motor Vehicle Theft,-71.0905539,42.3896112,block
+Somerville,2026-04-25,property,All Other Larceny,-71.1087339,42.3932611,block
+Somerville,2026-06-09,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-01-09,person,Aggravated Assault,-71.1035381,42.379698,block
+Somerville,2026-02-03,person,Simple Assault,-71.1294274,42.4125965,block
+Somerville,2026-03-15,property,Destruction/Vandalism Property,-71.1294296,42.405557,block
+Somerville,2026-05-01,person,Simple Assault,-71.1238884,42.3975326,block
+Somerville,2026-09-04,property,All Other Larceny,-71.0851253,42.3740812,block
+Somerville,2026-01-06,property,Motor Vehicle Theft,-71.131715,42.4071613,block
+Somerville,2026-06-23,property,Burglary/Breaking And Entering,-71.1021728,42.3860443,block
+Somerville,2026-02-14,person,Aggravated Assault,-71.1333086,42.4055615,block
+Somerville,2026-01-27,property,Burglary/Breaking And Entering,-71.1101892,42.3891229,block
+Somerville,2026-03-25,person,Intimidation,-71.0886465,42.3832038,block
+Somerville,2026-01-08,property,All Other Larceny,-71.1148921,42.3923648,block
+Somerville,2026-06-17,property,Theft From Building,-71.0928437,42.3790379,block
+Somerville,2026-05-31,property,Motor Vehicle Theft,-71.0788957,42.3955099,block
+Somerville,2026-02-24,person,Simple Assault,-71.0864602,42.3898147,block
+Somerville,2026-03-18,property,Theft From Motor Vehicle,-71.1208437,42.401899,block
+Somerville,2026-03-01,person,Aggravated Assault,-71.1165217,42.3925381,block
+Somerville,2026-03-18,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
+Somerville,2026-02-24,person,Simple Assault,-71.1294274,42.4125965,block
+Somerville,2026-03-02,person,Aggravated Assault,-71.0994009,42.3782847,block
+Somerville,2026-03-18,property,Burglary/Breaking And Entering,-71.0952233,42.3984043,block
+Somerville,2026-04-04,property,Destruction/Vandalism Property,-71.0817656,42.3830087,block
+Somerville,2026-03-25,property,All Other Larceny,-71.0952901,42.3904462,block
+Somerville,2026-04-08,property,Theft From Building,-71.1265125,42.3990417,block
+Somerville,2026-06-14,property,Destruction/Vandalism Property,-71.0851253,42.3740812,block
+Somerville,2026-03-06,property,All Other Larceny,-71.1098895,42.3959815,block
+Somerville,2026-04-27,property,All Other Larceny,-71.1333086,42.4055615,block
+Somerville,2026-03-20,property,Burglary/Breaking And Entering,-71.1172155,42.387922,block
+Somerville,2026-05-03,property,Theft Of M/V Parts/Accessories,-71.0823212,42.3857152,block
+Somerville,2026-06-04,property,Destruction/Vandalism Property,-71.0946106,42.3802947,block
+Somerville,2026-06-15,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-02-02,person,Kidnapping/Abduction,-71.1139008,42.3840421,block
+Somerville,2026-03-11,property,All Other Larceny,-71.0946697,42.3939733,block
+Somerville,2026-03-10,property,Theft From Motor Vehicle,-71.0885907,42.394509,block
+Somerville,2026-03-13,property,Theft From Building,-71.1245123,42.3942737,block
+Somerville,2026-10-01,property,Burglary/Breaking And Entering,-71.0903598,42.3765673,block
+Somerville,2026-03-16,property,Burglary/Breaking And Entering,-71.0935904,42.3946172,block
+Somerville,2026-04-03,property,Theft Of M/V Parts/Accessories,-71.0791477,42.3892049,block
+Somerville,2026-05-14,property,Destruction/Vandalism Property,-71.1333086,42.4055615,block
+Somerville,2026-02-01,person,Aggravated Assault,-71.1181601,42.4004954,block
+Somerville,2026-01-07,property,Theft From Building,-71.121646,42.3983796,block
+Somerville,2026-06-12,property,Trespass Of Real Property,-71.0903598,42.3765673,block
+Somerville,2026-03-13,property,All Other Larceny,-71.1188685,42.3938064,block
+Somerville,2026-04-03,property,Burglary/Breaking And Entering,-71.0791477,42.3892049,block
+Somerville,2026-05-25,property,Theft From Motor Vehicle,-71.0789813,42.3853137,block
+Somerville,2026-01-06,property,All Other Larceny,-71.0795349,42.3859227,block
+Somerville,2026-02-16,property,All Other Larceny,-71.1150303,42.3888505,block
+Somerville,2026-03-17,property,All Other Larceny,-71.1009062,42.3830015,block
+Somerville,2026-04-05,property,All Other Larceny,-71.0837963,42.3885675,block
+Somerville,2026-01-17,property,All Other Larceny,-71.1001431,42.3868957,block
+Somerville,2026-03-17,property,All Other Larceny,-71.1018843,42.377779,block
+Somerville,2026-04-19,property,Destruction/Vandalism Property,-71.0881654,42.3877574,block
+Somerville,2026-04-22,property,Theft From Motor Vehicle,-71.1054475,42.3919687,block
+Somerville,2026-02-25,person,Aggravated Assault,-71.1019318,42.3957536,block
+Somerville,2026-03-22,property,Motor Vehicle Theft,-71.0952901,42.3904462,block
+Somerville,2026-01-15,person,Simple Assault,-71.122175,42.3947008,block
+Somerville,2026-03-27,property,All Other Larceny,-71.1016035,42.3844151,block
+Somerville,2026-04-23,property,Destruction/Vandalism Property,-71.0826514,42.3848123,block
+Somerville,2026-05-14,person,Aggravated Assault,-71.1095484,42.3899789,block
+Somerville,2026-03-28,property,Theft From Building,-71.0782477,42.393845,block
+Somerville,2026-04-28,property,Theft From Building,-71.0782477,42.393845,block
+Somerville,2026-04-04,property,Burglary/Breaking And Entering,-71.124063,42.3957728,block
+Somerville,2026-05-17,person,Aggravated Assault,-71.112265,42.3871865,block
+Somerville,2026-01-29,property,Motor Vehicle Theft,-71.0848774,42.385224,block
+Somerville,2026-03-10,property,Burglary/Breaking And Entering,-71.0953136,42.3852387,block
+Somerville,2026-03-16,person,Simple Assault,-71.124063,42.3957728,block
+Somerville,2026-07-09,property,Burglary/Breaking And Entering,-71.1090339,42.392605,block
+Somerville,2026-03-11,property,All Other Larceny,-71.0922886,42.380391,block
+Somerville,2026-04-22,property,Burglary/Breaking And Entering,-71.0827835,42.3945624,block
+Somerville,2026-04-09,person,Simple Assault,-71.122175,42.3947008,block
+Somerville,2026-04-25,property,Destruction/Vandalism Property,-71.1016035,42.3844151,block
+Somerville,2026-01-01,person,Aggravated Assault,-71.1333086,42.4055615,block
+Somerville,2026-03-10,person,Simple Assault,-71.0962628,42.3867866,block
+Somerville,2026-01-22,property,Motor Vehicle Theft,-71.1080764,42.3954262,block
+Somerville,2026-03-11,property,Theft From Motor Vehicle,-71.1100809,42.3913531,block
+Somerville,2026-06-24,property,Theft From Motor Vehicle,-71.1050923,42.3902997,block
+Somerville,2026-05-05,person,Simple Assault,-71.131715,42.4071613,block
+Somerville,2026-06-18,property,All Other Larceny,-71.0935777,42.3971668,block
+Somerville,2026-05-22,property,Burglary/Breaking And Entering,-71.1230878,42.4000768,block
+Somerville,2026-06-18,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
+Somerville,2026-07-20,property,All Other Larceny,-71.1235249,42.3968961,block
+Somerville,2026-03-27,property,Theft From Motor Vehicle,-71.1070298,42.3880976,block
+Somerville,2026-05-19,property,Motor Vehicle Theft,-71.0854769,42.3912248,block
+Somerville,2026-01-07,property,Burglary/Breaking And Entering,-71.12829,42.4166044,block
+Somerville,2026-02-02,property,All Other Larceny,-71.0826514,42.3848123,block
+Somerville,2026-04-23,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
+Somerville,2026-05-16,property,Theft From Building,-71.0836237,42.380958,block
+Somerville,2026-09-03,property,Burglary/Breaking And Entering,-71.1265125,42.3990417,block
+Somerville,2026-05-16,person,Simple Assault,-71.089412,42.3893282,block
+Somerville,2026-04-27,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-08-08,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
+Somerville,2026-01-16,person,Simple Assault,-71.1150253,42.3867493,block
+Somerville,2026-03-27,property,Theft From Building,-71.131715,42.4071613,block
+Somerville,2026-07-21,person,Simple Assault,-71.124063,42.3957728,block
+Somerville,2026-03-04,person,Intimidation,-71.1018843,42.377779,block
+Somerville,2026-01-23,property,Motor Vehicle Theft,-71.0962616,42.388801,block
+Somerville,2026-02-02,property,Theft From Building,-71.1245123,42.3942737,block
+Somerville,2026-03-20,property,All Other Larceny,-71.1017138,42.380963,block
+Somerville,2026-01-09,person,Simple Assault,-71.0941413,42.3922587,block
+Somerville,2026-05-13,property,All Other Larceny,-71.131715,42.4071613,block
+Somerville,2026-05-21,property,Burglary/Breaking And Entering,-71.0903598,42.3765673,block
+Somerville,2026-05-22,property,Theft From Motor Vehicle,-71.1034204,42.3905261,block
+Somerville,2026-01-29,property,All Other Larceny,-71.1129886,42.3935952,block
+Somerville,2026-03-08,person,Aggravated Assault,-71.1235249,42.3968961,block
+Somerville,2026-08-02,person,Simple Assault,-71.0783766,42.3948084,block
+Somerville,2026-05-21,property,Destruction/Vandalism Property,-71.1215716,42.3940465,block
+Somerville,2026-02-18,property,Motor Vehicle Theft,-71.1087339,42.3932611,block
+Somerville,2026-04-13,person,Simple Assault,-71.1137144,42.3854091,block
+Somerville,2026-05-24,property,All Other Larceny,-71.1049829,42.3780209,block
+Somerville,2026-08-02,property,Destruction/Vandalism Property,-71.1299186,42.4146684,block
+Somerville,2026-01-22,property,Motor Vehicle Theft,-71.1043838,42.3834455,block
+Somerville,2026-02-04,property,Motor Vehicle Theft,-71.0827835,42.3945624,block
+Somerville,2026-04-15,property,All Other Larceny,-71.0885907,42.394509,block
+Somerville,2026-05-20,property,Destruction/Vandalism Property,-71.0889475,42.3864975,block
+Somerville,2026-05-24,property,All Other Larceny,-71.1204744,42.3949086,block
+Somerville,2026-01-29,property,Destruction/Vandalism Property,-71.0991809,42.3922774,block
+Somerville,2026-03-11,property,Theft From Building,-71.1204744,42.3949086,block
+Somerville,2026-05-14,property,Theft From Building,-71.1333086,42.4055615,block
+Somerville,2026-05-23,person,Aggravated Assault,-71.0782477,42.393845,block
+Somerville,2026-05-24,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-03-20,property,Theft From Building,-71.089412,42.3893282,block
+Somerville,2026-04-25,property,Theft From Motor Vehicle,-71.0827835,42.3945624,block
+Somerville,2026-05-21,property,Theft From Motor Vehicle,-71.1004293,42.3809436,block
+Somerville,2026-05-24,person,Simple Assault,-71.1032952,42.3751435,block
+Somerville,2026-05-25,property,Theft Of M/V Parts/Accessories,-71.1251972,42.3970579,block
+Somerville,2026-05-26,property,Burglary/Breaking And Entering,-71.1226876,42.3976778,block
+Somerville,2026-04-24,property,Theft From Building,-71.0935777,42.3971668,block
+Somerville,2026-05-25,person,Aggravated Assault,-71.0868683,42.3883062,block
+Somerville,2026-02-25,person,Aggravated Assault,-71.0866362,42.382445,block
+Somerville,2026-02-18,property,All Other Larceny,-71.0826514,42.3848123,block
+Somerville,2026-03-07,property,All Other Larceny,-71.1140859,42.3912214,block
+Somerville,2026-05-19,person,Simple Assault,-71.0881654,42.3877574,block
+Somerville,2026-05-26,property,Theft From Building,-71.1119836,42.3824404,block
+Somerville,2026-02-01,person,Robbery,-71.0903598,42.3765673,block
 Somerville,2026-03-18,property,Theft From Motor Vehicle,-71.0903598,42.3765673,block
 Somerville,2026-05-10,property,Theft From Building,-71.0851253,42.3740812,block
-Somerville,2026-06-08,property,All Other Larceny,-71.0817656,42.3830087,block
-Somerville,2026-07-26,person,Aggravated Assault,-71.0820195,42.3893307,block
-Somerville,2026-01-22,property,Theft From Building,-71.0849845,42.3892378,block
-Somerville,2026-06-08,property,Burglary/Breaking And Entering,-71.1005778,42.375025,block
-Somerville,2026-06-25,person,Aggravated Assault,-71.1160905,42.390552,block
-Somerville,2026-08-03,person,Simple Assault,-71.131715,42.4071613,block
-Somerville,2026-03-25,person,Intimidation,-71.0886465,42.3832038,block
-Somerville,2026-03-30,property,Burglary/Breaking And Entering,-71.0816547,42.3915476,block
-Somerville,2026-01-29,property,Motor Vehicle Theft,-71.0848774,42.385224,block
-Somerville,2026-02-27,property,Destruction/Vandalism Property,-71.080666,42.3829051,block
-Somerville,2026-04-27,property,All Other Larceny,-71.0920922,42.3926099,block
-Somerville,2026-05-13,property,All Other Larceny,-71.131715,42.4071613,block
-Somerville,2026-06-09,property,Destruction/Vandalism Property,-71.1102797,42.3903553,block
-Somerville,2026-02-14,property,Burglary/Breaking And Entering,-71.1088113,42.3831122,block
-Somerville,2026-02-27,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-03-11,property,All Other Larceny,-71.0946697,42.3939733,block
-Somerville,2026-04-03,property,Burglary/Breaking And Entering,-71.0791477,42.3892049,block
-Somerville,2026-05-16,person,Simple Assault,-71.089412,42.3893282,block
-Somerville,2026-01-13,property,Destruction/Vandalism Property,-71.0882339,42.3937487,block
-Somerville,2026-01-15,property,Destruction/Vandalism Property,-71.0952233,42.3984043,block
-Somerville,2026-02-18,property,Motor Vehicle Theft,-71.1087339,42.3932611,block
-Somerville,2026-03-16,property,Burglary/Breaking And Entering,-71.0935904,42.3946172,block
-Somerville,2026-05-16,property,Theft From Building,-71.0836237,42.380958,block
-Somerville,2026-07-20,property,Theft From Motor Vehicle,-71.0916232,42.3965413,block
-Somerville,2026-01-06,person,Robbery,-71.0920922,42.3926099,block
-Somerville,2026-06-30,property,Burglary/Breaking And Entering,-71.0815587,42.3863791,block
-Somerville,2026-01-06,property,All Other Larceny,-71.0975419,42.3909997,block
-Somerville,2026-01-19,property,Theft From Building,-71.0953136,42.3852387,block
-Somerville,2026-04-10,property,Destruction/Vandalism Property,-71.1216544,42.3995862,block
-Somerville,2026-07-06,property,Destruction/Vandalism Property,-71.0955932,42.3806955,block
-Somerville,2026-01-24,property,Burglary/Breaking And Entering,-71.0946106,42.3802947,block
-Somerville,2026-06-24,property,Destruction/Vandalism Property,-71.1088113,42.3831122,block
-Somerville,2026-01-09,property,All Other Larceny,-71.0854769,42.3912248,block
-Somerville,2026-04-08,property,Burglary/Breaking And Entering,-71.0889475,42.3864975,block
-Somerville,2026-06-06,property,All Other Larceny,-71.0826594,42.3830217,block
-Somerville,2026-01-29,property,Destruction/Vandalism Property,-71.0991809,42.3922774,block
-Somerville,2026-04-23,property,Destruction/Vandalism Property,-71.0826514,42.3848123,block
-Somerville,2026-02-02,property,All Other Larceny,-71.0826514,42.3848123,block
-Somerville,2026-05-23,property,Motor Vehicle Theft,-71.1035828,42.388982,block
-Somerville,2026-06-27,person,Robbery,-71.1052695,42.3977445,block
-Somerville,2026-07-22,person,Simple Assault,-71.1226276,42.3970708,block
-Somerville,2026-04-08,property,All Other Larceny,-71.0928168,42.3916933,block
-Somerville,2026-04-28,property,All Other Larceny,-71.1232341,42.4008549,block
-Somerville,2026-01-22,property,All Other Larceny,-71.0970141,42.3789611,block
-Somerville,2026-04-09,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
-Somerville,2026-06-09,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-02-08,property,All Other Larceny,-71.0804774,42.3861934,block
-Somerville,2026-02-18,property,Destruction/Vandalism Property,-71.1333086,42.4055615,block
-Somerville,2026-03-01,property,Destruction/Vandalism Property,-71.1179016,42.3918852,block
-Somerville,2026-03-26,property,All Other Larceny,-71.0796879,42.3840244,block
-Somerville,2026-08-08,property,All Other Larceny,-71.1235249,42.3968961,block
-Somerville,2026-04-14,property,Theft Of M/V Parts/Accessories,-71.0789031,42.3925392,block
-Somerville,2026-06-21,person,Simple Assault,-71.0794963,42.395672,block
-Somerville,2026-08-11,property,Theft From Motor Vehicle,-71.1317925,42.4110007,block
-Somerville,2026-04-01,property,Destruction/Vandalism Property,-71.1045198,42.3821824,block
-Somerville,2026-05-21,property,Destruction/Vandalism Property,-71.1026599,42.3759264,block
-Somerville,2026-07-22,person,Aggravated Assault,-71.0777178,42.3909223,block
-Somerville,2026-04-21,person,Aggravated Assault,-71.0793736,42.3798106,block
-Somerville,2026-06-02,person,Simple Assault,-71.1087339,42.3932611,block
-Somerville,2026-06-02,property,Destruction/Vandalism Property,-71.0804774,42.3861934,block
-Somerville,2026-01-21,property,Burglary/Breaking And Entering,-71.0903598,42.3765673,block
-Somerville,2026-02-05,property,Destruction/Vandalism Property,-71.0955932,42.3806955,block
-Somerville,2026-04-23,property,All Other Larceny,-71.1129021,42.3904462,block
-Somerville,2026-05-24,property,Burglary/Breaking And Entering,-71.0982103,42.3973154,block
-Somerville,2026-06-04,property,Destruction/Vandalism Property,-71.0939679,42.3840196,block
-Somerville,2026-04-27,property,Theft From Motor Vehicle,-71.1274545,42.4013904,block
-Somerville,2026-06-04,property,Theft From Motor Vehicle,-71.0922886,42.380391,block
-Somerville,2026-06-05,property,All Other Larceny,-71.1196683,42.3930556,block
-Somerville,2026-07-22,property,All Other Larceny,-71.1000614,42.3877727,block
-Somerville,2026-01-27,person,Simple Assault,-71.1215382,42.3956951,block
-Somerville,2026-01-14,property,Burglary/Breaking And Entering,-71.1132401,42.3961407,block
-Somerville,2026-02-13,person,Robbery,-71.089412,42.3893282,block
-Somerville,2026-02-26,property,Destruction/Vandalism Property,-71.0826594,42.3830217,block
-Somerville,2026-08-15,person,Aggravated Assault,-71.0800809,42.3945812,block
-Somerville,2026-02-01,person,Robbery,-71.0903598,42.3765673,block
-Somerville,2026-02-28,property,All Other Larceny,-71.0905539,42.3896112,block
-Somerville,2026-03-06,property,All Other Larceny,-71.1098895,42.3959815,block
-Somerville,2026-06-07,property,All Other Larceny,-71.1013357,42.3953671,block
-Somerville,2026-01-08,property,Destruction/Vandalism Property,-71.0866362,42.382445,block
-Somerville,2026-08-17,property,All Other Larceny,-71.1061277,42.3809645,block
-Somerville,2026-02-04,property,Motor Vehicle Theft,-71.0827835,42.3945624,block
-Somerville,2026-03-17,property,All Other Larceny,-71.1009062,42.3830015,block
+Somerville,2026-08-07,property,Burglary/Breaking And Entering,-71.1034204,42.3905261,block
 Somerville,2026-02-04,property,Burglary/Breaking And Entering,-71.0846573,42.3904545,block
-Somerville,2026-03-21,property,Theft From Motor Vehicle,-71.1280062,42.4049611,block
-Somerville,2026-05-01,person,Simple Assault,-71.1238884,42.3975326,block
-Somerville,2026-05-30,property,Theft From Building,-71.1238884,42.3975326,block
-Somerville,2026-07-13,property,Destruction/Vandalism Property,-71.087959,42.3929996,block
-Somerville,2026-01-03,property,Burglary/Breaking And Entering,-71.124063,42.3957728,block
-Somerville,2026-02-21,property,Theft From Motor Vehicle,-71.1021478,42.3888759,block
-Somerville,2026-05-31,property,Theft From Building,-71.0916232,42.3965413,block
-Somerville,2026-06-22,property,Destruction/Vandalism Property,-71.0935777,42.3971668,block
-Somerville,2026-08-22,person,Simple Assault,-71.121646,42.3983796,block
-Somerville,2026-01-06,property,All Other Larceny,-71.0795349,42.3859227,block
-Somerville,2026-01-24,property,Burglary/Breaking And Entering,-71.1216544,42.3995862,block
-Somerville,2026-03-13,property,Theft From Building,-71.1245123,42.3942737,block
-Somerville,2026-04-25,property,Destruction/Vandalism Property,-71.1016035,42.3844151,block
-Somerville,2026-08-29,property,Motor Vehicle Theft,-71.131715,42.4071613,block
-Somerville,2026-01-09,person,Simple Assault,-71.0941413,42.3922587,block
-Somerville,2026-03-26,property,Theft From Motor Vehicle,-71.0870854,42.3954341,block
-Somerville,2026-07-01,property,Destruction/Vandalism Property,-71.0984294,42.3753804,block
-Somerville,2026-04-25,property,Destruction/Vandalism Property,-71.0975654,42.3990771,block
-Somerville,2026-04-27,person,Simple Assault,-71.0809996,42.3878054,block
-Somerville,2026-06-11,property,Theft From Building,-71.0955932,42.3806955,block
-Somerville,2026-01-10,property,Burglary/Breaking And Entering,-71.0977982,42.3893001,block
-Somerville,2026-02-02,property,All Other Larceny,-71.0826514,42.3848123,block
-Somerville,2026-05-21,property,Theft From Motor Vehicle,-71.1004293,42.3809436,block
-Somerville,2026-02-02,property,Theft From Building,-71.1245123,42.3942737,block
-Somerville,2026-02-28,property,Theft From Motor Vehicle,-71.1070442,42.3841012,block
-Somerville,2026-05-22,property,Burglary/Breaking And Entering,-71.1230878,42.4000768,block
-Somerville,2026-06-04,property,Theft From Building,-71.1052853,42.3844793,block
-Somerville,2026-06-04,property,All Other Larceny,-71.124651,42.4009696,block
-Somerville,2026-06-11,person,Simple Assault,-71.1099024,42.3992816,block
-Somerville,2026-01-18,property,Burglary/Breaking And Entering,-71.1150564,42.3904634,block
-Somerville,2026-02-06,property,Burglary/Breaking And Entering,-71.1159075,42.4032593,block
-Somerville,2026-02-18,property,All Other Larceny,-71.1300426,42.4091226,block
-Somerville,2026-05-05,property,All Other Larceny,-71.1162151,42.3943662,block
-Somerville,2026-05-24,property,All Other Larceny,-71.1049829,42.3780209,block
-Somerville,2026-03-17,property,All Other Larceny,-71.1018843,42.377779,block
-Somerville,2026-05-03,person,Aggravated Assault,-71.0805407,42.385322,block
-Somerville,2026-05-08,property,Theft From Building,-71.0777178,42.3909223,block
-Somerville,2026-05-21,property,Destruction/Vandalism Property,-71.0800809,42.3945812,block
-Somerville,2026-05-25,property,All Other Larceny,-71.1098209,42.3977096,block
-Somerville,2026-07-05,property,Trespass Of Real Property,-71.1084597,42.3888331,block
-Somerville,2026-07-16,property,Theft From Building,-71.0928437,42.3790379,block
-Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.1276969,42.4067299,block
-Somerville,2026-02-11,property,Theft From Building,-71.0827835,42.3945624,block
-Somerville,2026-07-07,property,Destruction/Vandalism Property,-71.1256286,42.3987433,block
-Somerville,2026-05-09,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-07-19,property,Theft From Building,-71.1235249,42.3968961,block
-Somerville,2026-05-12,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-05-23,property,Theft From Motor Vehicle,-71.0952233,42.3984043,block
-Somerville,2026-05-31,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-06-10,property,Theft From Building,-71.0789031,42.3925392,block
-Somerville,2026-07-09,property,Destruction/Vandalism Property,-71.1070298,42.3880976,block
-Somerville,2026-01-09,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-02-12,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
-Somerville,2026-03-06,property,All Other Larceny,-71.1057348,42.382007,block
-Somerville,2026-05-19,property,Motor Vehicle Theft,-71.0854769,42.3912248,block
-Somerville,2026-05-24,property,All Other Larceny,-71.1204744,42.3949086,block
-Somerville,2026-02-14,property,Theft From Building,-71.0953136,42.3852387,block
-Somerville,2026-03-07,property,All Other Larceny,-71.0854769,42.3912248,block
-Somerville,2026-05-20,property,Destruction/Vandalism Property,-71.0889475,42.3864975,block
-Somerville,2026-06-01,property,All Other Larceny,-71.0935752,42.3900248,block
-Somerville,2026-01-08,property,All Other Larceny,-71.1148921,42.3923648,block
-Somerville,2026-03-20,property,Theft From Building,-71.089412,42.3893282,block
-Somerville,2026-04-22,property,Theft From Motor Vehicle,-71.1054475,42.3919687,block
-Somerville,2026-05-17,person,Aggravated Assault,-71.112265,42.3871865,block
-Somerville,2026-05-29,property,All Other Larceny,-71.0834823,42.3863925,block
-Somerville,2026-01-15,person,Simple Assault,-71.122175,42.3947008,block
-Somerville,2026-04-22,property,Burglary/Breaking And Entering,-71.0827835,42.3945624,block
-Somerville,2026-05-23,property,All Other Larceny,-71.0926164,42.383458,block
-Somerville,2026-07-14,property,Theft From Motor Vehicle,-71.1269799,42.4008586,block
-Somerville,2026-01-01,property,All Other Larceny,-71.1085934,42.3839948,block
-Somerville,2026-01-04,property,All Other Larceny,-71.1001431,42.3868957,block
-Somerville,2026-01-13,property,Theft From Motor Vehicle,-71.112265,42.3871865,block
-Somerville,2026-01-13,property,All Other Larceny,-71.0836237,42.380958,block
-Somerville,2026-01-14,property,Destruction/Vandalism Property,-71.1140903,42.3888191,block
-Somerville,2026-01-14,property,Trespass Of Real Property,-71.0983575,42.3848534,block
-Somerville,2026-03-14,property,Motor Vehicle Theft,-71.1150253,42.3867493,block
-Somerville,2026-04-15,property,All Other Larceny,-71.1226276,42.3970708,block
-Somerville,2026-01-14,property,All Other Larceny,-71.0844164,42.3866993,block
-Somerville,2026-02-18,person,Robbery,-71.0920922,42.3926099,block
-Somerville,2026-02-20,property,All Other Larceny,-71.0961629,42.3754454,block
-Somerville,2026-02-27,property,All Other Larceny,-71.1019318,42.3957536,block
-Somerville,2026-03-05,property,All Other Larceny,-71.0975654,42.3990771,block
-Somerville,2026-03-18,property,Theft From Motor Vehicle,-71.1208437,42.401899,block
-Somerville,2026-04-19,property,Destruction/Vandalism Property,-71.0903506,42.3884754,block
-Somerville,2026-01-13,property,All Other Larceny,-71.0793736,42.3798106,block
-Somerville,2026-01-28,property,Burglary/Breaking And Entering,-71.1245123,42.3942737,block
-Somerville,2026-03-02,property,Theft From Motor Vehicle,-71.08039,42.395503,block
-Somerville,2026-05-08,person,Aggravated Assault,-71.0843718,42.3889288,block
-Somerville,2026-05-26,property,Theft From Building,-71.1119836,42.3824404,block
-Somerville,2026-01-12,property,All Other Larceny,-71.089412,42.3893282,block
-Somerville,2026-01-23,property,Burglary/Breaking And Entering,-71.1085934,42.3839948,block
-Somerville,2026-02-12,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
-Somerville,2026-05-22,property,Theft From Motor Vehicle,-71.1034204,42.3905261,block
-Somerville,2026-08-29,property,All Other Larceny,-71.122633,42.3937204,block
-Somerville,2026-01-16,property,Destruction/Vandalism Property,-71.0992856,42.3821032,block
-Somerville,2026-01-28,property,Theft From Building,-71.111919,42.3907589,block
-Somerville,2026-03-05,property,All Other Larceny,-71.0953136,42.3852387,block
-Somerville,2026-06-02,property,All Other Larceny,-71.09603,42.384193,block
-Somerville,2026-06-07,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-06-15,person,Intimidation,-71.0955932,42.3806955,block
-Somerville,2026-06-23,person,Aggravated Assault,-71.1333086,42.4055615,block
-Somerville,2026-09-04,property,Destruction/Vandalism Property,-71.0854267,42.3844144,block
-Somerville,2026-01-17,property,Theft From Motor Vehicle,-71.1099167,42.3916073,block
-Somerville,2026-02-28,property,Theft From Motor Vehicle,-71.1317688,42.4045472,block
-Somerville,2026-03-12,property,All Other Larceny,-71.0851253,42.3740812,block
-Somerville,2026-04-14,property,All Other Larceny,-71.1257515,42.4081678,block
-Somerville,2026-04-25,property,All Other Larceny,-71.1129534,42.3839669,block
-Somerville,2026-08-03,property,Destruction/Vandalism Property,-71.0863829,42.386178,block
-Somerville,2026-02-06,property,Motor Vehicle Theft,-71.0905539,42.3896112,block
-Somerville,2026-02-20,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
-Somerville,2026-04-15,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-05-03,property,Destruction/Vandalism Property,-71.1135304,42.3875341,block
-Somerville,2026-05-24,property,Theft From Motor Vehicle,-71.0816547,42.3915476,block
-Somerville,2026-05-31,property,Motor Vehicle Theft,-71.0788957,42.3955099,block
-Somerville,2026-01-24,property,All Other Larceny,-71.0798211,42.3936294,block
-Somerville,2026-01-28,property,All Other Larceny,-71.110804,42.3910112,block
-Somerville,2026-01-31,property,Theft From Motor Vehicle,-71.1179365,42.395992,block
+Somerville,2026-03-20,person,Kidnapping/Abduction,-71.0881654,42.3877574,block
 Somerville,2026-02-04,property,All Other Larceny,-71.0851253,42.3740812,block
-Somerville,2026-03-11,property,Theft From Building,-71.0789031,42.3925392,block
-Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.1284196,42.4010615,block
-Somerville,2026-05-05,person,Simple Assault,-71.131715,42.4071613,block
-Somerville,2026-07-19,property,Burglary/Breaking And Entering,-71.1210383,42.3968255,block
-Somerville,2026-09-04,property,All Other Larceny,-71.0851253,42.3740812,block
-Somerville,2026-02-04,property,All Other Larceny,-71.1074979,42.3962251,block
-Somerville,2026-02-07,property,All Other Larceny,-71.1073495,42.3836635,block
-Somerville,2026-05-15,property,All Other Larceny,-71.0782477,42.393845,block
-Somerville,2026-05-27,property,Theft From Building,-71.1073495,42.3836635,block
-Somerville,2026-06-21,person,Simple Assault,-71.1215382,42.3956951,block
-Somerville,2026-07-11,property,All Other Larceny,-71.0783766,42.3948084,block
-Somerville,2026-07-19,property,All Other Larceny,-71.0783828,42.3851281,block
-Somerville,2026-07-19,property,Destruction/Vandalism Property,-71.0962628,42.3867866,block
-Somerville,2026-01-18,property,All Other Larceny,-71.112974,42.3920844,block
-Somerville,2026-02-16,property,All Other Larceny,-71.1150303,42.3888505,block
-Somerville,2026-03-26,property,Motor Vehicle Theft,-71.0862663,42.3965334,block
-Somerville,2026-05-29,property,Theft From Building,-71.0933097,42.3933033,block
-Somerville,2026-06-04,property,Destruction/Vandalism Property,-71.0946012,42.3820914,block
-Somerville,2026-06-09,property,All Other Larceny,-71.1226276,42.3970708,block
-Somerville,2026-06-29,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-01-06,property,All Other Larceny,-71.1262575,42.402369,block
-Somerville,2026-02-05,property,Theft From Building,-71.121646,42.3983796,block
-Somerville,2026-02-18,property,Burglary/Breaking And Entering,-71.1000614,42.3877727,block
-Somerville,2026-03-19,property,Theft From Motor Vehicle,-71.0838885,42.3796353,block
-Somerville,2026-04-27,property,Theft From Motor Vehicle,-71.1256286,42.3987433,block
-Somerville,2026-05-12,property,All Other Larceny,-71.1024796,42.3877038,block
-Somerville,2026-05-19,person,Simple Assault,-71.0881654,42.3877574,block
-Somerville,2026-08-24,property,Trespass Of Real Property,-71.0903598,42.3765673,block
-Somerville,2026-01-07,property,Destruction/Vandalism Property,-71.0921775,42.3855256,block
-Somerville,2026-03-13,property,All Other Larceny,-71.1188685,42.3938064,block
-Somerville,2026-03-15,property,Theft From Motor Vehicle,-71.1061277,42.3809645,block
-Somerville,2026-05-13,property,Motor Vehicle Theft,-71.0782477,42.393845,block
-Somerville,2026-05-26,property,Burglary/Breaking And Entering,-71.1226876,42.3976778,block
-Somerville,2026-06-01,property,All Other Larceny,-71.130581,42.4036044,block
-Somerville,2026-06-24,property,All Other Larceny,-71.1073495,42.3836635,block
-Somerville,2026-07-13,property,All Other Larceny,-71.0941413,42.3922587,block
-Somerville,2026-01-29,property,Theft From Motor Vehicle,-71.0916232,42.3965413,block
-Somerville,2026-02-09,property,Destruction/Vandalism Property,-71.1001431,42.3868957,block
-Somerville,2026-02-13,property,Theft From Motor Vehicle,-71.0866362,42.382445,block
-Somerville,2026-02-18,property,Theft From Motor Vehicle,-71.1148921,42.3923648,block
-Somerville,2026-05-10,property,Destruction/Vandalism Property,-71.122175,42.3947008,block
-Somerville,2026-06-14,property,Destruction/Vandalism Property,-71.0851253,42.3740812,block
-Somerville,2026-02-12,person,Simple Assault,-71.0955022,42.3924417,block
-Somerville,2026-02-22,property,Destruction/Vandalism Property,-71.1117815,42.3956926,block
-Somerville,2026-05-22,property,Destruction/Vandalism Property,-71.0881654,42.3877574,block
-Somerville,2026-01-11,property,Theft From Motor Vehicle,-71.1009062,42.3830015,block
-Somerville,2026-04-25,property,All Other Larceny,-71.1087339,42.3932611,block
-Somerville,2026-07-01,property,Destruction/Vandalism Property,-71.1059804,42.3940958,block
-Somerville,2026-07-01,property,All Other Larceny,-71.0946106,42.3802947,block
-Somerville,2026-07-17,property,All Other Larceny,-71.0818476,42.3876407,block
-Somerville,2026-08-07,property,All Other Larceny,-71.0922245,42.3759252,block
-Somerville,2026-04-06,property,All Other Larceny,-71.0878731,42.3818322,block
-Somerville,2026-04-28,property,Theft From Building,-71.0782477,42.393845,block
-Somerville,2026-04-29,property,All Other Larceny,-71.0922886,42.380391,block
-Somerville,2026-06-06,property,Theft From Motor Vehicle,-71.0913565,42.3932997,block
-Somerville,2026-06-20,person,Simple Assault,-71.1215382,42.3956951,block
-Somerville,2026-06-30,property,Destruction/Vandalism Property,-71.0903598,42.3765673,block
-Somerville,2026-07-03,property,Destruction/Vandalism Property,-71.0834187,42.3850118,block
-Somerville,2026-07-20,property,All Other Larceny,-71.0939679,42.3840196,block
-Somerville,2026-09-07,property,Theft From Building,-71.124063,42.3957728,block
-Somerville,2026-02-11,property,All Other Larceny,-71.0928168,42.3916933,block
-Somerville,2026-02-24,person,Simple Assault,-71.0864602,42.3898147,block
-Somerville,2026-03-06,property,Burglary/Breaking And Entering,-71.0977982,42.3893001,block
-Somerville,2026-05-20,person,Aggravated Assault,-71.0902034,42.3956913,block
-Somerville,2026-06-23,property,Destruction/Vandalism Property,-71.0922886,42.380391,block
-Somerville,2026-08-08,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
-Somerville,2026-01-21,property,Destruction/Vandalism Property,-71.1215382,42.3956951,block
-Somerville,2026-01-28,property,Burglary/Breaking And Entering,-71.131715,42.4071613,block
-Somerville,2026-03-04,person,Intimidation,-71.1018843,42.377779,block
-Somerville,2026-04-04,person,Robbery,-71.0903598,42.3765673,block
-Somerville,2026-04-15,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2026-05-18,person,Intimidation,-71.0868683,42.3883062,block
-Somerville,2026-03-22,property,Motor Vehicle Theft,-71.0952901,42.3904462,block
-Somerville,2026-07-25,property,All Other Larceny,-71.0946697,42.3939733,block
-Somerville,2026-08-23,person,Aggravated Assault,-71.0916635,42.3751715,block
-Somerville,2026-09-07,person,Simple Assault,-71.08039,42.395503,block
-Somerville,2026-02-18,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
-Somerville,2026-03-05,property,Motor Vehicle Theft,-71.0789031,42.3925392,block
-Somerville,2026-03-13,property,Theft From Motor Vehicle,-71.1017138,42.380963,block
-Somerville,2026-03-27,property,Theft From Building,-71.131715,42.4071613,block
-Somerville,2026-06-17,person,Simple Assault,-71.1215382,42.3956951,block
-Somerville,2026-07-10,property,Motor Vehicle Theft,-71.1017102,42.3766413,block
-Somerville,2026-02-16,person,Aggravated Assault,-71.0992856,42.3821032,block
-Somerville,2026-03-12,property,All Other Larceny,-71.124063,42.3957728,block
-Somerville,2026-05-10,property,Burglary/Breaking And Entering,-71.1215382,42.3956951,block
-Somerville,2026-05-25,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-06-04,property,Burglary/Breaking And Entering,-71.1299186,42.4146684,block
-Somerville,2026-02-05,property,Burglary/Breaking And Entering,-71.0858876,42.3837069,block
-Somerville,2026-02-19,property,Theft From Building,-71.1210383,42.3968255,block
-Somerville,2026-03-10,property,Theft From Motor Vehicle,-71.0962628,42.3867866,block
-Somerville,2026-04-16,property,Theft From Motor Vehicle,-71.0964211,42.3835645,block
-Somerville,2026-05-01,property,All Other Larceny,-71.097251,42.396921,block
-Somerville,2026-06-04,person,Simple Assault,-71.0805407,42.385322,block
-Somerville,2026-06-19,person,Simple Assault,-71.0935752,42.3900248,block
-Somerville,2026-02-24,property,Burglary/Breaking And Entering,-71.0952233,42.3984043,block
-Somerville,2026-02-27,property,All Other Larceny,-71.0827835,42.3945624,block
-Somerville,2026-03-13,property,Theft From Building,-71.1245123,42.3942737,block
-Somerville,2026-04-18,property,Theft From Building,-71.0782477,42.393845,block
-Somerville,2026-04-29,property,Trespass Of Real Property,-71.0863829,42.386178,block
-Somerville,2026-05-03,property,Theft Of M/V Parts/Accessories,-71.0823212,42.3857152,block
-Somerville,2026-05-14,property,Destruction/Vandalism Property,-71.0878731,42.3818322,block
-Somerville,2026-06-05,property,Destruction/Vandalism Property,-71.0889475,42.3864975,block
-Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.0834187,42.3850118,block
-Somerville,2026-03-14,property,All Other Larceny,-71.1172155,42.387922,block
-Somerville,2026-05-01,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-06-08,property,Theft From Motor Vehicle,-71.1026983,42.3841364,block
-Somerville,2026-06-14,property,All Other Larceny,-71.0871378,42.3901677,block
-Somerville,2026-06-21,person,Aggravated Assault,-71.1215382,42.3956951,block
-Somerville,2026-08-04,property,Motor Vehicle Theft,-71.1088113,42.3831122,block
-Somerville,2026-04-27,property,All Other Larceny,-71.1333086,42.4055615,block
-Somerville,2026-05-08,property,All Other Larceny,-71.0990972,42.3960613,block
-Somerville,2026-05-17,property,Burglary/Breaking And Entering,-71.1230024,42.4031674,block
-Somerville,2026-06-01,property,Burglary/Breaking And Entering,-71.0955932,42.3806955,block
-Somerville,2026-02-17,property,All Other Larceny,-71.0928437,42.3790379,block
-Somerville,2026-03-04,property,All Other Larceny,-71.0846153,42.3938306,block
+Somerville,2026-02-05,property,Destruction/Vandalism Property,-71.0955932,42.3806955,block
 Somerville,2026-04-22,property,Theft From Motor Vehicle,-71.1057607,42.3911961,block
-Somerville,2026-05-06,property,Theft From Motor Vehicle,-71.1180991,42.3987532,block
-Somerville,2026-05-23,property,All Other Larceny,-71.0788957,42.3955099,block
-Somerville,2026-05-31,property,Theft From Motor Vehicle,-71.0870854,42.3954341,block
-Somerville,2026-06-10,property,All Other Larceny,-71.1210383,42.3968255,block
-Somerville,2026-06-15,person,Robbery,-71.0849845,42.3892378,block
-Somerville,2026-06-17,property,Destruction/Vandalism Property,-71.1026599,42.3759264,block
-Somerville,2026-03-29,property,Theft From Motor Vehicle,-71.1208437,42.401899,block
-Somerville,2026-05-08,property,Burglary/Breaking And Entering,-71.1037808,42.3972637,block
-Somerville,2026-05-21,property,All Other Larceny,-71.124063,42.3957728,block
-Somerville,2026-07-02,property,Destruction/Vandalism Property,-71.0907945,42.3787836,block
-Somerville,2026-07-14,property,All Other Larceny,-71.1103585,42.3826723,block
-Somerville,2026-07-14,property,Motor Vehicle Theft,-71.0913565,42.3932997,block
-Somerville,2026-02-25,property,All Other Larceny,-71.1125372,42.3941125,block
-Somerville,2026-03-26,property,Destruction/Vandalism Property,-71.0789031,42.3925392,block
-Somerville,2026-04-26,property,Theft From Building,-71.0946106,42.3802947,block
-Somerville,2026-06-21,property,Destruction/Vandalism Property,-71.1084597,42.3888331,block
-Somerville,2026-06-25,property,Burglary/Breaking And Entering,-71.0858876,42.3837069,block
-Somerville,2026-07-28,property,All Other Larceny,-71.0935752,42.3900248,block
-Somerville,2026-03-17,property,Theft From Motor Vehicle,-71.0995968,42.3883952,block
-Somerville,2026-04-06,property,Theft From Building,-71.0973322,42.3799025,block
-Somerville,2026-04-14,property,All Other Larceny,-71.1235249,42.3968961,block
-Somerville,2026-07-08,property,All Other Larceny,-71.0868683,42.3883062,block
-Somerville,2026-07-16,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-07-16,property,All Other Larceny,-71.0857617,42.3894464,block
-Somerville,2026-07-31,person,Aggravated Assault,-71.0844164,42.3866993,block
-Somerville,2026-04-20,property,All Other Larceny,-71.0827835,42.3945624,block
-Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.1288699,42.4019648,block
-Somerville,2026-06-07,property,Destruction/Vandalism Property,-71.0889475,42.3864975,block
-Somerville,2026-06-09,property,All Other Larceny,-71.0827835,42.3945624,block
-Somerville,2026-06-25,property,All Other Larceny,-71.1192547,42.394779,block
-Somerville,2026-07-17,property,All Other Larceny,-71.1087339,42.3932611,block
-Somerville,2026-07-18,property,Theft From Building,-71.0823685,42.3866148,block
-Somerville,2026-08-01,person,Aggravated Assault,-71.0922886,42.380391,block
-Somerville,2026-03-18,property,All Other Larceny,-71.1183268,42.3953698,block
-Somerville,2026-04-14,property,Motor Vehicle Theft,-71.0922245,42.3759252,block
-Somerville,2026-04-19,property,Theft From Motor Vehicle,-71.0986313,42.3935123,block
-Somerville,2026-05-12,property,All Other Larceny,-71.1235249,42.3968961,block
-Somerville,2026-05-13,property,Theft From Building,-71.1238884,42.3975326,block
-Somerville,2026-05-28,property,Theft From Building,-71.122175,42.3947008,block
-Somerville,2026-07-12,property,All Other Larceny,-71.0962616,42.388801,block
-Somerville,2026-07-19,property,Destruction/Vandalism Property,-71.0955932,42.3806955,block
-Somerville,2026-08-05,property,Burglary/Breaking And Entering,-71.1188192,42.3982806,block
-Somerville,2026-03-23,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-03-29,property,Theft From Motor Vehicle,-71.131715,42.4071613,block
-Somerville,2026-04-17,property,All Other Larceny,-71.112265,42.3871865,block
-Somerville,2026-04-22,property,Burglary/Breaking And Entering,-71.0952326,42.3954409,block
-Somerville,2026-05-07,property,All Other Larceny,-71.0990972,42.3960613,block
-Somerville,2026-05-19,property,All Other Larceny,-71.0969224,42.3952069,block
-Somerville,2026-06-05,property,All Other Larceny,-71.0903598,42.3765673,block
-Somerville,2026-07-03,person,Aggravated Assault,-71.1226276,42.3970708,block
-Somerville,2026-07-20,property,All Other Larceny,-71.1057348,42.382007,block
-Somerville,2026-03-11,property,All Other Larceny,-71.0922886,42.380391,block
-Somerville,2026-03-15,property,Destruction/Vandalism Property,-71.1294296,42.405557,block
-Somerville,2026-05-16,property,Theft From Building,-71.0933097,42.3933033,block
-Somerville,2026-06-13,property,Burglary/Breaking And Entering,-71.1265512,42.397331,block
-Somerville,2026-06-21,property,Theft From Building,-71.0843718,42.3889288,block
-Somerville,2026-07-20,property,Motor Vehicle Theft,-71.0916232,42.3965413,block
-Somerville,2026-07-20,property,All Other Larceny,-71.0834187,42.3850118,block
-Somerville,2026-07-20,property,All Other Larceny,-71.0783766,42.3948084,block
-Somerville,2026-07-20,property,All Other Larceny,-71.1235249,42.3968961,block
-Somerville,2026-03-19,property,Theft From Motor Vehicle,-71.0963053,42.3928118,block
-Somerville,2026-04-22,property,Theft From Motor Vehicle,-71.1021478,42.3888759,block
-Somerville,2026-05-01,person,Robbery,-71.1017138,42.380963,block
-Somerville,2026-06-02,person,Simple Assault,-71.0885907,42.394509,block
-Somerville,2026-06-08,person,Simple Assault,-71.0882339,42.3937487,block
-Somerville,2026-06-13,property,Burglary/Breaking And Entering,-71.1242042,42.400455,block
-Somerville,2026-07-20,person,Aggravated Assault,-71.0849845,42.3892378,block
-Somerville,2026-08-03,property,All Other Larceny,-71.1284738,42.4033592,block
-Somerville,2026-09-11,property,All Other Larceny,-71.1203345,42.3934998,block
-Somerville,2026-03-22,property,Theft From Building,-71.122175,42.3947008,block
-Somerville,2026-04-25,property,Theft From Motor Vehicle,-71.0827835,42.3945624,block
-Somerville,2026-05-20,property,All Other Larceny,-71.0935777,42.3971668,block
-Somerville,2026-05-21,property,Burglary/Breaking And Entering,-71.1269799,42.4008586,block
-Somerville,2026-06-23,property,Burglary/Breaking And Entering,-71.0935777,42.3971668,block
-Somerville,2026-07-21,person,Simple Assault,-71.124063,42.3957728,block
-Somerville,2026-07-21,property,Motor Vehicle Theft,-71.0886465,42.3832038,block
-Somerville,2026-03-20,property,All Other Larceny,-71.1017138,42.380963,block
-Somerville,2026-04-08,property,Theft From Building,-71.1265125,42.3990417,block
-Somerville,2026-06-12,property,Destruction/Vandalism Property,-71.1084927,42.3806203,block
-Somerville,2026-06-16,property,All Other Larceny,-71.1215382,42.3956951,block
-Somerville,2026-06-20,property,Theft Of M/V Parts/Accessories,-71.1280062,42.4049611,block
-Somerville,2026-07-10,property,All Other Larceny,-71.0849845,42.3892378,block
-Somerville,2026-03-25,property,All Other Larceny,-71.0910349,42.3817046,block
-Somerville,2026-04-19,property,Theft From Motor Vehicle,-71.0914879,42.3906049,block
-Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.0903598,42.3765673,block
-Somerville,2026-05-29,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
-Somerville,2026-06-08,property,Motor Vehicle Theft,-71.1104291,42.385982,block
-Somerville,2026-06-20,property,All Other Larceny,-71.0966059,42.3800512,block
-Somerville,2026-06-29,property,All Other Larceny,-71.1049512,42.3960905,block
-Somerville,2026-07-06,property,Theft From Building,-71.1210383,42.3968255,block
-Somerville,2026-07-11,property,Motor Vehicle Theft,-71.1196683,42.3930556,block
-Somerville,2026-07-24,property,All Other Larceny,-71.0800809,42.3945812,block
-Somerville,2026-08-05,property,All Other Larceny,-71.131715,42.4071613,block
-Somerville,2026-08-05,property,All Other Larceny,-71.1215382,42.3956951,block
-Somerville,2026-09-14,property,Burglary/Breaking And Entering,-71.1317925,42.4110007,block
-Somerville,2026-03-28,property,Theft From Building,-71.0782477,42.393845,block
-Somerville,2026-04-15,person,Aggravated Assault,-71.0916232,42.3965413,block
-Somerville,2026-05-03,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2026-05-06,property,Theft From Motor Vehicle,-71.0827835,42.3945624,block
-Somerville,2026-05-11,property,All Other Larceny,-71.1107321,42.397269,block
-Somerville,2026-05-25,property,All Other Larceny,-71.131715,42.4071613,block
-Somerville,2026-06-04,property,All Other Larceny,-71.0903598,42.3765673,block
-Somerville,2026-06-23,property,Burglary/Breaking And Entering,-71.1021728,42.3860443,block
-Somerville,2026-08-04,property,All Other Larceny,-71.0881654,42.3877574,block
-Somerville,2026-04-21,property,Theft Of M/V Parts/Accessories,-71.1274545,42.4013904,block
-Somerville,2026-05-06,property,All Other Larceny,-71.1253317,42.4014399,block
-Somerville,2026-05-13,property,Burglary/Breaking And Entering,-71.0816547,42.3915476,block
-Somerville,2026-09-05,property,Motor Vehicle Theft,-71.1248555,42.4046638,block
-Somerville,2026-04-07,property,Burglary/Breaking And Entering,-71.0899801,42.3787224,block
-Somerville,2026-05-08,person,Simple Assault,-71.0854267,42.3844144,block
-Somerville,2026-05-14,property,Burglary/Breaking And Entering,-71.0826514,42.3848123,block
-Somerville,2026-06-19,property,All Other Larceny,-71.1100666,42.3843581,block
-Somerville,2026-06-24,property,Theft From Motor Vehicle,-71.1050923,42.3902997,block
-Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0859025,42.3878604,block
-Somerville,2026-07-05,property,All Other Larceny,-71.1269799,42.4008586,block
-Somerville,2026-04-27,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-05-11,property,All Other Larceny,-71.0927771,42.3984937,block
-Somerville,2026-05-15,person,Intimidation,-71.1210383,42.3968255,block
-Somerville,2026-06-22,property,Burglary/Breaking And Entering,-71.0843797,42.3830023,block
-Somerville,2026-06-28,property,Motor Vehicle Theft,-71.0934123,42.3750858,block
-Somerville,2026-08-09,property,Motor Vehicle Theft,-71.0844164,42.3866993,block
-Somerville,2026-08-11,property,Theft From Building,-71.1116346,42.3854108,block
-Somerville,2026-08-29,property,All Other Larceny,-71.0789813,42.3853137,block
-Somerville,2026-04-23,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
-Somerville,2026-04-23,property,All Other Larceny,-71.0851253,42.3740812,block
-Somerville,2026-04-30,property,Theft From Building,-71.0935904,42.3946172,block
-Somerville,2026-06-16,property,Motor Vehicle Theft,-71.0907945,42.3787836,block
-Somerville,2026-06-17,property,Theft From Building,-71.0928437,42.3790379,block
-Somerville,2026-06-23,property,All Other Larceny,-71.0881986,42.3787565,block
-Somerville,2026-06-30,person,Aggravated Assault,-71.0866362,42.382445,block
-Somerville,2026-07-16,property,Theft From Motor Vehicle,-71.0958931,42.3894379,block
-Somerville,2026-07-20,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
-Somerville,2026-07-29,property,Theft Of M/V Parts/Accessories,-71.0965517,42.3809849,block
 Somerville,2026-04-22,property,Theft From Motor Vehicle,-71.1173293,42.3913792,block
+Somerville,2026-01-05,property,Motor Vehicle Theft,-71.0952233,42.3984043,block
+Somerville,2026-04-22,property,Burglary/Breaking And Entering,-71.0952326,42.3954409,block
+Somerville,2026-05-11,property,All Other Larceny,-71.1107321,42.397269,block
+Somerville,2026-05-27,property,Theft From Building,-71.1073495,42.3836635,block
+Somerville,2026-10-29,property,Destruction/Vandalism Property,-71.0859025,42.3878604,block
+Somerville,2026-01-09,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-03-06,property,All Other Larceny,-71.1057348,42.382007,block
+Somerville,2026-04-08,property,Burglary/Breaking And Entering,-71.0889475,42.3864975,block
+Somerville,2026-01-09,person,Simple Assault,-71.1226876,42.3976778,block
+Somerville,2026-03-28,property,All Other Larceny,-71.1054475,42.3919687,block
+Somerville,2026-02-12,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
+Somerville,2026-09-03,property,Trespass Of Real Property,-71.0789031,42.3925392,block
+Somerville,2026-03-05,property,All Other Larceny,-71.0975654,42.3990771,block
+Somerville,2026-05-12,property,All Other Larceny,-71.0935752,42.3900248,block
+Somerville,2026-03-05,property,Motor Vehicle Theft,-71.0789031,42.3925392,block
+Somerville,2026-05-13,property,Motor Vehicle Theft,-71.0782477,42.393845,block
+Somerville,2026-05-24,property,Theft From Motor Vehicle,-71.0816547,42.3915476,block
+Somerville,2026-04-07,property,Burglary/Breaking And Entering,-71.0899801,42.3787224,block
+Somerville,2026-05-31,property,Theft From Building,-71.0916232,42.3965413,block
+Somerville,2026-04-09,property,Motor Vehicle Theft,-71.090086,42.3944272,block
+Somerville,2026-06-01,person,Simple Assault,-71.1061954,42.3776039,block
+Somerville,2026-06-16,property,Motor Vehicle Theft,-71.0907945,42.3787836,block
+Somerville,2026-03-10,property,Motor Vehicle Theft,-71.0798211,42.3936294,block
+Somerville,2026-05-28,property,Theft From Building,-71.122175,42.3947008,block
+Somerville,2026-06-01,property,Burglary/Breaking And Entering,-71.0955932,42.3806955,block
+Somerville,2026-01-10,property,All Other Larceny,-71.0889475,42.3864975,block
+Somerville,2026-03-04,property,Theft From Building,-71.0800809,42.3945812,block
+Somerville,2026-04-22,property,Theft From Motor Vehicle,-71.1021478,42.3888759,block
+Somerville,2026-05-30,property,Theft From Building,-71.1238884,42.3975326,block
+Somerville,2026-08-22,property,Theft From Motor Vehicle,-71.0894671,42.3853449,block
+Somerville,2026-02-13,person,Robbery,-71.089412,42.3893282,block
+Somerville,2026-03-21,property,Theft From Motor Vehicle,-71.1280062,42.4049611,block
+Somerville,2026-04-15,property,All Other Larceny,-71.1226276,42.3970708,block
+Somerville,2026-05-10,property,Destruction/Vandalism Property,-71.122175,42.3947008,block
+Somerville,2026-05-19,property,All Other Larceny,-71.0969224,42.3952069,block
+Somerville,2026-05-31,property,Theft From Motor Vehicle,-71.0862613,42.39905,block
+Somerville,2026-06-02,person,Simple Assault,-71.0885907,42.394509,block
+Somerville,2026-03-07,property,All Other Larceny,-71.0854769,42.3912248,block
+Somerville,2026-03-26,property,Destruction/Vandalism Property,-71.0789031,42.3925392,block
+Somerville,2026-06-02,person,Simple Assault,-71.1087339,42.3932611,block
+Somerville,2026-02-19,property,Theft From Motor Vehicle,-71.0933719,42.3879107,block
+Somerville,2026-03-05,property,All Other Larceny,-71.0953136,42.3852387,block
+Somerville,2026-04-28,property,Theft From Motor Vehicle,-71.0948995,42.3885486,block
+Somerville,2026-05-21,property,Destruction/Vandalism Property,-71.0800809,42.3945812,block
+Somerville,2026-06-04,property,Destruction/Vandalism Property,-71.0946012,42.3820914,block
+Somerville,2026-01-06,property,All Other Larceny,-71.1180991,42.3987532,block
+Somerville,2026-01-17,property,Theft From Motor Vehicle,-71.1127159,42.3886881,block
+Somerville,2026-02-08,person,Simple Assault,-71.124063,42.3957728,block
+Somerville,2026-04-23,property,All Other Larceny,-71.1139585,42.4009699,block
+Somerville,2026-05-23,property,Motor Vehicle Theft,-71.0800809,42.3945812,block
+Somerville,2026-01-18,person,Simple Assault,-71.1333086,42.4055615,block
+Somerville,2026-02-11,property,All Other Larceny,-71.0928168,42.3916933,block
+Somerville,2026-03-07,property,Destruction/Vandalism Property,-71.1294296,42.405557,block
+Somerville,2026-03-22,property,Theft From Building,-71.122175,42.3947008,block
+Somerville,2026-08-19,property,All Other Larceny,-71.0823212,42.3857152,block
+Somerville,2026-01-22,property,All Other Larceny,-71.0970141,42.3789611,block
+Somerville,2026-02-11,property,Theft From Building,-71.0827835,42.3945624,block
+Somerville,2026-01-04,property,All Other Larceny,-71.1001431,42.3868957,block
+Somerville,2026-03-26,property,Theft From Motor Vehicle,-71.0885907,42.394509,block
+Somerville,2026-06-06,property,Theft From Motor Vehicle,-71.0913565,42.3932997,block
+Somerville,2026-04-15,property,Theft From Building,-71.0990972,42.3960613,block
+Somerville,2026-04-25,property,All Other Larceny,-71.1129534,42.3839669,block
+Somerville,2026-05-23,property,All Other Larceny,-71.0788957,42.3955099,block
+Somerville,2026-06-05,property,Destruction/Vandalism Property,-71.0889475,42.3864975,block
+Somerville,2026-06-06,person,Robbery,-71.0928168,42.3916933,block
+Somerville,2026-02-18,property,Destruction/Vandalism Property,-71.0834749,42.3829941,block
+Somerville,2026-03-12,property,All Other Larceny,-71.0952233,42.3984043,block
+Somerville,2026-06-07,property,Destruction/Vandalism Property,-71.0889475,42.3864975,block
+Somerville,2026-01-09,property,All Other Larceny,-71.0953136,42.3852387,block
+Somerville,2026-02-05,property,Theft From Building,-71.121646,42.3983796,block
+Somerville,2026-02-19,property,Theft From Building,-71.1210383,42.3968255,block
+Somerville,2026-10-31,property,Destruction/Vandalism Property,-71.1100809,42.3913531,block
+Somerville,2026-02-17,property,Burglary/Breaking And Entering,-71.0899097,42.3915769,block
+Somerville,2026-06-07,person,Aggravated Assault,-71.0969224,42.3952069,block
+Somerville,2026-10-31,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-01-06,property,Destruction/Vandalism Property,-71.0984294,42.3753804,block
+Somerville,2026-02-03,property,All Other Larceny,-71.0962628,42.3867866,block
+Somerville,2026-05-03,person,Aggravated Assault,-71.0805407,42.385322,block
+Somerville,2026-06-08,property,Theft From Motor Vehicle,-71.1026983,42.3841364,block
+Somerville,2026-06-08,property,Destruction/Vandalism Property,-71.1017138,42.380963,block
+Somerville,2026-03-16,property,Theft From Motor Vehicle,-71.0888573,42.3745138,block
+Somerville,2026-05-05,property,All Other Larceny,-71.1162151,42.3943662,block
+Somerville,2026-05-31,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-08-21,property,Theft From Motor Vehicle,-71.1090339,42.392605,block
+Somerville,2026-02-01,property,Destruction/Vandalism Property,-71.1265125,42.3990417,block
+Somerville,2026-01-23,property,Theft From Motor Vehicle,-71.0815587,42.3863791,block
+Somerville,2026-06-08,person,Simple Assault,-71.0882339,42.3937487,block
+Somerville,2026-01-26,property,All Other Larceny,-71.1129886,42.3935952,block
+Somerville,2026-04-11,property,Burglary/Breaking And Entering,-71.0946433,42.3914255,block
+Somerville,2026-06-09,property,Destruction/Vandalism Property,-71.1102797,42.3903553,block
+Somerville,2026-02-06,property,All Other Larceny,-71.0783766,42.3948084,block
+Somerville,2026-02-12,property,Destruction/Vandalism Property,-71.0926164,42.383458,block
+Somerville,2026-03-12,property,Theft From Motor Vehicle,-71.106984,42.3847337,block
+Somerville,2026-04-21,property,Theft Of M/V Parts/Accessories,-71.1274545,42.4013904,block
+Somerville,2026-08-15,person,Aggravated Assault,-71.0800809,42.3945812,block
+Somerville,2026-10-31,person,Robbery,-71.1052695,42.3977445,block
+Somerville,2026-03-02,person,Intimidation,-71.0916232,42.3965413,block
+Somerville,2026-03-05,property,All Other Larceny,-71.1259811,42.3967117,block
+Somerville,2026-04-03,property,Theft From Motor Vehicle,-71.0987134,42.3770461,block
+Somerville,2026-01-08,property,Destruction/Vandalism Property,-71.0866362,42.382445,block
+Somerville,2026-02-17,property,All Other Larceny,-71.0928437,42.3790379,block
+Somerville,2026-06-05,property,All Other Larceny,-71.0903598,42.3765673,block
+Somerville,2026-06-10,property,Theft From Building,-71.0789031,42.3925392,block
+Somerville,2026-04-18,property,Theft From Building,-71.0782477,42.393845,block
+Somerville,2026-05-12,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-06-04,property,Theft From Motor Vehicle,-71.0922886,42.380391,block
+Somerville,2026-06-11,property,Destruction/Vandalism Property,-71.0962628,42.3867866,block
+Somerville,2026-06-11,person,Simple Assault,-71.1099024,42.3992816,block
+Somerville,2026-01-11,property,All Other Larceny,-71.0843797,42.3830023,block
+Somerville,2026-01-12,property,All Other Larceny,-71.089412,42.3893282,block
+Somerville,2026-01-13,property,Destruction/Vandalism Property,-71.0882339,42.3937487,block
+Somerville,2026-03-18,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-08-28,property,All Other Larceny,-71.08039,42.395503,block
+Somerville,2026-05-14,property,Destruction/Vandalism Property,-71.0878731,42.3818322,block
+Somerville,2026-05-29,property,All Other Larceny,-71.0834823,42.3863925,block
+Somerville,2026-06-05,property,Theft From Motor Vehicle,-71.122633,42.3937204,block
+Somerville,2026-06-11,property,Theft From Building,-71.0955932,42.3806955,block
+Somerville,2026-05-01,property,All Other Larceny,-71.097251,42.396921,block
+Somerville,2026-06-07,property,All Other Larceny,-71.1013357,42.3953671,block
+Somerville,2026-01-28,property,Burglary/Breaking And Entering,-71.1245123,42.3942737,block
+Somerville,2026-02-27,property,Destruction/Vandalism Property,-71.0868683,42.3883062,block
+Somerville,2026-04-06,property,All Other Larceny,-71.0878731,42.3818322,block
+Somerville,2026-06-01,property,All Other Larceny,-71.130581,42.4036044,block
+Somerville,2026-06-12,property,Destruction/Vandalism Property,-71.1084927,42.3806203,block
+Somerville,2026-08-30,property,Theft From Motor Vehicle,-71.1033596,42.3937359,block
+Somerville,2026-11-02,property,Theft From Building,-71.093952,42.38686,block
+Somerville,2026-01-24,property,All Other Larceny,-71.0798211,42.3936294,block
+Somerville,2026-03-11,property,Theft From Building,-71.0789031,42.3925392,block
+Somerville,2026-04-09,person,Intimidation,-71.1009062,42.3830015,block
+Somerville,2026-04-27,person,Simple Assault,-71.0809996,42.3878054,block
+Somerville,2026-05-11,person,Aggravated Assault,-71.0962628,42.3867866,block
+Somerville,2026-06-09,property,All Other Larceny,-71.1226276,42.3970708,block
+Somerville,2026-11-03,property,Theft From Building,-71.1265774,42.4053761,block
+Somerville,2026-04-16,property,All Other Larceny,-71.0952233,42.3984043,block
+Somerville,2026-06-01,property,All Other Larceny,-71.0935752,42.3900248,block
+Somerville,2026-06-12,person,Simple Assault,-71.0863829,42.386178,block
+Somerville,2026-02-26,property,Destruction/Vandalism Property,-71.0826594,42.3830217,block
+Somerville,2026-03-18,property,All Other Larceny,-71.1183268,42.3953698,block
+Somerville,2026-05-01,property,All Other Larceny,-71.0782477,42.393845,block
+Somerville,2026-06-04,property,All Other Larceny,-71.124651,42.4009696,block
+Somerville,2026-05-06,property,Theft From Motor Vehicle,-71.0827835,42.3945624,block
+Somerville,2026-06-10,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-06-12,person,Simple Assault,-71.0863829,42.386178,block
+Somerville,2026-06-12,person,Simple Assault,-71.097251,42.396921,block
+Somerville,2026-06-13,property,Burglary/Breaking And Entering,-71.1265512,42.397331,block
+Somerville,2026-06-13,property,Burglary/Breaking And Entering,-71.1242042,42.400455,block
+Somerville,2026-01-07,property,Destruction/Vandalism Property,-71.0921775,42.3855256,block
+Somerville,2026-02-10,property,Destruction/Vandalism Property,-71.0922866,42.3906214,block
+Somerville,2026-03-04,property,All Other Larceny,-71.0846153,42.3938306,block
+Somerville,2026-03-12,property,Burglary/Breaking And Entering,-71.0846153,42.3938306,block
+Somerville,2026-03-26,property,Theft From Motor Vehicle,-71.090086,42.3944272,block
+Somerville,2026-04-08,property,Burglary/Breaking And Entering,-71.0846573,42.3904545,block
+Somerville,2026-01-21,property,All Other Larceny,-71.0926164,42.383458,block
+Somerville,2026-04-09,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
+Somerville,2026-04-27,property,Theft From Motor Vehicle,-71.1274545,42.4013904,block
+Somerville,2026-05-08,person,Aggravated Assault,-71.0843718,42.3889288,block
+Somerville,2026-05-13,property,Theft From Building,-71.1238884,42.3975326,block
+Somerville,2026-01-24,property,Burglary/Breaking And Entering,-71.1216544,42.3995862,block
+Somerville,2026-03-06,property,Burglary/Breaking And Entering,-71.0977982,42.3893001,block
+Somerville,2026-05-13,property,All Other Larceny,-71.122175,42.3947008,block
+Somerville,2026-11-03,property,Destruction/Vandalism Property,-71.1262575,42.402369,block
+Somerville,2026-04-13,property,All Other Larceny,-71.1021728,42.3860443,block
+Somerville,2026-06-13,property,Theft From Building,-71.1067731,42.3798036,block
+Somerville,2026-08-28,property,All Other Larceny,-71.0941413,42.3922587,block
+Somerville,2026-02-16,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
+Somerville,2026-04-03,property,All Other Larceny,-71.1043838,42.3834455,block
+Somerville,2026-05-03,property,Theft From Motor Vehicle,-71.1004293,42.3809436,block
+Somerville,2026-05-11,property,All Other Larceny,-71.0927771,42.3984937,block
+Somerville,2026-06-14,property,Burglary/Breaking And Entering,-71.1173293,42.3913792,block
+Somerville,2026-06-14,property,All Other Larceny,-71.0871378,42.3901677,block
+Somerville,2026-09-02,property,Theft From Motor Vehicle,-71.0899801,42.3787224,block
+Somerville,2026-03-12,property,Theft From Building,-71.0922886,42.380391,block
+Somerville,2026-05-06,property,All Other Larceny,-71.1253317,42.4014399,block
+Somerville,2026-04-04,person,Robbery,-71.0903598,42.3765673,block
+Somerville,2026-05-07,property,Motor Vehicle Theft,-71.1274545,42.4013904,block
+Somerville,2026-01-23,property,Burglary/Breaking And Entering,-71.1085934,42.3839948,block
+Somerville,2026-01-28,property,All Other Larceny,-71.110804,42.3910112,block
+Somerville,2026-02-20,property,Theft From Motor Vehicle,-71.1045086,42.3892895,block
+Somerville,2026-03-15,property,Theft From Motor Vehicle,-71.1061277,42.3809645,block
+Somerville,2026-05-08,property,Burglary/Breaking And Entering,-71.1037808,42.3972637,block
+Somerville,2026-06-04,property,Theft From Building,-71.1052853,42.3844793,block
+Somerville,2026-06-15,person,Robbery,-71.0849845,42.3892378,block
+Somerville,2026-01-16,property,Destruction/Vandalism Property,-71.0992856,42.3821032,block
+Somerville,2026-04-08,property,All Other Larceny,-71.0928168,42.3916933,block
+Somerville,2026-05-08,property,All Other Larceny,-71.0962628,42.3867866,block
+Somerville,2026-05-15,person,Intimidation,-71.1210383,42.3968255,block
+Somerville,2026-05-20,person,Aggravated Assault,-71.0902034,42.3956913,block
+Somerville,2026-05-23,property,Motor Vehicle Theft,-71.1035828,42.388982,block
+Somerville,2026-06-15,person,Intimidation,-71.0955932,42.3806955,block
+Somerville,2026-01-08,property,All Other Larceny,-71.1032952,42.3751435,block
+Somerville,2026-03-03,property,Theft From Motor Vehicle,-71.1274545,42.4013904,block
+Somerville,2026-04-14,property,Motor Vehicle Theft,-71.0922245,42.3759252,block
 Somerville,2026-04-27,property,Destruction/Vandalism Property,-71.1013357,42.3953671,block
-Somerville,2026-05-21,property,Destruction/Vandalism Property,-71.1215716,42.3940465,block
-Somerville,2026-06-05,property,Theft From Motor Vehicle,-71.0791477,42.3892049,block
-Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0987134,42.3770461,block
-Somerville,2026-07-30,person,Simple Assault,-71.1204744,42.3949086,block
-Somerville,2026-07-30,property,Motor Vehicle Theft,-71.0846153,42.3938306,block
-Somerville,2026-04-24,property,Theft From Motor Vehicle,-71.1280062,42.4049611,block
+Somerville,2026-06-01,property,Burglary/Breaking And Entering,-71.0935752,42.3900248,block
+Somerville,2026-08-28,property,Motor Vehicle Theft,-71.1036535,42.391802,block
+Somerville,2026-02-28,property,All Other Larceny,-71.0905539,42.3896112,block
+Somerville,2026-03-04,property,All Other Larceny,-71.1059804,42.3940958,block
+Somerville,2026-04-14,property,All Other Larceny,-71.0915698,42.3788108,block
+Somerville,2026-06-16,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-02-04,property,All Other Larceny,-71.1074979,42.3962251,block
+Somerville,2026-03-15,property,All Other Larceny,-71.1226276,42.3970708,block
+Somerville,2026-03-31,property,Burglary/Breaking And Entering,-71.0955932,42.3806955,block
+Somerville,2026-06-02,property,All Other Larceny,-71.09603,42.384193,block
+Somerville,2026-06-07,property,Destruction/Vandalism Property,-71.0946012,42.3820914,block
+Somerville,2026-01-06,property,All Other Larceny,-71.1338885,42.4039179,block
+Somerville,2026-02-09,property,Burglary/Breaking And Entering,-71.0910349,42.3817046,block
+Somerville,2026-06-03,property,Theft From Building,-71.1204744,42.3949086,block
+Somerville,2026-06-03,property,All Other Larceny,-71.1129534,42.3839669,block
+Somerville,2026-11-04,property,All Other Larceny,-71.0854769,42.3912248,block
+Somerville,2026-02-09,property,Burglary/Breaking And Entering,-71.1049829,42.3780209,block
+Somerville,2026-02-18,person,Robbery,-71.0920922,42.3926099,block
+Somerville,2026-03-04,property,Destruction/Vandalism Property,-71.1021728,42.3860443,block
+Somerville,2026-03-27,property,Theft From Motor Vehicle,-71.1216544,42.3995862,block
+Somerville,2026-06-04,property,Destruction/Vandalism Property,-71.0939679,42.3840196,block
+Somerville,2026-06-17,property,Motor Vehicle Theft,-71.0928437,42.3790379,block
+Somerville,2026-02-11,property,All Other Larceny,-71.0935777,42.3971668,block
+Somerville,2026-03-19,property,Theft From Motor Vehicle,-71.0838885,42.3796353,block
+Somerville,2026-03-29,property,Theft From Motor Vehicle,-71.131715,42.4071613,block
+Somerville,2026-05-12,property,All Other Larceny,-71.1235249,42.3968961,block
+Somerville,2026-05-15,property,All Other Larceny,-71.0782477,42.393845,block
+Somerville,2026-05-21,property,Theft From Motor Vehicle,-71.1000614,42.3877727,block
+Somerville,2026-05-25,property,All Other Larceny,-71.131715,42.4071613,block
+Somerville,2026-06-08,property,Motor Vehicle Theft,-71.1104291,42.385982,block
+Somerville,2026-03-11,property,Theft From Motor Vehicle,-71.0864602,42.3898147,block
+Somerville,2026-04-07,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-04-12,property,Destruction/Vandalism Property,-71.0843718,42.3889288,block
+Somerville,2026-05-14,property,Burglary/Breaking And Entering,-71.0826514,42.3848123,block
+Somerville,2026-06-15,property,All Other Larceny,-71.1196951,42.3994703,block
+Somerville,2026-06-15,property,All Other Larceny,-71.1230878,42.4000768,block
+Somerville,2026-02-13,property,Theft From Motor Vehicle,-71.0866362,42.382445,block
+Somerville,2026-04-09,property,Theft From Motor Vehicle,-71.1188685,42.3938064,block
 Somerville,2026-05-18,property,Burglary/Breaking And Entering,-71.1049829,42.3780209,block
 Somerville,2026-06-01,property,All Other Larceny,-71.1215716,42.3940465,block
-Somerville,2026-06-25,person,Simple Assault,-71.0798211,42.3936294,block
-Somerville,2026-07-21,property,All Other Larceny,-71.0818476,42.3876407,block
-Somerville,2026-07-30,person,Aggravated Assault,-71.0791477,42.3892049,block
-Somerville,2026-07-31,property,All Other Larceny,-71.0995968,42.3883952,block
-Somerville,2026-08-18,property,Theft From Motor Vehicle,-71.1050923,42.3902997,block
-Somerville,2026-05-23,property,Motor Vehicle Theft,-71.0800809,42.3945812,block
-Somerville,2026-06-16,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-11-07,person,Aggravated Assault,-71.1017138,42.380963,block
+Somerville,2026-11-09,property,Theft From Motor Vehicle,-71.121113,42.3962312,block
+Somerville,2026-03-01,property,Destruction/Vandalism Property,-71.1179016,42.3918852,block
+Somerville,2026-05-09,property,Motor Vehicle Theft,-71.1017138,42.380963,block
+Somerville,2026-05-20,property,All Other Larceny,-71.0935777,42.3971668,block
+Somerville,2026-06-17,person,Simple Assault,-71.1215382,42.3956951,block
+Somerville,2026-06-17,property,Destruction/Vandalism Property,-71.1026599,42.3759264,block
+Somerville,2026-01-06,property,Theft From Motor Vehicle,-71.0854267,42.3844144,block
+Somerville,2026-02-02,property,All Other Larceny,-71.0826514,42.3848123,block
+Somerville,2026-03-13,property,Theft From Motor Vehicle,-71.1017138,42.380963,block
+Somerville,2026-03-29,property,Theft From Motor Vehicle,-71.1208437,42.401899,block
+Somerville,2026-04-09,property,Burglary/Breaking And Entering,-71.1226276,42.3970708,block
+Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.1274545,42.4013904,block
+Somerville,2026-05-02,property,Burglary/Breaking And Entering,-71.0878194,42.3842234,block
+Somerville,2026-06-20,property,All Other Larceny,-71.0966059,42.3800512,block
+Somerville,2026-05-05,property,Motor Vehicle Theft,-71.0946106,42.3802947,block
+Somerville,2026-05-12,property,All Other Larceny,-71.1024796,42.3877038,block
+Somerville,2026-06-04,property,Burglary/Breaking And Entering,-71.1299186,42.4146684,block
+Somerville,2026-06-20,property,Theft Of M/V Parts/Accessories,-71.1280062,42.4049611,block
+Somerville,2026-01-10,property,Burglary/Breaking And Entering,-71.0977982,42.3893001,block
+Somerville,2026-02-24,property,Destruction/Vandalism Property,-71.0798211,42.3936294,block
+Somerville,2026-03-06,property,Trespass Of Real Property,-71.0800809,42.3945812,block
+Somerville,2026-04-19,property,Theft From Motor Vehicle,-71.0986313,42.3935123,block
+Somerville,2026-06-21,property,Theft From Building,-71.0843718,42.3889288,block
+Somerville,2026-01-10,property,All Other Larceny,-71.130585,42.4026105,block
+Somerville,2026-02-08,property,Theft From Motor Vehicle,-71.127131,42.3996734,block
+Somerville,2026-02-28,property,Theft From Motor Vehicle,-71.1317688,42.4045472,block
+Somerville,2026-03-25,property,Burglary/Breaking And Entering,-71.0816547,42.3915476,block
+Somerville,2026-04-20,property,Burglary/Breaking And Entering,-71.1226876,42.3976778,block
+Somerville,2026-04-24,property,Theft From Motor Vehicle,-71.1225977,42.4036771,block
+Somerville,2026-01-01,property,Motor Vehicle Theft,-71.0800809,42.3945812,block
+Somerville,2026-01-16,property,All Other Larceny,-71.121646,42.3983796,block
+Somerville,2026-02-09,property,Destruction/Vandalism Property,-71.1001431,42.3868957,block
+Somerville,2026-03-10,property,Theft From Motor Vehicle,-71.0836237,42.380958,block
+Somerville,2026-04-07,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
+Somerville,2026-04-15,property,All Other Larceny,-71.0952233,42.3984043,block
+Somerville,2026-04-20,person,Simple Assault,-71.0899801,42.3787224,block
+Somerville,2026-01-03,property,Burglary/Breaking And Entering,-71.124063,42.3957728,block
+Somerville,2026-01-17,property,Burglary/Breaking And Entering,-71.0941413,42.3922587,block
+Somerville,2026-03-26,property,All Other Larceny,-71.0796879,42.3840244,block
+Somerville,2026-04-21,property,Theft From Motor Vehicle,-71.1333086,42.4055615,block
+Somerville,2026-06-02,property,Destruction/Vandalism Property,-71.0804774,42.3861934,block
 Somerville,2026-06-22,property,Destruction/Vandalism Property,-71.0962616,42.388801,block
-Somerville,2026-06-28,property,Theft From Building,-71.1017138,42.380963,block
-Somerville,2026-07-14,property,Theft From Motor Vehicle,-71.0831725,42.3882628,block
-Somerville,2026-07-20,property,Theft From Motor Vehicle,-71.0916232,42.3965413,block
-Somerville,2026-07-21,property,All Other Larceny,-71.1099402,42.3815955,block
-Somerville,2026-09-16,property,Destruction/Vandalism Property,-71.1226276,42.3970708,block
-Somerville,2026-05-12,property,All Other Larceny,-71.0935752,42.3900248,block
-Somerville,2026-06-05,property,Theft From Motor Vehicle,-71.122633,42.3937204,block
-Somerville,2026-06-15,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-06-19,property,All Other Larceny,-71.130585,42.4026105,block
-Somerville,2026-07-03,property,All Other Larceny,-71.097251,42.396921,block
-Somerville,2026-07-08,property,All Other Larceny,-71.0928437,42.3790379,block
-Somerville,2026-07-16,property,Theft From Motor Vehicle,-71.0958931,42.3894379,block
-Somerville,2026-06-13,property,Theft From Building,-71.1067731,42.3798036,block
-Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0961629,42.3754454,block
-Somerville,2026-07-02,property,All Other Larceny,-71.1274545,42.4013904,block
-Somerville,2026-07-09,property,Burglary/Breaking And Entering,-71.1090339,42.392605,block
-Somerville,2026-07-26,property,All Other Larceny,-71.0800809,42.3945812,block
-Somerville,2026-07-28,property,Theft From Motor Vehicle,-71.1183268,42.3953698,block
-Somerville,2026-08-02,person,Simple Assault,-71.08039,42.395503,block
-Somerville,2026-08-27,property,Theft From Motor Vehicle,-71.1049512,42.3960905,block
-Somerville,2026-05-07,property,Motor Vehicle Theft,-71.1274545,42.4013904,block
-Somerville,2026-05-17,property,Theft From Building,-71.1333086,42.4055615,block
-Somerville,2026-06-29,property,All Other Larceny,-71.104584,42.3968499,block
-Somerville,2026-07-27,property,All Other Larceny,-71.1226276,42.3970708,block
-Somerville,2026-08-02,property,All Other Larceny,-71.0834187,42.3850118,block
-Somerville,2026-09-01,property,All Other Larceny,-71.1052853,42.3844793,block
-Somerville,2026-05-13,property,All Other Larceny,-71.122175,42.3947008,block
-Somerville,2026-05-18,person,Simple Assault,-71.0955932,42.3806955,block
-Somerville,2026-05-21,property,Burglary/Breaking And Entering,-71.0903598,42.3765673,block
-Somerville,2026-06-18,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
-Somerville,2026-08-03,person,Aggravated Assault,-71.0791477,42.3892049,block
-Somerville,2026-08-03,property,Destruction/Vandalism Property,-71.0931525,42.3889794,block
-Somerville,2026-05-20,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-06-06,property,Theft From Motor Vehicle,-71.1025766,42.3854824,block
-Somerville,2026-06-14,property,Burglary/Breaking And Entering,-71.1173293,42.3913792,block
-Somerville,2026-06-20,property,Burglary/Breaking And Entering,-71.107816,42.3802268,block
-Somerville,2026-07-10,property,Motor Vehicle Theft,-71.0903598,42.3765673,block
-Somerville,2026-07-15,property,Theft From Motor Vehicle,-71.0982103,42.3973154,block
-Somerville,2026-07-23,property,All Other Larceny,-71.122175,42.3947008,block
-Somerville,2026-07-28,property,Theft From Building,-71.122175,42.3947008,block
-Somerville,2026-08-04,property,Motor Vehicle Theft,-71.1103585,42.3826723,block
-Somerville,2026-08-21,property,All Other Larceny,-71.1286072,42.4045407,block
-Somerville,2026-05-27,property,All Other Larceny,-71.1225501,42.3996553,block
-Somerville,2026-06-21,person,Simple Assault,-71.0849952,42.3874954,block
-Somerville,2026-07-05,person,Simple Assault,-71.0838885,42.3796353,block
-Somerville,2026-07-28,property,Theft From Motor Vehicle,-71.0827835,42.3945624,block
-Somerville,2026-08-01,property,Destruction/Vandalism Property,-71.1061954,42.3776039,block
-Somerville,2026-08-04,property,All Other Larceny,-71.1338885,42.4039179,block
-Somerville,2026-05-25,property,Theft Of M/V Parts/Accessories,-71.1251972,42.3970579,block
-Somerville,2026-06-18,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2026-07-14,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-07-18,property,All Other Larceny,-71.1216104,42.402298,block
-Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.0926164,42.383458,block
-Somerville,2026-07-31,property,Destruction/Vandalism Property,-71.0851253,42.3740812,block
-Somerville,2026-08-01,person,Robbery,-71.0952233,42.3984043,block
-Somerville,2026-08-13,property,Burglary/Breaking And Entering,-71.1317925,42.4110007,block
-Somerville,2026-05-20,property,All Other Larceny,-71.112265,42.3871865,block
-Somerville,2026-06-25,person,Robbery,-71.131715,42.4071613,block
-Somerville,2026-07-10,property,Destruction/Vandalism Property,-71.0820195,42.3893307,block
-Somerville,2026-08-01,property,Destruction/Vandalism Property,-71.0878731,42.3818322,block
-Somerville,2026-08-02,property,Destruction/Vandalism Property,-71.1299186,42.4146684,block
-Somerville,2026-08-03,property,Motor Vehicle Theft,-71.0994009,42.3782847,block
-Somerville,2026-05-31,property,Theft From Motor Vehicle,-71.0862613,42.39905,block
+Somerville,2026-01-06,person,Robbery,-71.0920922,42.3926099,block
+Somerville,2026-01-18,property,Burglary/Breaking And Entering,-71.1150564,42.3904634,block
+Somerville,2026-03-05,property,All Other Larceny,-71.0975654,42.3990771,block
+Somerville,2026-04-18,property,Theft From Motor Vehicle,-71.1180991,42.3987532,block
+Somerville,2026-05-17,property,Burglary/Breaking And Entering,-71.1230024,42.4031674,block
+Somerville,2026-06-04,person,Simple Assault,-71.0805407,42.385322,block
+Somerville,2026-06-23,property,Burglary/Breaking And Entering,-71.0935777,42.3971668,block
+Somerville,2026-04-24,property,Theft From Motor Vehicle,-71.1280062,42.4049611,block
+Somerville,2026-04-29,property,All Other Larceny,-71.0922886,42.380391,block
+Somerville,2026-05-07,property,All Other Larceny,-71.0990972,42.3960613,block
+Somerville,2026-05-11,property,All Other Larceny,-71.0927771,42.3984937,block
+Somerville,2026-05-23,property,Theft From Motor Vehicle,-71.0952233,42.3984043,block
+Somerville,2026-05-25,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-06-19,property,All Other Larceny,-71.1100666,42.3843581,block
+Somerville,2026-01-02,property,Trespass Of Real Property,-71.0777178,42.3909223,block
+Somerville,2026-02-12,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
+Somerville,2026-05-19,property,All Other Larceny,-71.0874883,42.3749202,block
+Somerville,2026-06-19,person,Simple Assault,-71.0935752,42.3900248,block
+Somerville,2026-06-21,property,Destruction/Vandalism Property,-71.1084597,42.3888331,block
+Somerville,2026-01-04,property,Motor Vehicle Theft,-71.0968051,42.3904946,block
+Somerville,2026-03-02,property,All Other Larceny,-71.1093494,42.3943893,block
+Somerville,2026-04-01,property,Destruction/Vandalism Property,-71.1045198,42.3821824,block
+Somerville,2026-04-05,property,Theft Of M/V Parts/Accessories,-71.0837963,42.3885675,block
+Somerville,2026-01-31,property,Theft From Motor Vehicle,-71.1179365,42.395992,block
+Somerville,2026-02-22,property,Destruction/Vandalism Property,-71.1117815,42.3956926,block
+Somerville,2026-03-11,property,Theft From Motor Vehicle,-71.1134159,42.3930478,block
+Somerville,2026-05-03,property,Destruction/Vandalism Property,-71.1135304,42.3875341,block
+Somerville,2026-11-11,person,Aggravated Assault,-71.1043838,42.3834455,block
+Somerville,2026-01-02,property,All Other Larceny,-71.1013357,42.3953671,block
+Somerville,2026-01-11,property,Theft From Motor Vehicle,-71.1009062,42.3830015,block
 Somerville,2026-06-10,property,Burglary/Breaking And Entering,-71.1299186,42.4146684,block
-Somerville,2026-06-15,property,All Other Larceny,-71.1230878,42.4000768,block
-Somerville,2026-07-03,property,Destruction/Vandalism Property,-71.0928894,42.3776778,block
-Somerville,2026-07-22,property,Burglary/Breaking And Entering,-71.107816,42.3802268,block
-Somerville,2026-08-05,person,Aggravated Assault,-71.0789031,42.3925392,block
-Somerville,2026-08-31,property,Burglary/Breaking And Entering,-71.1146657,42.3965818,block
-Somerville,2026-06-03,property,All Other Larceny,-71.1129534,42.3839669,block
-Somerville,2026-06-30,property,Trespass Of Real Property,-71.1049512,42.3960905,block
-Somerville,2026-07-08,property,All Other Larceny,-71.0913565,42.3932997,block
-Somerville,2026-07-21,property,Burglary/Breaking And Entering,-71.0973685,42.3752705,block
-Somerville,2026-08-03,property,All Other Larceny,-71.0955932,42.3806955,block
-Somerville,2026-08-05,person,Robbery,-71.0836237,42.380958,block
-Somerville,2026-08-07,property,All Other Larceny,-71.0783828,42.3851281,block
-Somerville,2026-08-07,property,All Other Larceny,-71.0789031,42.3925392,block
-Somerville,2026-05-27,property,All Other Larceny,-71.130585,42.4026105,block
-Somerville,2026-07-03,property,Destruction/Vandalism Property,-71.0953637,42.3791278,block
-Somerville,2026-07-22,property,Destruction/Vandalism Property,-71.0834823,42.3863925,block
-Somerville,2026-08-05,property,Destruction/Vandalism Property,-71.1299186,42.4146684,block
-Somerville,2026-08-07,property,All Other Larceny,-71.1299186,42.4146684,block
-Somerville,2026-08-23,property,Burglary/Breaking And Entering,-71.0878731,42.3818322,block
-Somerville,2026-06-07,property,Destruction/Vandalism Property,-71.0922886,42.380391,block
-Somerville,2026-06-17,property,All Other Larceny,-71.112265,42.3871865,block
-Somerville,2026-07-05,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
-Somerville,2026-07-19,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
-Somerville,2026-07-25,property,Theft Of M/V Parts/Accessories,-71.0913027,42.3876074,block
-Somerville,2026-07-28,property,All Other Larceny,-71.0836237,42.380958,block
-Somerville,2026-08-21,property,All Other Larceny,-71.0844164,42.3866993,block
-Somerville,2026-06-12,property,Trespass Of Real Property,-71.0903598,42.3765673,block
+Somerville,2026-06-20,person,Simple Assault,-71.1215382,42.3956951,block
+Somerville,2026-06-21,person,Aggravated Assault,-71.1215382,42.3956951,block
+Somerville,2026-06-21,person,Simple Assault,-71.1215382,42.3956951,block
+Somerville,2026-02-26,property,All Other Larceny,-71.0892275,42.3970567,block
+Somerville,2026-03-24,property,Motor Vehicle Theft,-71.1333086,42.4055615,block
+Somerville,2026-05-08,property,Theft From Building,-71.0777178,42.3909223,block
+Somerville,2026-06-10,person,Robbery,-71.0782477,42.393845,block
+Somerville,2026-06-19,property,All Other Larceny,-71.130585,42.4026105,block
+Somerville,2026-09-02,property,All Other Larceny,-71.0962628,42.3867866,block
+Somerville,2026-05-05,property,Theft From Motor Vehicle,-71.1333086,42.4055615,block
 Somerville,2026-06-19,property,Theft From Building,-71.08039,42.395503,block
+Somerville,2026-06-25,property,Burglary/Breaking And Entering,-71.0858876,42.3837069,block
+Somerville,2026-01-01,property,All Other Larceny,-71.1085934,42.3839948,block
+Somerville,2026-01-19,property,Theft From Building,-71.0953136,42.3852387,block
+Somerville,2026-01-22,property,Theft From Building,-71.0849845,42.3892378,block
+Somerville,2026-05-09,property,Theft From Motor Vehicle,-71.0783766,42.3948084,block
+Somerville,2026-05-20,property,All Other Larceny,-71.112265,42.3871865,block
+Somerville,2026-05-24,property,Burglary/Breaking And Entering,-71.0982103,42.3973154,block
+Somerville,2026-06-22,property,Destruction/Vandalism Property,-71.0935777,42.3971668,block
+Somerville,2026-11-11,person,Simple Assault,-71.0800809,42.3945812,block
+Somerville,2026-01-13,property,All Other Larceny,-71.121646,42.3983796,block
+Somerville,2026-01-13,property,Destruction/Vandalism Property,-71.1045198,42.3821824,block
+Somerville,2026-01-13,property,All Other Larceny,-71.0793736,42.3798106,block
+Somerville,2026-01-13,person,Aggravated Assault,-71.0851253,42.3740812,block
+Somerville,2026-01-14,person,Robbery,-71.0952901,42.3904462,block
+Somerville,2026-01-14,property,All Other Larceny,-71.0844164,42.3866993,block
+Somerville,2026-01-15,property,Destruction/Vandalism Property,-71.0952233,42.3984043,block
+Somerville,2026-03-21,property,Burglary/Breaking And Entering,-71.1196951,42.3994703,block
+Somerville,2026-03-19,property,Theft From Motor Vehicle,-71.0963053,42.3928118,block
+Somerville,2026-06-17,property,All Other Larceny,-71.112265,42.3871865,block
+Somerville,2026-06-22,property,Burglary/Breaking And Entering,-71.0843797,42.3830023,block
+Somerville,2026-06-22,property,Burglary/Breaking And Entering,-71.0843797,42.3830023,block
+Somerville,2026-08-30,property,Motor Vehicle Theft,-71.0827835,42.3945624,block
+Somerville,2026-01-02,property,Destruction/Vandalism Property,-71.124063,42.3957728,block
+Somerville,2026-01-09,property,All Other Larceny,-71.0854769,42.3912248,block
+Somerville,2026-03-23,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-03-26,property,Theft From Motor Vehicle,-71.0870854,42.3954341,block
+Somerville,2026-04-17,property,All Other Larceny,-71.0902034,42.3956913,block
+Somerville,2026-05-10,property,Burglary/Breaking And Entering,-71.1215382,42.3956951,block
+Somerville,2026-05-27,property,All Other Larceny,-71.130585,42.4026105,block
+Somerville,2026-06-04,property,All Other Larceny,-71.0903598,42.3765673,block
+Somerville,2026-06-06,property,Theft From Motor Vehicle,-71.1025766,42.3854824,block
+Somerville,2026-01-12,property,Motor Vehicle Theft,-71.0962616,42.388801,block
+Somerville,2026-01-12,person,Simple Assault,-71.1333086,42.4055615,block
+Somerville,2026-04-20,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-05-13,property,Burglary/Breaking And Entering,-71.0816547,42.3915476,block
+Somerville,2026-06-23,property,All Other Larceny,-71.0881986,42.3787565,block
+Somerville,2026-06-23,property,Destruction/Vandalism Property,-71.0922886,42.380391,block
+Somerville,2026-06-26,property,All Other Larceny,-71.0996038,42.3905379,block
+Somerville,2026-02-27,property,Destruction/Vandalism Property,-71.080666,42.3829051,block
+Somerville,2026-05-05,property,All Other Larceny,-71.130585,42.4026105,block
+Somerville,2026-05-29,property,Theft From Building,-71.0933097,42.3933033,block
+Somerville,2026-06-05,property,Theft From Motor Vehicle,-71.0791477,42.3892049,block
+Somerville,2026-06-28,property,Motor Vehicle Theft,-71.0934123,42.3750858,block
+Somerville,2026-07-08,property,Burglary/Breaking And Entering,-71.0926164,42.383458,block
+Somerville,2026-01-27,property,Destruction/Vandalism Property,-71.0782477,42.393845,block
+Somerville,2026-03-10,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-03-12,property,All Other Larceny,-71.124063,42.3957728,block
+Somerville,2026-04-27,property,All Other Larceny,-71.0920922,42.3926099,block
+Somerville,2026-06-08,property,Burglary/Breaking And Entering,-71.1005778,42.375025,block
+Somerville,2026-06-23,person,Aggravated Assault,-71.1333086,42.4055615,block
+Somerville,2026-01-06,property,All Other Larceny,-71.1226876,42.3976778,block
+Somerville,2026-01-21,property,Burglary/Breaking And Entering,-71.0903598,42.3765673,block
+Somerville,2026-02-08,property,All Other Larceny,-71.0804774,42.3861934,block
+Somerville,2026-04-04,property,Arson,-71.0916232,42.3965413,block
+Somerville,2026-05-14,person,Simple Assault,-71.0831725,42.3882628,block
+Somerville,2026-05-27,property,All Other Larceny,-71.1225501,42.3996553,block
+Somerville,2026-06-09,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-06-24,property,All Other Larceny,-71.1073495,42.3836635,block
+Somerville,2026-01-08,property,Destruction/Vandalism Property,-71.0899097,42.3915769,block
+Somerville,2026-03-02,property,Theft From Motor Vehicle,-71.08039,42.395503,block
+Somerville,2026-03-13,property,Theft From Building,-71.1245123,42.3942737,block
+Somerville,2026-04-06,property,Theft From Building,-71.0973322,42.3799025,block
+Somerville,2026-04-15,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-05-01,person,Robbery,-71.1017138,42.380963,block
+Somerville,2026-06-24,person,Simple Assault,-71.122175,42.3947008,block
+Somerville,2026-02-18,property,Theft From Motor Vehicle,-71.1148921,42.3923648,block
+Somerville,2026-04-16,property,Theft From Motor Vehicle,-71.0964211,42.3835645,block
+Somerville,2026-05-17,property,Theft From Building,-71.1333086,42.4055615,block
+Somerville,2026-05-18,person,Intimidation,-71.0868683,42.3883062,block
+Somerville,2026-01-13,property,Destruction/Vandalism Property,-71.0921775,42.3855256,block
+Somerville,2026-02-12,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
+Somerville,2026-02-14,property,Theft From Building,-71.0953136,42.3852387,block
+Somerville,2026-05-18,person,Simple Assault,-71.0971393,42.3823994,block
+Somerville,2026-05-21,property,All Other Larceny,-71.124063,42.3957728,block
+Somerville,2026-06-24,property,Destruction/Vandalism Property,-71.1088113,42.3831122,block
+Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0968051,42.3904946,block
+Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0987134,42.3770461,block
+Somerville,2026-02-14,property,Burglary/Breaking And Entering,-71.1088113,42.3831122,block
+Somerville,2026-04-14,property,Theft Of M/V Parts/Accessories,-71.0782477,42.393845,block
+Somerville,2026-05-21,property,Burglary/Breaking And Entering,-71.1269799,42.4008586,block
+Somerville,2026-05-29,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
+Somerville,2026-05-31,property,Theft From Motor Vehicle,-71.0870854,42.3954341,block
+Somerville,2026-06-25,person,Aggravated Assault,-71.1160905,42.390552,block
+Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0961629,42.3754454,block
+Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0859025,42.3878604,block
+Somerville,2026-06-25,property,All Other Larceny,-71.1192547,42.394779,block
+Somerville,2026-01-18,property,All Other Larceny,-71.112974,42.3920844,block
+Somerville,2026-02-21,property,Theft From Motor Vehicle,-71.1021478,42.3888759,block
+Somerville,2026-02-27,property,All Other Larceny,-71.1019318,42.3957536,block
+Somerville,2026-03-24,person,Robbery,-71.0783828,42.3851281,block
+Somerville,2026-06-25,property,Destruction/Vandalism Property,-71.0939679,42.3840196,block
+Somerville,2026-06-25,person,Simple Assault,-71.0798211,42.3936294,block
+Somerville,2026-06-25,person,Robbery,-71.131715,42.4071613,block
+Somerville,2026-03-28,property,All Other Larceny,-71.107816,42.3802268,block
+Somerville,2026-04-17,property,All Other Larceny,-71.1312051,42.4040874,block
+Somerville,2026-05-09,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
+Somerville,2026-06-26,property,Destruction/Vandalism Property,-71.1333086,42.4055615,block
+Somerville,2026-06-27,property,Theft From Building,-71.0777178,42.3909223,block
+Somerville,2026-06-27,person,Robbery,-71.1052695,42.3977445,block
+Somerville,2026-01-25,property,Theft From Building,-71.0990972,42.3960613,block
+Somerville,2026-02-06,property,Burglary/Breaking And Entering,-71.1159075,42.4032593,block
+Somerville,2026-02-18,property,Burglary/Breaking And Entering,-71.1000614,42.3877727,block
+Somerville,2026-03-20,property,Trespass Of Real Property,-71.0800809,42.3945812,block
+Somerville,2026-06-28,property,Theft From Building,-71.1017138,42.380963,block
+Somerville,2026-06-29,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-06-29,property,All Other Larceny,-71.104584,42.3968499,block
+Somerville,2026-07-14,property,Theft From Motor Vehicle,-71.0831725,42.3882628,block
+Somerville,2026-02-20,property,Theft From Motor Vehicle,-71.0854769,42.3912248,block
+Somerville,2026-02-27,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-03-02,property,Burglary/Breaking And Entering,-71.099972,42.3941701,block
+Somerville,2026-03-14,property,All Other Larceny,-71.1269799,42.4008586,block
+Somerville,2026-05-20,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-07-20,property,Motor Vehicle Theft,-71.0916232,42.3965413,block
+Somerville,2026-09-05,property,Motor Vehicle Theft,-71.1248555,42.4046638,block
+Somerville,2026-06-29,property,All Other Larceny,-71.1049512,42.3960905,block
+Somerville,2026-04-17,property,All Other Larceny,-71.112265,42.3871865,block
+Somerville,2026-04-29,property,All Other Larceny,-71.1052746,42.3873554,block
+Somerville,2026-05-06,property,Theft From Motor Vehicle,-71.1180991,42.3987532,block
+Somerville,2026-05-22,property,Destruction/Vandalism Property,-71.0881654,42.3877574,block
+Somerville,2026-06-30,person,Aggravated Assault,-71.0866362,42.382445,block
+Somerville,2026-02-07,property,All Other Larceny,-71.1073495,42.3836635,block
+Somerville,2026-03-25,property,All Other Larceny,-71.0910349,42.3817046,block
+Somerville,2026-05-01,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-06-30,property,Destruction/Vandalism Property,-71.0903598,42.3765673,block
+Somerville,2026-10-09,property,All Other Larceny,-71.1103585,42.3826723,block
+Somerville,2026-02-18,property,All Other Larceny,-71.1300426,42.4091226,block
+Somerville,2026-04-03,property,Trespass Of Real Property,-71.0991661,42.3853447,block
+Somerville,2026-05-03,property,All Other Larceny,-71.0952233,42.3984043,block
+Somerville,2026-05-09,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-06-30,property,Destruction/Vandalism Property,-71.1074979,42.3962251,block
+Somerville,2026-06-30,property,Burglary/Breaking And Entering,-71.0815587,42.3863791,block
+Somerville,2026-07-01,person,Simple Assault,-71.1071232,42.3976284,block
+Somerville,2026-07-01,property,Destruction/Vandalism Property,-71.1059804,42.3940958,block
 Somerville,2026-07-01,property,Burglary/Breaking And Entering,-71.0851253,42.3740812,block
-Somerville,2026-07-14,property,Theft From Building,-71.1333086,42.4055615,block
-Somerville,2026-07-27,property,All Other Larceny,-71.0827835,42.3945624,block
-Somerville,2026-08-09,property,All Other Larceny,-71.1116346,42.3854108,block
-Somerville,2026-09-20,property,Motor Vehicle Theft,-71.0844164,42.3866993,block
-Somerville,2026-06-15,property,All Other Larceny,-71.1196951,42.3994703,block
-Somerville,2026-06-25,property,Theft From Motor Vehicle,-71.0975419,42.3909997,block
+Somerville,2026-02-25,property,All Other Larceny,-71.1125372,42.3941125,block
+Somerville,2026-03-17,property,Theft From Motor Vehicle,-71.1062867,42.389935,block
+Somerville,2026-04-05,person,Aggravated Assault,-71.1215382,42.3956951,block
+Somerville,2026-04-27,property,Destruction/Vandalism Property,-71.08039,42.395503,block
+Somerville,2026-07-01,property,All Other Larceny,-71.0946106,42.3802947,block
+Somerville,2026-07-01,property,Destruction/Vandalism Property,-71.0984294,42.3753804,block
+Somerville,2026-07-02,property,All Other Larceny,-71.1274545,42.4013904,block
+Somerville,2026-07-02,property,Destruction/Vandalism Property,-71.0907945,42.3787836,block
+Somerville,2026-07-02,property,Theft From Motor Vehicle,-71.0791477,42.3892049,block
+Somerville,2026-04-19,property,Theft From Motor Vehicle,-71.0914879,42.3906049,block
+Somerville,2026-04-29,property,Trespass Of Real Property,-71.0863829,42.386178,block
+Somerville,2026-07-02,property,All Other Larceny,-71.0952233,42.3984043,block
+Somerville,2026-07-03,property,Destruction/Vandalism Property,-71.0953637,42.3791278,block
+Somerville,2026-07-03,property,Destruction/Vandalism Property,-71.0928894,42.3776778,block
+Somerville,2026-11-12,property,Theft Of M/V Parts/Accessories,-71.1057348,42.382007,block
+Somerville,2026-02-17,property,All Other Larceny,-71.1251967,42.4086161,block
 Somerville,2026-07-03,property,All Other Larceny,-71.0782477,42.393845,block
+Somerville,2026-07-03,person,Aggravated Assault,-71.1226276,42.3970708,block
+Somerville,2026-07-03,property,All Other Larceny,-71.097251,42.396921,block
+Somerville,2026-07-03,property,All Other Larceny,-71.1244467,42.4065238,block
+Somerville,2026-09-04,property,All Other Larceny,-71.1124843,42.3985344,block
+Somerville,2026-02-20,property,All Other Larceny,-71.0961629,42.3754454,block
+Somerville,2026-03-03,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
+Somerville,2026-04-14,property,All Other Larceny,-71.1235249,42.3968961,block
+Somerville,2026-04-24,property,Theft From Motor Vehicle,-71.127501,42.4057765,block
+Somerville,2026-07-03,property,Destruction/Vandalism Property,-71.0834187,42.3850118,block
+Somerville,2026-07-04,property,Destruction/Vandalism Property,-71.109123,42.3953985,block
+Somerville,2026-07-05,property,All Other Larceny,-71.1269799,42.4008586,block
+Somerville,2026-07-05,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-07-05,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-03-09,property,Theft From Motor Vehicle,-71.1083008,42.3845332,block
+Somerville,2026-04-17,property,All Other Larceny,-71.0870854,42.3954341,block
+Somerville,2026-04-28,property,All Other Larceny,-71.1232341,42.4008549,block
+Somerville,2026-07-05,person,Simple Assault,-71.0838885,42.3796353,block
+Somerville,2026-07-06,property,Motor Vehicle Theft,-71.093952,42.38686,block
+Somerville,2026-07-06,property,Destruction/Vandalism Property,-71.0955932,42.3806955,block
+Somerville,2026-07-06,property,Theft From Building,-71.1210383,42.3968255,block
+Somerville,2026-04-21,property,Theft From Motor Vehicle,-71.1247053,42.3963125,block
+Somerville,2026-04-30,property,Theft From Building,-71.0935904,42.3946172,block
+Somerville,2026-07-07,property,Destruction/Vandalism Property,-71.1256286,42.3987433,block
+Somerville,2026-07-08,property,Destruction/Vandalism Property,-71.124651,42.4009696,block
+Somerville,2026-03-14,property,Motor Vehicle Theft,-71.1150253,42.3867493,block
+Somerville,2026-04-23,property,All Other Larceny,-71.1129021,42.3904462,block
+Somerville,2026-04-23,property,Burglary/Breaking And Entering,-71.1323806,42.4048818,block
+Somerville,2026-07-08,property,All Other Larceny,-71.0928437,42.3790379,block
+Somerville,2026-07-08,property,All Other Larceny,-71.0868683,42.3883062,block
+Somerville,2026-07-08,property,All Other Larceny,-71.0913565,42.3932997,block
+Somerville,2026-09-03,property,Motor Vehicle Theft,-71.1005955,42.3862421,block
+Somerville,2026-03-12,property,All Other Larceny,-71.0851253,42.3740812,block
+Somerville,2026-04-26,property,Theft From Building,-71.0946106,42.3802947,block
+Somerville,2026-04-26,property,All Other Larceny,-71.1000614,42.3877727,block
+Somerville,2026-04-26,property,All Other Larceny,-71.0877468,42.38511,block
+Somerville,2026-05-05,person,Intimidation,-71.0916232,42.3965413,block
+Somerville,2026-07-09,property,Destruction/Vandalism Property,-71.1070298,42.3880976,block
+Somerville,2026-07-10,property,Motor Vehicle Theft,-71.1075317,42.3890725,block
 Somerville,2026-07-10,property,Burglary/Breaking And Entering,-71.1179016,42.3918852,block
+Somerville,2026-04-28,property,Motor Vehicle Theft,-71.0858876,42.3837069,block
+Somerville,2026-07-10,property,All Other Larceny,-71.0849845,42.3892378,block
+Somerville,2026-07-10,person,Simple Assault,-71.0946433,42.3914255,block
+Somerville,2026-07-10,property,Motor Vehicle Theft,-71.0903598,42.3765673,block
+Somerville,2026-07-10,property,Motor Vehicle Theft,-71.0782477,42.393845,block
+Somerville,2026-07-10,property,Motor Vehicle Theft,-71.1017102,42.3766413,block
+Somerville,2026-07-10,property,All Other Larceny,-71.1103585,42.3826723,block
+Somerville,2026-07-10,property,Destruction/Vandalism Property,-71.0820195,42.3893307,block
+Somerville,2026-03-09,property,Burglary/Breaking And Entering,-71.0854371,42.3774023,block
+Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.1284196,42.4010615,block
+Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.0903598,42.3765673,block
+Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.1288699,42.4019648,block
+Somerville,2026-07-11,property,Motor Vehicle Theft,-71.1196683,42.3930556,block
+Somerville,2026-07-11,property,All Other Larceny,-71.0783766,42.3948084,block
+Somerville,2026-07-11,property,All Other Larceny,-71.0791477,42.3892049,block
+Somerville,2026-07-12,property,All Other Larceny,-71.0962616,42.388801,block
+Somerville,2026-07-12,person,Aggravated Assault,-71.1215382,42.3956951,block
+Somerville,2026-07-13,property,Destruction/Vandalism Property,-71.087959,42.3929996,block
+Somerville,2026-07-13,property,All Other Larceny,-71.0941413,42.3922587,block
+Somerville,2026-07-14,property,Theft From Motor Vehicle,-71.1269799,42.4008586,block
+Somerville,2026-07-14,property,All Other Larceny,-71.1103585,42.3826723,block
+Somerville,2026-07-14,property,Motor Vehicle Theft,-71.0913565,42.3932997,block
+Somerville,2026-07-14,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-08-01,person,Robbery,-71.0952233,42.3984043,block
+Somerville,2026-09-03,property,Motor Vehicle Theft,-71.112265,42.3871865,block
+Somerville,2026-07-14,property,Theft From Building,-71.1333086,42.4055615,block
+Somerville,2026-07-15,property,Theft From Motor Vehicle,-71.0982103,42.3973154,block
+Somerville,2026-07-15,property,Motor Vehicle Theft,-71.1193373,42.3976045,block
+Somerville,2026-07-15,property,All Other Larceny,-71.0782477,42.393845,block
+Somerville,2026-07-16,property,Theft From Motor Vehicle,-71.0958931,42.3894379,block
+Somerville,2026-07-16,person,Aggravated Assault,-71.0834749,42.3829941,block
+Somerville,2026-07-16,property,Theft From Motor Vehicle,-71.0958931,42.3894379,block
+Somerville,2026-07-16,property,Theft From Building,-71.0846153,42.3938306,block
+Somerville,2026-07-16,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-07-16,property,All Other Larceny,-71.0857617,42.3894464,block
+Somerville,2026-07-17,property,All Other Larceny,-71.0818476,42.3876407,block
+Somerville,2026-07-17,property,All Other Larceny,-71.1087339,42.3932611,block
+Somerville,2026-07-18,property,Theft From Building,-71.0823685,42.3866148,block
+Somerville,2026-07-18,property,All Other Larceny,-71.1216104,42.402298,block
+Somerville,2026-07-19,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
+Somerville,2026-07-19,property,Destruction/Vandalism Property,-71.0955932,42.3806955,block
+Somerville,2026-07-19,property,Burglary/Breaking And Entering,-71.1210383,42.3968255,block
+Somerville,2026-07-19,property,Theft From Building,-71.1235249,42.3968961,block
+Somerville,2026-07-19,property,All Other Larceny,-71.0783828,42.3851281,block
+Somerville,2026-07-19,property,Destruction/Vandalism Property,-71.1088432,42.3896184,block
+Somerville,2026-07-20,property,Theft From Motor Vehicle,-71.0916232,42.3965413,block
+Somerville,2026-07-20,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
+Somerville,2026-07-20,property,Theft From Motor Vehicle,-71.0916232,42.3965413,block
+Somerville,2026-07-20,property,All Other Larceny,-71.1057348,42.382007,block
+Somerville,2026-07-20,property,All Other Larceny,-71.0834187,42.3850118,block
+Somerville,2026-07-20,property,All Other Larceny,-71.0783766,42.3948084,block
+Somerville,2026-07-20,property,All Other Larceny,-71.0939679,42.3840196,block
+Somerville,2026-07-20,person,Aggravated Assault,-71.0849845,42.3892378,block
+Somerville,2026-07-21,property,Burglary/Breaking And Entering,-71.0973685,42.3752705,block
+Somerville,2026-07-21,property,All Other Larceny,-71.1099402,42.3815955,block
+Somerville,2026-07-21,property,All Other Larceny,-71.0818476,42.3876407,block
+Somerville,2026-07-21,property,Motor Vehicle Theft,-71.0886465,42.3832038,block
+Somerville,2026-07-22,property,Destruction/Vandalism Property,-71.0834823,42.3863925,block
+Somerville,2026-07-22,property,Burglary/Breaking And Entering,-71.107816,42.3802268,block
+Somerville,2026-07-22,person,Simple Assault,-71.1226276,42.3970708,block
+Somerville,2026-07-22,person,Aggravated Assault,-71.0777178,42.3909223,block
+Somerville,2026-07-23,property,All Other Larceny,-71.122175,42.3947008,block
+Somerville,2026-07-24,property,All Other Larceny,-71.0800809,42.3945812,block
+Somerville,2026-07-25,property,Theft Of M/V Parts/Accessories,-71.0913027,42.3876074,block
+Somerville,2026-07-25,property,All Other Larceny,-71.0946697,42.3939733,block
+Somerville,2026-07-26,property,All Other Larceny,-71.0800809,42.3945812,block
+Somerville,2026-07-26,person,Aggravated Assault,-71.1139585,42.4009699,block
+Somerville,2026-07-27,property,All Other Larceny,-71.1226276,42.3970708,block
+Somerville,2026-07-27,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.1276969,42.4067299,block
+Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.0926164,42.383458,block
+Somerville,2026-07-28,property,All Other Larceny,-71.0935752,42.3900248,block
+Somerville,2026-07-28,property,All Other Larceny,-71.0836237,42.380958,block
+Somerville,2026-07-28,property,Theft From Building,-71.122175,42.3947008,block
+Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.0834187,42.3850118,block
+Somerville,2026-07-28,property,Destruction/Vandalism Property,-71.121646,42.3983796,block
+Somerville,2026-07-28,property,Theft From Motor Vehicle,-71.0827835,42.3945624,block
+Somerville,2026-07-29,property,Theft Of M/V Parts/Accessories,-71.0965517,42.3809849,block
 Somerville,2026-07-29,property,Destruction/Vandalism Property,-71.0967212,42.3883251,block
-Somerville,2026-08-10,property,All Other Larceny,-71.1180991,42.3987532,block
+Somerville,2026-07-30,person,Simple Assault,-71.1204744,42.3949086,block
+Somerville,2026-07-30,property,Motor Vehicle Theft,-71.0846153,42.3938306,block
+Somerville,2026-07-30,person,Aggravated Assault,-71.0791477,42.3892049,block
+Somerville,2026-07-31,property,Destruction/Vandalism Property,-71.0851253,42.3740812,block
+Somerville,2026-07-31,person,Aggravated Assault,-71.0952233,42.3984043,block
+Somerville,2026-07-31,property,All Other Larceny,-71.0995968,42.3883952,block
+Somerville,2026-07-31,person,Aggravated Assault,-71.0844164,42.3866993,block
+Somerville,2026-08-01,person,Aggravated Assault,-71.0922886,42.380391,block
+Somerville,2026-08-01,property,Destruction/Vandalism Property,-71.1061954,42.3776039,block
+Somerville,2026-08-01,property,All Other Larceny,-71.0969224,42.3952069,block
+Somerville,2026-08-01,property,Destruction/Vandalism Property,-71.0878731,42.3818322,block
+Somerville,2026-08-02,person,Simple Assault,-71.08039,42.395503,block
+Somerville,2026-08-02,property,All Other Larceny,-71.0834187,42.3850118,block
+Somerville,2026-08-03,person,Simple Assault,-71.131715,42.4071613,block
+Somerville,2026-08-02,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-08-03,property,All Other Larceny,-71.1284738,42.4033592,block
+Somerville,2026-08-03,person,Aggravated Assault,-71.0791477,42.3892049,block
+Somerville,2026-08-03,property,Destruction/Vandalism Property,-71.0863829,42.386178,block
+Somerville,2026-08-03,property,All Other Larceny,-71.0955932,42.3806955,block
+Somerville,2026-08-03,property,Motor Vehicle Theft,-71.0994009,42.3782847,block
+Somerville,2026-08-03,property,Destruction/Vandalism Property,-71.0931525,42.3889794,block
+Somerville,2026-08-15,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
+Somerville,2026-08-04,property,All Other Larceny,-71.0881654,42.3877574,block
+Somerville,2026-08-04,property,Motor Vehicle Theft,-71.1103585,42.3826723,block
+Somerville,2026-08-04,property,Motor Vehicle Theft,-71.1088113,42.3831122,block
+Somerville,2026-08-04,property,All Other Larceny,-71.1338885,42.4039179,block
+Somerville,2026-08-05,property,Destruction/Vandalism Property,-71.1299186,42.4146684,block
+Somerville,2026-08-05,property,Burglary/Breaking And Entering,-71.1188192,42.3982806,block
+Somerville,2026-08-05,property,All Other Larceny,-71.131715,42.4071613,block
+Somerville,2026-08-05,person,Robbery,-71.0836237,42.380958,block
+Somerville,2026-08-05,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-08-05,person,Aggravated Assault,-71.0789031,42.3925392,block
+Somerville,2026-09-05,property,All Other Larceny,-71.1016799,42.3749869,block
+Somerville,2026-08-07,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-08-07,property,All Other Larceny,-71.0789813,42.3853137,block
+Somerville,2026-08-07,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-08-07,property,All Other Larceny,-71.0922245,42.3759252,block
+Somerville,2026-09-05,property,Burglary/Breaking And Entering,-71.1129932,42.3832829,block
+Somerville,2026-09-06,property,Burglary/Breaking And Entering,-71.126965,42.3977987,block
+Somerville,2026-08-08,property,All Other Larceny,-71.1235249,42.3968961,block
+Somerville,2026-08-09,property,Motor Vehicle Theft,-71.0844164,42.3866993,block
+Somerville,2026-08-09,property,All Other Larceny,-71.1116346,42.3854108,block
 Somerville,2026-08-10,property,All Other Larceny,-71.1148921,42.3923648,block
-Somerville,2026-08-21,person,Aggravated Assault,-71.1225178,42.3956096,block
-Somerville,2026-09-21,property,Theft From Motor Vehicle,-71.0815587,42.3863791,block
+Somerville,2026-08-11,property,Theft From Motor Vehicle,-71.1317925,42.4110007,block
+Somerville,2026-08-11,person,Aggravated Assault,-71.0955022,42.3924417,block
+Somerville,2026-08-11,property,Theft From Building,-71.1116346,42.3854108,block
 Somerville,2026-08-11,property,All Other Larceny,-71.1099402,42.3815955,block
 Somerville,2026-08-11,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-08-13,property,Theft From Motor Vehicle,-71.1294296,42.405557,block
+Somerville,2026-08-12,property,All Other Larceny,-71.0791477,42.3892049,block
 Somerville,2026-08-12,person,Simple Assault,-71.0962616,42.388801,block
 Somerville,2026-08-12,property,All Other Larceny,-71.0851253,42.3740812,block
 Somerville,2026-08-12,person,Aggravated Assault,-71.111919,42.3907589,block
 Somerville,2026-08-12,property,All Other Larceny,-71.1137144,42.3854091,block
 Somerville,2026-08-12,property,All Other Larceny,-71.0804774,42.3861934,block
-Somerville,2026-08-13,property,Theft From Motor Vehicle,-71.1294296,42.405557,block
-Somerville,2026-06-18,person,Aggravated Assault,-71.126965,42.3977987,block
-Somerville,2026-06-26,property,All Other Larceny,-71.0996038,42.3905379,block
-Somerville,2026-06-27,property,Theft From Building,-71.0777178,42.3909223,block
-Somerville,2026-07-02,property,Theft From Motor Vehicle,-71.0791477,42.3892049,block
+Somerville,2026-08-13,property,Burglary/Breaking And Entering,-71.1317925,42.4110007,block
 Somerville,2026-08-14,property,Destruction/Vandalism Property,-71.1162151,42.3943662,block
 Somerville,2026-08-14,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-08-22,property,Theft From Motor Vehicle,-71.0894671,42.3853449,block
-Somerville,2026-09-21,property,All Other Larceny,-71.0846573,42.3904545,block
-Somerville,2026-08-15,person,Intimidation,-71.092132,42.3775375,block
 Somerville,2026-08-15,property,All Other Larceny,-71.1238884,42.3975326,block
 Somerville,2026-08-15,property,All Other Larceny,-71.0953637,42.3791278,block
-Somerville,2026-08-15,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
+Somerville,2026-09-05,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
+Somerville,2026-08-16,property,All Other Larceny,-71.0928437,42.3790379,block
 Somerville,2026-08-16,property,Burglary/Breaking And Entering,-71.1061954,42.3776039,block
 Somerville,2026-08-16,property,All Other Larceny,-71.0916232,42.3965413,block
 Somerville,2026-08-17,property,All Other Larceny,-71.124063,42.3957728,block
 Somerville,2026-08-17,property,Destruction/Vandalism Property,-71.1090887,42.3983337,block
-Somerville,2026-08-25,person,Aggravated Assault,-71.0800809,42.3945812,block
+Somerville,2026-08-17,property,All Other Larceny,-71.0791477,42.3892049,block
 Somerville,2026-08-17,property,Theft From Building,-71.0816547,42.3915476,block
 Somerville,2026-08-17,property,All Other Larceny,-71.1017138,42.380963,block
+Somerville,2026-08-17,property,All Other Larceny,-71.1061277,42.3809645,block
+Somerville,2026-08-18,property,Theft From Motor Vehicle,-71.1050923,42.3902997,block
 Somerville,2026-08-18,property,Theft From Motor Vehicle,-71.0816547,42.3915476,block
+Somerville,2026-09-07,property,Theft From Motor Vehicle,-71.1067731,42.3798036,block
 Somerville,2026-08-18,person,Simple Assault,-71.0818476,42.3876407,block
 Somerville,2026-08-18,property,Destruction/Vandalism Property,-71.0777178,42.3909223,block
-Somerville,2026-08-19,property,All Other Larceny,-71.0823212,42.3857152,block
-Somerville,2026-08-26,property,All Other Larceny,-71.0804774,42.3861934,block
 Somerville,2026-08-19,property,Destruction/Vandalism Property,-71.1204744,42.3949086,block
 Somerville,2026-08-20,property,All Other Larceny,-71.1062008,42.3859417,block
 Somerville,2026-08-20,property,All Other Larceny,-71.1070298,42.3880976,block
-Somerville,2026-08-21,property,Theft From Motor Vehicle,-71.1090339,42.392605,block
 Somerville,2026-08-21,property,Burglary/Breaking And Entering,-71.1087339,42.3932611,block
 Somerville,2026-08-21,person,Aggravated Assault,-71.1204744,42.3949086,block
-Somerville,2026-08-28,person,Simple Assault,-71.1148921,42.3923648,block
-Somerville,2026-09-22,person,Aggravated Assault,-71.0969224,42.3952069,block
-Somerville,2026-08-23,property,All Other Larceny,-71.1249752,42.3983715,block
-Somerville,2026-08-30,property,Motor Vehicle Theft,-71.0851253,42.3740812,block
-Somerville,2026-08-30,property,Motor Vehicle Theft,-71.0827835,42.3945624,block
-Somerville,2026-09-05,property,Burglary/Breaking And Entering,-71.1129932,42.3832829,block
+Somerville,2026-08-21,property,All Other Larceny,-71.0844164,42.3866993,block
+Somerville,2026-08-21,person,Aggravated Assault,-71.122175,42.3947008,block
+Somerville,2026-08-21,property,All Other Larceny,-71.1286072,42.4045407,block
+Somerville,2026-08-22,person,Simple Assault,-71.121646,42.3983796,block
+Somerville,2026-09-17,property,Theft From Motor Vehicle,-71.1187227,42.4015888,block
+Somerville,2026-11-19,person,Simple Assault,-71.0903598,42.3765673,block
+Somerville,2026-08-23,person,Aggravated Assault,-71.0916635,42.3751715,block
+Somerville,2026-08-23,property,Burglary/Breaking And Entering,-71.0878731,42.3818322,block
+Somerville,2026-08-24,property,Trespass Of Real Property,-71.0903598,42.3765673,block
 Somerville,2026-08-24,property,Motor Vehicle Theft,-71.1033596,42.3937359,block
 Somerville,2026-08-24,property,All Other Larceny,-71.0800809,42.3945812,block
 Somerville,2026-08-24,property,Destruction/Vandalism Property,-71.121113,42.3962312,block
+Somerville,2026-09-06,property,All Other Larceny,-71.1173608,42.38902,block
 Somerville,2026-08-25,property,All Other Larceny,-71.1062867,42.389935,block
 Somerville,2026-08-25,property,All Other Larceny,-71.0788957,42.3955099,block
 Somerville,2026-08-25,property,Destruction/Vandalism Property,-71.0952233,42.3984043,block
-Somerville,2026-08-27,property,Burglary/Breaking And Entering,-71.0907261,42.3939182,block
-Somerville,2026-08-28,property,All Other Larceny,-71.0941413,42.3922587,block
-Somerville,2026-08-28,property,Motor Vehicle Theft,-71.1036535,42.391802,block
+Somerville,2026-08-25,person,Aggravated Assault,-71.0800809,42.3945812,block
+Somerville,2026-08-26,property,All Other Larceny,-71.0804774,42.3861934,block
+Somerville,2026-08-26,property,All Other Larceny,-71.0992856,42.3821032,block
+Somerville,2026-08-27,property,Theft From Motor Vehicle,-71.1049512,42.3960905,block
+Somerville,2026-09-24,property,Theft From Building,-71.0851253,42.3740812,block
+Somerville,2026-11-20,property,All Other Larceny,-71.0836844,42.3932788,block
 Somerville,2026-08-28,property,Destruction/Vandalism Property,-71.1158452,42.3990956,block
 Somerville,2026-08-28,property,Theft From Motor Vehicle,-71.1167091,42.3910043,block
 Somerville,2026-08-28,property,All Other Larceny,-71.0916635,42.3751715,block
-Somerville,2026-09-14,property,All Other Larceny,-71.0953136,42.3852387,block
-Somerville,2026-09-22,person,Simple Assault,-71.1180991,42.3987532,block
-Somerville,2026-08-30,property,Theft From Motor Vehicle,-71.1033596,42.3937359,block
-Somerville,2026-09-24,person,Simple Assault,-71.0994009,42.3782847,block
+Somerville,2026-08-28,person,Simple Assault,-71.1148921,42.3923648,block
+Somerville,2026-08-29,property,Motor Vehicle Theft,-71.131715,42.4071613,block
+Somerville,2026-08-29,property,All Other Larceny,-71.0789813,42.3853137,block
+Somerville,2026-08-29,property,All Other Larceny,-71.122633,42.3937204,block
+Somerville,2026-08-29,property,All Other Larceny,-71.102543,42.3824975,block
+Somerville,2026-11-11,person,Simple Assault,-71.104584,42.3968499,block
+Somerville,2026-08-30,property,Motor Vehicle Theft,-71.0851253,42.3740812,block
 Somerville,2026-08-31,property,All Other Larceny,-71.0793736,42.3798106,block
+Somerville,2026-09-25,property,All Other Larceny,-71.0789031,42.3925392,block
+Somerville,2026-11-20,property,Motor Vehicle Theft,-71.0899801,42.3787224,block
 Somerville,2026-08-31,property,All Other Larceny,-71.1295084,42.4119435,block
+Somerville,2026-08-31,property,All Other Larceny,-71.0905632,42.3920382,block
 Somerville,2026-08-31,property,Destruction/Vandalism Property,-71.1032952,42.3751435,block
 Somerville,2026-08-31,property,Destruction/Vandalism Property,-71.0862663,42.3965334,block
-Somerville,2026-09-02,property,Theft From Motor Vehicle,-71.0899801,42.3787224,block
-Somerville,2026-09-02,property,All Other Larceny,-71.0962628,42.3867866,block
-Somerville,2026-09-02,property,Motor Vehicle Theft,-71.0935752,42.3900248,block
-Somerville,2026-09-02,property,All Other Larceny,-71.0946106,42.3802947,block
-Somerville,2026-09-02,property,Motor Vehicle Theft,-71.0952233,42.3984043,block
-Somerville,2026-09-03,property,Burglary/Breaking And Entering,-71.1265125,42.3990417,block
-Somerville,2026-09-03,property,Motor Vehicle Theft,-71.112265,42.3871865,block
-Somerville,2026-09-03,property,Motor Vehicle Theft,-71.1005955,42.3862421,block
-Somerville,2026-09-03,property,Trespass Of Real Property,-71.0789031,42.3925392,block
-Somerville,2026-09-04,property,All Other Larceny,-71.1124843,42.3985344,block
-Somerville,2026-09-05,property,All Other Larceny,-71.1016799,42.3749869,block
-Somerville,2026-09-14,property,Destruction/Vandalism Property,-71.087959,42.3929996,block
-Somerville,2026-09-06,property,Burglary/Breaking And Entering,-71.126965,42.3977987,block
-Somerville,2026-09-06,property,All Other Larceny,-71.1173608,42.38902,block
-Somerville,2026-09-07,property,Theft From Motor Vehicle,-71.1067731,42.3798036,block
-Somerville,2026-09-18,person,Aggravated Assault,-71.1054475,42.3919687,block
-Somerville,2026-09-25,property,All Other Larceny,-71.1181601,42.4004954,block
-Somerville,2026-09-08,property,All Other Larceny,-71.0885732,42.3889307,block
-Somerville,2026-09-08,property,All Other Larceny,-71.0962628,42.3867866,block
-Somerville,2026-09-09,property,Destruction/Vandalism Property,-71.0798211,42.3936294,block
-Somerville,2026-09-09,property,Theft From Motor Vehicle,-71.0800809,42.3945812,block
-Somerville,2026-09-10,property,Destruction/Vandalism Property,-71.0902034,42.3956913,block
-Somerville,2026-09-18,property,Burglary/Breaking And Entering,-71.0793736,42.3798106,block
-Somerville,2026-09-10,property,Destruction/Vandalism Property,-71.0962628,42.3867866,block
+Somerville,2026-09-01,person,Aggravated Assault,-71.0871378,42.3901677,block
+Somerville,2026-09-01,property,All Other Larceny,-71.1052853,42.3844793,block
 Somerville,2026-09-10,property,All Other Larceny,-71.121646,42.3983796,block
 Somerville,2026-09-11,property,Destruction/Vandalism Property,-71.0889475,42.3864975,block
+Somerville,2026-09-11,property,All Other Larceny,-71.1203345,42.3934998,block
+Somerville,2026-09-07,property,Theft From Building,-71.124063,42.3957728,block
+Somerville,2026-09-07,person,Simple Assault,-71.08039,42.395503,block
+Somerville,2026-09-08,property,All Other Larceny,-71.0885732,42.3889307,block
+Somerville,2026-09-13,property,All Other Larceny,-71.1049177,42.376499,block
+Somerville,2026-09-08,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-09-09,property,Destruction/Vandalism Property,-71.0798211,42.3936294,block
+Somerville,2026-09-09,property,Theft From Motor Vehicle,-71.0800809,42.3945812,block
+Somerville,2026-09-22,property,All Other Larceny,-71.0907945,42.3787836,block
+Somerville,2026-09-24,property,All Other Larceny,-71.1070298,42.3880976,block
+Somerville,2026-09-10,property,Destruction/Vandalism Property,-71.0902034,42.3956913,block
+Somerville,2026-09-10,property,Destruction/Vandalism Property,-71.0962628,42.3867866,block
 Somerville,2026-09-11,person,Aggravated Assault,-71.1235249,42.3968961,block
 Somerville,2026-09-12,person,Aggravated Assault,-71.0800809,42.3945812,block
 Somerville,2026-09-12,property,Motor Vehicle Theft,-71.1062867,42.389935,block
 Somerville,2026-09-12,property,Destruction/Vandalism Property,-71.1026599,42.3759264,block
 Somerville,2026-09-13,property,Destruction/Vandalism Property,-71.0827835,42.3945624,block
-Somerville,2026-09-13,property,All Other Larceny,-71.1049177,42.376499,block
 Somerville,2026-09-13,property,Destruction/Vandalism Property,-71.1204744,42.3949086,block
-Somerville,2026-09-19,property,All Other Larceny,-71.122175,42.3947008,block
-Somerville,2026-09-29,property,All Other Larceny,-71.124063,42.3957728,block
+Somerville,2026-09-14,property,Burglary/Breaking And Entering,-71.1317925,42.4110007,block
+Somerville,2026-09-14,property,All Other Larceny,-71.0796879,42.3840244,block
+Somerville,2026-09-14,property,All Other Larceny,-71.0953136,42.3852387,block
 Somerville,2026-09-14,property,All Other Larceny,-71.0805407,42.385322,block
 Somerville,2026-09-14,property,Theft From Motor Vehicle,-71.1033212,42.3976237,block
+Somerville,2026-09-22,person,Aggravated Assault,-71.0969224,42.3952069,block
 Somerville,2026-09-14,person,Simple Assault,-71.1203345,42.3934998,block
-Somerville,2026-10-08,property,Theft From Motor Vehicle,-71.0783766,42.3948084,block
+Somerville,2026-09-14,property,Destruction/Vandalism Property,-71.087959,42.3929996,block
 Somerville,2026-09-15,person,Aggravated Assault,-71.1068978,42.3982801,block
 Somerville,2026-09-15,person,Aggravated Assault,-71.1226276,42.3970708,block
+Somerville,2026-09-23,property,All Other Larceny,-71.1235249,42.3968961,block
+Somerville,2026-09-16,property,Destruction/Vandalism Property,-71.1226276,42.3970708,block
 Somerville,2026-09-16,property,All Other Larceny,-71.0946106,42.3802947,block
 Somerville,2026-09-16,person,Simple Assault,-71.0818561,42.3846027,block
-Somerville,2026-09-17,property,Theft From Motor Vehicle,-71.1187227,42.4015888,block
+Somerville,2026-09-16,property,All Other Larceny,-71.1049512,42.3960905,block
+Somerville,2026-09-24,property,Destruction/Vandalism Property,-71.1057348,42.382007,block
 Somerville,2026-09-17,property,Destruction/Vandalism Property,-71.0862663,42.3965334,block
 Somerville,2026-09-17,property,All Other Larceny,-71.0962616,42.388801,block
-Somerville,2026-09-21,property,Motor Vehicle Theft,-71.0851253,42.3740812,block
-Somerville,2026-09-21,person,Robbery,-71.0834187,42.3850118,block
+Somerville,2026-09-18,person,Aggravated Assault,-71.1054475,42.3919687,block
 Somerville,2026-09-18,property,All Other Larceny,-71.1100809,42.3913531,block
-Somerville,2026-09-19,person,Aggravated Assault,-71.0849845,42.3892378,block
-Somerville,2026-09-21,person,Simple Assault,-71.0800809,42.3945812,block
-Somerville,2026-10-01,property,Destruction/Vandalism Property,-71.102543,42.3824975,block
-Somerville,2026-09-20,property,Theft From Building,-71.103613,42.3849986,block
 Somerville,2026-09-21,property,All Other Larceny,-71.0834187,42.3850118,block
+Somerville,2026-09-19,person,Aggravated Assault,-71.0849845,42.3892378,block
+Somerville,2026-09-19,property,All Other Larceny,-71.122175,42.3947008,block
+Somerville,2026-09-20,property,Motor Vehicle Theft,-71.0844164,42.3866993,block
+Somerville,2026-09-20,property,Theft From Building,-71.103613,42.3849986,block
 Somerville,2026-09-21,property,Burglary/Breaking And Entering,-71.0987764,42.3977213,block
 Somerville,2026-09-21,property,All Other Larceny,-71.1057315,42.3866998,block
 Somerville,2026-09-21,property,Burglary/Breaking And Entering,-71.0851253,42.3740812,block
-Somerville,2026-09-21,property,Destruction/Vandalism Property,-71.0864602,42.3898147,block
-Somerville,2026-10-01,property,Destruction/Vandalism Property,-71.0955614,42.3749299,block
+Somerville,2026-09-21,property,Motor Vehicle Theft,-71.0851253,42.3740812,block
+Somerville,2026-09-21,person,Simple Assault,-71.0800809,42.3945812,block
+Somerville,2026-09-24,property,Theft From Motor Vehicle,-71.0969224,42.3952069,block
+Somerville,2026-09-21,property,Theft From Motor Vehicle,-71.0815587,42.3863791,block
+Somerville,2026-09-21,property,Theft From Building,-71.1000614,42.3877727,block
+Somerville,2026-09-21,property,All Other Larceny,-71.0846573,42.3904545,block
 Somerville,2026-09-21,property,Theft From Building,-71.0922886,42.380391,block
+Somerville,2026-09-21,property,Destruction/Vandalism Property,-71.0864602,42.3898147,block
 Somerville,2026-09-22,property,Destruction/Vandalism Property,-71.0818561,42.3846027,block
 Somerville,2026-09-22,property,Theft From Building,-71.1070129,42.378339,block
 Somerville,2026-09-22,property,All Other Larceny,-71.1005946,42.3765624,block
+Somerville,2026-09-24,property,All Other Larceny,-71.1045164,42.3884434,block
 Somerville,2026-09-22,property,All Other Larceny,-71.1265614,42.3965506,block
-Somerville,2026-09-22,property,All Other Larceny,-71.0907945,42.3787836,block
-Somerville,2026-10-03,property,Destruction/Vandalism Property,-71.0984323,42.3915241,block
-Somerville,2026-09-23,property,All Other Larceny,-71.1235249,42.3968961,block
+Somerville,2026-09-22,person,Simple Assault,-71.1180991,42.3987532,block
+Somerville,2026-09-22,property,Motor Vehicle Theft,-71.1193373,42.3976045,block
 Somerville,2026-09-23,property,All Other Larceny,-71.1299186,42.4146684,block
+Somerville,2026-10-01,property,Theft From Motor Vehicle,-71.114976,42.3947901,block
 Somerville,2026-09-23,property,Destruction/Vandalism Property,-71.1215382,42.3956951,block
 Somerville,2026-09-23,property,All Other Larceny,-71.0922886,42.380391,block
-Somerville,2026-10-04,property,Theft From Motor Vehicle,-71.0922543,42.3878108,block
-Somerville,2026-09-24,property,Destruction/Vandalism Property,-71.1057348,42.382007,block
-Somerville,2026-09-24,property,Theft From Motor Vehicle,-71.0969224,42.3952069,block
-Somerville,2026-09-24,property,All Other Larceny,-71.1070298,42.3880976,block
-Somerville,2026-09-24,property,All Other Larceny,-71.1045164,42.3884434,block
-Somerville,2026-09-24,property,Theft From Building,-71.0851253,42.3740812,block
+Somerville,2026-09-24,person,Simple Assault,-71.0994009,42.3782847,block
 Somerville,2026-09-25,person,Simple Assault,-71.0838885,42.3796353,block
 Somerville,2026-09-25,property,All Other Larceny,-71.1101892,42.3891229,block
-Somerville,2026-09-28,person,Simple Assault,-71.1290957,42.4065194,block
+Somerville,2026-09-25,property,All Other Larceny,-71.1181601,42.4004954,block
 Somerville,2026-09-27,person,Simple Assault,-71.0969224,42.3952069,block
-Somerville,2026-09-29,property,Burglary/Breaking And Entering,-71.0955932,42.3806955,block
-Somerville,2026-09-30,property,Theft From Building,-71.0881759,42.3738299,block
+Somerville,2026-09-28,person,Simple Assault,-71.1290957,42.4065194,block
+Somerville,2026-09-29,property,All Other Larceny,-71.124063,42.3957728,block
 Somerville,2026-09-29,person,Aggravated Assault,-71.0955022,42.3924417,block
 Somerville,2026-09-29,property,Destruction/Vandalism Property,-71.0952233,42.3984043,block
+Somerville,2026-09-29,property,Burglary/Breaking And Entering,-71.0955932,42.3806955,block
 Somerville,2026-09-29,property,Destruction/Vandalism Property,-71.0984294,42.3753804,block
 Somerville,2026-09-30,property,All Other Larceny,-71.1062008,42.3859417,block
-Somerville,2026-10-16,property,Theft From Building,-71.0903598,42.3765673,block
+Somerville,2026-09-30,property,Theft From Building,-71.0881759,42.3738299,block
+Somerville,2026-10-02,property,Motor Vehicle Theft,-71.1274141,42.403896,block
 Somerville,2026-09-30,property,All Other Larceny,-71.1009062,42.3830015,block
 Somerville,2026-09-30,property,Theft From Motor Vehicle,-71.0777178,42.3909223,block
 Somerville,2026-09-30,property,Theft From Motor Vehicle,-71.0777178,42.3909223,block
 Somerville,2026-10-01,property,Destruction/Vandalism Property,-71.112265,42.3871865,block
 Somerville,2026-10-01,property,Theft From Building,-71.0903598,42.3765673,block
-Somerville,2026-10-01,property,Theft From Motor Vehicle,-71.114976,42.3947901,block
+Somerville,2026-10-01,property,Destruction/Vandalism Property,-71.102543,42.3824975,block
+Somerville,2026-10-01,property,Destruction/Vandalism Property,-71.0955614,42.3749299,block
+Somerville,2026-11-21,property,Theft Of M/V Parts/Accessories,-71.1104543,42.388692,block
 Somerville,2026-10-02,property,Theft From Motor Vehicle,-71.1049512,42.3960905,block
 Somerville,2026-10-02,property,All Other Larceny,-71.1179016,42.3918852,block
 Somerville,2026-10-02,person,Simple Assault,-71.0952233,42.3984043,block
@@ -4106,40 +4126,41 @@ Somerville,2026-10-02,property,Theft From Motor Vehicle,-71.0846153,42.3938306,b
 Somerville,2026-10-02,property,Motor Vehicle Theft,-71.0836237,42.380958,block
 Somerville,2026-10-02,property,All Other Larceny,-71.1181601,42.4004954,block
 Somerville,2026-10-02,property,Motor Vehicle Theft,-71.0851253,42.3740812,block
-Somerville,2026-10-02,property,Motor Vehicle Theft,-71.1274141,42.403896,block
 Somerville,2026-10-02,property,Burglary/Breaking And Entering,-71.112265,42.3871865,block
-Somerville,2026-10-16,property,Burglary/Breaking And Entering,-71.0922543,42.3878108,block
+Somerville,2026-11-22,property,Burglary/Breaking And Entering,-71.1054475,42.3919687,block
+Somerville,2026-10-03,property,Destruction/Vandalism Property,-71.0984323,42.3915241,block
 Somerville,2026-10-03,property,Destruction/Vandalism Property,-71.1059804,42.3940958,block
+Somerville,2026-10-04,property,Destruction/Vandalism Property,-71.0854769,42.3912248,block
 Somerville,2026-10-04,property,Theft From Motor Vehicle,-71.1116346,42.3854108,block
 Somerville,2026-10-04,person,Simple Assault,-71.0970141,42.3789611,block
+Somerville,2026-10-04,property,All Other Larceny,-71.1280062,42.4049611,block
 Somerville,2026-10-04,property,All Other Larceny,-71.0851253,42.3740812,block
+Somerville,2026-10-04,property,Theft From Motor Vehicle,-71.0922543,42.3878108,block
 Somerville,2026-10-05,property,Theft From Building,-71.126508,42.403652,block
 Somerville,2026-10-05,property,Destruction/Vandalism Property,-71.0843718,42.3889288,block
 Somerville,2026-10-06,property,Theft From Building,-71.0816547,42.3915476,block
 Somerville,2026-10-06,property,Destruction/Vandalism Property,-71.131715,42.4071613,block
 Somerville,2026-10-06,person,Robbery,-71.0846573,42.3904545,block
-Somerville,2026-10-10,person,Robbery,-71.0798211,42.3936294,block
 Somerville,2026-10-07,property,All Other Larceny,-71.0816547,42.3915476,block
 Somerville,2026-10-07,property,Theft From Building,-71.0851253,42.3740812,block
 Somerville,2026-10-07,person,Simple Assault,-71.0851253,42.3740812,block
 Somerville,2026-10-08,property,Motor Vehicle Theft,-71.0843718,42.3889288,block
-Somerville,2026-10-10,property,Burglary/Breaking And Entering,-71.1166711,42.4031206,block
+Somerville,2026-10-08,property,Theft From Motor Vehicle,-71.0783766,42.3948084,block
 Somerville,2026-10-08,property,Burglary/Breaking And Entering,-71.1142394,42.3852024,block
 Somerville,2026-10-09,property,Motor Vehicle Theft,-71.0826594,42.3830217,block
 Somerville,2026-10-09,property,Theft From Motor Vehicle,-71.0862613,42.39905,block
-Somerville,2026-10-09,property,All Other Larceny,-71.1103585,42.3826723,block
+Somerville,2026-10-09,property,Theft From Building,-71.1024796,42.3877038,block
 Somerville,2026-10-09,property,All Other Larceny,-71.0783766,42.3948084,block
 Somerville,2026-10-09,property,All Other Larceny,-71.1226276,42.3970708,block
-Somerville,2026-10-12,property,Burglary/Breaking And Entering,-71.1280673,42.4100612,block
-Somerville,2026-10-13,property,Destruction/Vandalism Property,-71.122633,42.3937204,block
-Somerville,2026-10-15,property,Trespass Of Real Property,-71.0955022,42.3924417,block
+Somerville,2026-10-09,property,Theft From Motor Vehicle,-71.1190725,42.3999375,block
+Somerville,2026-10-10,property,Burglary/Breaking And Entering,-71.1179016,42.3918852,block
+Somerville,2026-10-10,person,Robbery,-71.0798211,42.3936294,block
 Somerville,2026-10-10,person,Aggravated Assault,-71.0910349,42.3817046,block
-Somerville,2026-10-10,property,All Other Larceny,-71.0962628,42.3867866,block
+Somerville,2026-10-10,property,Burglary/Breaking And Entering,-71.1166711,42.4031206,block
 Somerville,2026-10-11,property,Destruction/Vandalism Property,-71.1300426,42.4091226,block
 Somerville,2026-10-12,property,Theft From Motor Vehicle,-71.1024796,42.3877038,block
-Somerville,2026-10-12,property,Trespass Of Real Property,-71.0935752,42.3900248,block
 Somerville,2026-10-12,property,Trespass Of Real Property,-71.1085934,42.3839948,block
-Somerville,2026-10-16,property,Theft Of M/V Parts/Accessories,-71.0990972,42.3960613,block
+Somerville,2026-10-12,property,Burglary/Breaking And Entering,-71.1280673,42.4100612,block
 Somerville,2026-10-12,person,Simple Assault,-71.0838885,42.3796353,block
 Somerville,2026-10-12,person,Robbery,-71.0916232,42.3965413,block
 Somerville,2026-10-13,property,Motor Vehicle Theft,-71.1249728,42.4029878,block
@@ -4147,47 +4168,58 @@ Somerville,2026-10-13,property,Destruction/Vandalism Property,-71.1235249,42.396
 Somerville,2026-10-13,property,Theft From Motor Vehicle,-71.0777178,42.3909223,block
 Somerville,2026-10-13,person,Simple Assault,-71.0928437,42.3790379,block
 Somerville,2026-10-13,property,All Other Larceny,-71.112265,42.3871865,block
+Somerville,2026-10-13,property,Destruction/Vandalism Property,-71.122633,42.3937204,block
+Somerville,2026-11-20,property,All Other Larceny,-71.0984294,42.3753804,block
+Somerville,2026-10-15,property,Trespass Of Real Property,-71.0955022,42.3924417,block
+Somerville,2026-10-16,property,Theft From Building,-71.0903598,42.3765673,block
+Somerville,2026-10-16,property,Motor Vehicle Theft,-71.0946697,42.3939733,block
+Somerville,2026-10-16,property,Burglary/Breaking And Entering,-71.0922543,42.3878108,block
+Somerville,2026-10-16,property,Theft Of M/V Parts/Accessories,-71.0990972,42.3960613,block
+Somerville,2026-10-16,property,Burglary/Breaking And Entering,-71.0783766,42.3948084,block
 Somerville,2026-10-16,property,Motor Vehicle Theft,-71.105195,42.395002,block
-Somerville,2026-10-17,property,Destruction/Vandalism Property,-71.0782477,42.393845,block
-Somerville,2026-10-17,property,Destruction/Vandalism Property,-71.0955022,42.3924417,block
-Somerville,2026-10-18,person,Robbery,-71.0844164,42.3866993,block
 Somerville,2026-10-16,property,All Other Larceny,-71.0961629,42.3754454,block
 Somerville,2026-10-16,property,Destruction/Vandalism Property,-71.0946433,42.3914255,block
 Somerville,2026-10-17,person,Aggravated Assault,-71.0998691,42.3927389,block
-Somerville,2026-10-20,property,Motor Vehicle Theft,-71.0920922,42.3926099,block
-Somerville,2026-10-20,person,Simple Assault,-71.1204744,42.3949086,block
+Somerville,2026-10-17,property,Theft From Motor Vehicle,-71.0958931,42.3894379,block
+Somerville,2026-10-17,property,Destruction/Vandalism Property,-71.0782477,42.393845,block
+Somerville,2026-10-17,property,Destruction/Vandalism Property,-71.0955022,42.3924417,block
+Somerville,2026-10-18,person,Robbery,-71.0844164,42.3866993,block
+Somerville,2026-10-18,property,Motor Vehicle Theft,-71.0894765,42.3950905,block
 Somerville,2026-10-19,property,All Other Larceny,-71.1179365,42.395992,block
 Somerville,2026-10-19,property,All Other Larceny,-71.0962628,42.3867866,block
-Somerville,2026-10-21,property,All Other Larceny,-71.1049829,42.3780209,block
+Somerville,2026-10-19,property,All Other Larceny,-71.1035919,42.3766976,block
+Somerville,2026-11-20,property,Motor Vehicle Theft,-71.0820195,42.3893307,block
+Somerville,2026-10-20,property,Motor Vehicle Theft,-71.0920922,42.3926099,block
+Somerville,2026-10-20,person,Simple Assault,-71.1204744,42.3949086,block
 Somerville,2026-10-21,person,Simple Assault,-71.0854769,42.3912248,block
+Somerville,2026-10-23,person,Aggravated Assault,-71.1032952,42.3751435,block
 Somerville,2026-10-22,property,Destruction/Vandalism Property,-71.103613,42.3849986,block
 Somerville,2026-10-22,property,All Other Larceny,-71.0973685,42.3752705,block
-Somerville,2026-10-23,person,Aggravated Assault,-71.1032952,42.3751435,block
-Somerville,2026-10-24,property,Theft From Motor Vehicle,-71.1188685,42.3938064,block
-Somerville,2026-10-24,property,Burglary/Breaking And Entering,-71.1017138,42.380963,block
+Somerville,2026-10-22,property,Motor Vehicle Theft,-71.1139475,42.3963734,block
 Somerville,2026-10-23,person,Simple Assault,-71.08039,42.395503,block
 Somerville,2026-10-23,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-10-24,property,Theft From Motor Vehicle,-71.1188685,42.3938064,block
+Somerville,2026-10-24,property,Burglary/Breaking And Entering,-71.1017138,42.380963,block
 Somerville,2026-10-24,property,All Other Larceny,-71.0827835,42.3945624,block
 Somerville,2026-10-24,property,Destruction/Vandalism Property,-71.112265,42.3871865,block
 Somerville,2026-10-25,person,Aggravated Assault,-71.0941413,42.3922587,block
-Somerville,2026-10-26,property,All Other Larceny,-71.0955932,42.3806955,block
 Somerville,2026-10-25,property,Motor Vehicle Theft,-71.0952233,42.3984043,block
+Somerville,2026-10-25,property,Motor Vehicle Theft,-71.0843718,42.3889288,block
 Somerville,2026-10-26,property,All Other Larceny,-71.1333086,42.4055615,block
-Somerville,2026-10-27,property,All Other Larceny,-71.1249752,42.3983715,block
+Somerville,2026-10-26,property,All Other Larceny,-71.0955932,42.3806955,block
 Somerville,2026-10-27,person,Simple Assault,-71.0952233,42.3984043,block
 Somerville,2026-10-27,person,Aggravated Assault,-71.1215382,42.3956951,block
 Somerville,2026-10-27,person,Aggravated Assault,-71.08039,42.395503,block
 Somerville,2026-10-28,property,Destruction/Vandalism Property,-71.0886465,42.3832038,block
+Somerville,2026-10-29,property,All Other Larceny,-71.1183268,42.3953698,block
 Somerville,2026-10-28,property,Theft Of M/V Parts/Accessories,-71.0818561,42.3846027,block
 Somerville,2026-10-28,person,Simple Assault,-71.1026599,42.3759264,block
 Somerville,2026-10-28,person,Aggravated Assault,-71.1095484,42.3899789,block
 Somerville,2026-10-28,property,Theft From Building,-71.122175,42.3947008,block
 Somerville,2026-10-28,person,Aggravated Assault,-71.0789031,42.3925392,block
-Somerville,2026-10-29,property,Destruction/Vandalism Property,-71.0859025,42.3878604,block
 Somerville,2026-10-29,property,Theft From Building,-71.1032952,42.3751435,block
 Somerville,2026-10-29,property,Theft From Building,-71.0849952,42.3874954,block
 Somerville,2026-10-29,property,All Other Larceny,-71.1215382,42.3956951,block
-Somerville,2026-10-29,property,All Other Larceny,-71.1183268,42.3953698,block
 Somerville,2026-10-29,person,Aggravated Assault,-71.1215382,42.3956951,block
 Somerville,2026-10-29,property,All Other Larceny,-71.1070298,42.3880976,block
 Somerville,2026-10-29,property,Burglary/Breaking And Entering,-71.0935752,42.3900248,block
@@ -4195,160 +4227,107 @@ Somerville,2026-10-29,person,Aggravated Assault,-71.0902034,42.3956913,block
 Somerville,2026-10-29,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
 Somerville,2026-10-29,property,All Other Larceny,-71.1267016,42.4092243,block
 Somerville,2026-10-30,property,All Other Larceny,-71.1148921,42.3923648,block
+Somerville,2026-10-31,property,Motor Vehicle Theft,-71.0928168,42.3916933,block
 Somerville,2026-10-31,property,Burglary/Breaking And Entering,-71.126508,42.403652,block
-Somerville,2026-10-31,property,Destruction/Vandalism Property,-71.1100809,42.3913531,block
-Somerville,2026-10-31,property,All Other Larceny,-71.1215382,42.3956951,block
-Somerville,2026-10-31,person,Robbery,-71.1052695,42.3977445,block
+Somerville,2026-11-21,property,Destruction/Vandalism Property,-71.0961968,42.3959797,block
+Somerville,2026-11-21,property,Destruction/Vandalism Property,-71.0905632,42.3920382,block
+Somerville,2026-11-21,property,Destruction/Vandalism Property,-71.0913565,42.3932997,block
+Somerville,2026-11-21,property,Burglary/Breaking And Entering,-71.0990008,42.3759456,block
 Somerville,2026-11-02,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
 Somerville,2026-11-02,property,Theft From Building,-71.126508,42.403652,block
+Somerville,2026-11-02,property,Theft From Motor Vehicle,-71.1269799,42.4008586,block
+Somerville,2026-11-18,property,All Other Larceny,-71.0866362,42.382445,block
 Somerville,2026-11-02,property,All Other Larceny,-71.1135304,42.3875341,block
-Somerville,2026-11-02,property,Theft From Building,-71.093952,42.38686,block
 Somerville,2026-11-03,property,Destruction/Vandalism Property,-71.0862613,42.39905,block
 Somerville,2026-11-03,property,Destruction/Vandalism Property,-71.0816547,42.3915476,block
 Somerville,2026-11-03,person,Robbery,-71.0933097,42.3933033,block
 Somerville,2026-11-03,property,Destruction/Vandalism Property,-71.1033596,42.3937359,block
-Somerville,2026-11-03,property,Theft From Building,-71.1265774,42.4053761,block
-Somerville,2026-11-03,property,Destruction/Vandalism Property,-71.1262575,42.402369,block
+Somerville,2026-11-22,property,All Other Larceny,-71.0915698,42.3788108,block
 Somerville,2026-11-04,person,Aggravated Assault,-71.0900922,42.386191,block
 Somerville,2026-11-05,property,Theft From Motor Vehicle,-71.123738,42.3935601,block
 Somerville,2026-11-05,property,All Other Larceny,-71.0816547,42.3915476,block
 Somerville,2026-11-05,person,Intimidation,-71.0920922,42.3926099,block
 Somerville,2026-11-05,property,Trespass Of Real Property,-71.122175,42.3947008,block
+Somerville,2026-11-06,property,Destruction/Vandalism Property,-71.0991809,42.3922774,block
 Somerville,2026-11-06,property,Destruction/Vandalism Property,-71.0800809,42.3945812,block
 Somerville,2026-11-07,person,Robbery,-71.0914879,42.3906049,block
-Somerville,2026-11-07,person,Aggravated Assault,-71.1017138,42.380963,block
+Somerville,2026-11-23,person,Aggravated Assault,-71.0878455,42.3887033,block
 Somerville,2026-11-07,property,Destruction/Vandalism Property,-71.0970141,42.3789611,block
+Somerville,2026-11-08,property,Destruction/Vandalism Property,-71.0793736,42.3798106,block
 Somerville,2026-11-08,property,Burglary/Breaking And Entering,-71.112265,42.3871865,block
 Somerville,2026-11-08,property,All Other Larceny,-71.1165217,42.3925381,block
-Somerville,2026-11-09,property,Theft From Motor Vehicle,-71.121113,42.3962312,block
+Somerville,2026-11-09,person,Aggravated Assault,-71.0818561,42.3846027,block
 Somerville,2026-11-09,property,Theft From Motor Vehicle,-71.1333086,42.4055615,block
 Somerville,2026-11-09,property,Theft From Motor Vehicle,-71.111919,42.3907589,block
 Somerville,2026-11-09,property,All Other Larceny,-71.1299186,42.4146684,block
-Somerville,2026-01-03,property,Destruction/Vandalism Property,-71.08039,42.395503,block
-Somerville,2026-01-09,property,All Other Larceny,-71.0953136,42.3852387,block
-Somerville,2026-03-02,property,Burglary/Breaking And Entering,-71.099972,42.3941701,block
-Somerville,2026-03-04,property,All Other Larceny,-71.1059804,42.3940958,block
-Somerville,2026-03-10,property,Motor Vehicle Theft,-71.0798211,42.3936294,block
-Somerville,2026-03-12,property,Burglary/Breaking And Entering,-71.0846153,42.3938306,block
-Somerville,2026-03-27,property,Theft From Motor Vehicle,-71.1216544,42.3995862,block
-Somerville,2026-04-04,property,Arson,-71.0916232,42.3965413,block
-Somerville,2026-04-08,property,Burglary/Breaking And Entering,-71.0846573,42.3904545,block
-Somerville,2026-04-15,property,Theft From Building,-71.0990972,42.3960613,block
-Somerville,2026-04-21,property,Theft From Motor Vehicle,-71.1247053,42.3963125,block
-Somerville,2026-04-24,property,Theft From Motor Vehicle,-71.127501,42.4057765,block
-Somerville,2026-05-19,property,All Other Larceny,-71.0874883,42.3749202,block
-Somerville,2026-06-01,property,Burglary/Breaking And Entering,-71.0935752,42.3900248,block
-Somerville,2026-06-11,property,Destruction/Vandalism Property,-71.1225178,42.3956096,block
-Somerville,2026-02-03,property,Burglary/Breaking And Entering,-71.1245123,42.3942737,block
-Somerville,2026-02-11,property,Burglary/Breaking And Entering,-71.0809996,42.3878054,block
-Somerville,2026-02-28,person,Aggravated Assault,-71.0877468,42.38511,block
-Somerville,2026-03-11,property,Theft From Motor Vehicle,-71.1100809,42.3913531,block
-Somerville,2026-03-12,property,Theft From Motor Vehicle,-71.106984,42.3847337,block
-Somerville,2026-04-28,property,Theft From Motor Vehicle,-71.0948995,42.3885486,block
-Somerville,2026-01-13,property,All Other Larceny,-71.121646,42.3983796,block
-Somerville,2026-01-17,property,Theft From Motor Vehicle,-71.1127159,42.3886881,block
-Somerville,2026-02-01,person,Aggravated Assault,-71.1181601,42.4004954,block
-Somerville,2026-03-03,property,Theft From Motor Vehicle,-71.1274545,42.4013904,block
-Somerville,2026-03-07,property,Trespass Of Real Property,-71.104584,42.3968499,block
-Somerville,2026-04-03,property,Theft From Motor Vehicle,-71.0987134,42.3770461,block
-Somerville,2026-04-13,property,All Other Larceny,-71.1021728,42.3860443,block
-Somerville,2026-04-18,property,Theft From Motor Vehicle,-71.1180991,42.3987532,block
-Somerville,2026-04-23,property,All Other Larceny,-71.1139585,42.4009699,block
-Somerville,2026-02-05,property,Theft From Motor Vehicle,-71.0826594,42.3830217,block
-Somerville,2026-03-16,property,Theft From Motor Vehicle,-71.0888573,42.3745138,block
-Somerville,2026-03-27,property,Theft From Motor Vehicle,-71.1070298,42.3880976,block
-Somerville,2026-03-31,property,All Other Larceny,-71.0871378,42.3901677,block
-Somerville,2026-04-07,property,All Other Larceny,-71.0916232,42.3965413,block
-Somerville,2026-04-11,property,Burglary/Breaking And Entering,-71.0946433,42.3914255,block
-Somerville,2026-04-30,property,Theft From Motor Vehicle,-71.1274545,42.4013904,block
-Somerville,2026-05-03,property,Theft From Motor Vehicle,-71.1004293,42.3809436,block
-Somerville,2026-05-05,property,Theft From Motor Vehicle,-71.1333086,42.4055615,block
-Somerville,2026-01-23,property,Theft From Motor Vehicle,-71.0815587,42.3863791,block
-Somerville,2026-02-12,property,Destruction/Vandalism Property,-71.0926164,42.383458,block
-Somerville,2026-02-14,property,All Other Larceny,-71.1215382,42.3956951,block
-Somerville,2026-02-20,property,Theft From Building,-71.0827835,42.3945624,block
-Somerville,2026-02-24,person,Simple Assault,-71.1294274,42.4125965,block
-Somerville,2026-03-05,property,All Other Larceny,-71.1259811,42.3967117,block
-Somerville,2026-03-18,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
-Somerville,2026-04-03,property,Trespass Of Real Property,-71.0991661,42.3853447,block
-Somerville,2026-04-16,property,All Other Larceny,-71.0952233,42.3984043,block
-Somerville,2026-04-26,property,All Other Larceny,-71.1000614,42.3877727,block
-Somerville,2026-04-26,property,All Other Larceny,-71.0877468,42.38511,block
-Somerville,2026-05-01,property,All Other Larceny,-71.0782477,42.393845,block
-Somerville,2026-01-06,property,Motor Vehicle Theft,-71.0782477,42.393845,block
-Somerville,2026-01-13,property,Destruction/Vandalism Property,-71.1045198,42.3821824,block
-Somerville,2026-02-03,person,Simple Assault,-71.1294274,42.4125965,block
-Somerville,2026-02-06,property,All Other Larceny,-71.0783766,42.3948084,block
-Somerville,2026-02-09,property,Burglary/Breaking And Entering,-71.0910349,42.3817046,block
-Somerville,2026-02-13,person,Simple Assault,-71.0916232,42.3965413,block
-Somerville,2026-02-14,person,Aggravated Assault,-71.1333086,42.4055615,block
-Somerville,2026-02-19,property,Theft From Motor Vehicle,-71.0933719,42.3879107,block
-Somerville,2026-02-24,property,Destruction/Vandalism Property,-71.0798211,42.3936294,block
-Somerville,2026-03-02,person,Intimidation,-71.0916232,42.3965413,block
-Somerville,2026-03-03,property,Theft From Motor Vehicle,-71.0782477,42.393845,block
-Somerville,2026-03-07,property,All Other Larceny,-71.122175,42.3947008,block
-Somerville,2026-03-07,property,Destruction/Vandalism Property,-71.1294296,42.405557,block
-Somerville,2026-03-09,property,Destruction/Vandalism Property,-71.1238884,42.3975326,block
-Somerville,2026-03-09,property,Theft From Motor Vehicle,-71.1083008,42.3845332,block
-Somerville,2026-03-09,property,Burglary/Breaking And Entering,-71.0854371,42.3774023,block
-Somerville,2026-03-15,property,All Other Larceny,-71.1226276,42.3970708,block
-Somerville,2026-03-25,property,All Other Larceny,-71.0952901,42.3904462,block
-Somerville,2026-03-28,property,All Other Larceny,-71.107816,42.3802268,block
-Somerville,2026-04-04,property,Destruction/Vandalism Property,-71.0817656,42.3830087,block
-Somerville,2026-04-05,property,Theft Of M/V Parts/Accessories,-71.0837963,42.3885675,block
-Somerville,2026-04-05,person,Simple Assault,-71.1215382,42.3956951,block
-Somerville,2026-04-05,property,All Other Larceny,-71.0837963,42.3885675,block
-Somerville,2026-04-12,property,Destruction/Vandalism Property,-71.0843718,42.3889288,block
-Somerville,2026-04-14,property,All Other Larceny,-71.0915698,42.3788108,block
-Somerville,2026-04-17,property,All Other Larceny,-71.1312051,42.4040874,block
-Somerville,2026-04-17,property,All Other Larceny,-71.0902034,42.3956913,block
-Somerville,2026-04-17,property,All Other Larceny,-71.0870854,42.3954341,block
-Somerville,2026-05-05,person,Intimidation,-71.0916232,42.3965413,block
-Somerville,2026-01-14,person,Robbery,-71.0952901,42.3904462,block
-Somerville,2026-01-26,property,All Other Larceny,-71.1129886,42.3935952,block
-Somerville,2026-02-12,property,Trespass Of Real Property,-71.0798211,42.3936294,block
-Somerville,2026-01-10,property,All Other Larceny,-71.0889475,42.3864975,block
-Somerville,2026-01-10,person,Simple Assault,-71.1095484,42.3899789,block
-Somerville,2026-01-11,property,All Other Larceny,-71.0843797,42.3830023,block
-Somerville,2026-01-22,property,Motor Vehicle Theft,-71.1043838,42.3834455,block
-Somerville,2026-02-03,property,All Other Larceny,-71.1333086,42.4055615,block
-Somerville,2026-02-26,property,All Other Larceny,-71.0892275,42.3970567,block
-Somerville,2026-03-02,property,All Other Larceny,-71.1093494,42.3943893,block
-Somerville,2026-03-10,property,Theft From Motor Vehicle,-71.0885907,42.394509,block
-Somerville,2026-03-20,property,Trespass Of Real Property,-71.0800809,42.3945812,block
-Somerville,2026-03-28,property,All Other Larceny,-71.1054475,42.3919687,block
-Somerville,2026-03-31,property,Burglary/Breaking And Entering,-71.0955932,42.3806955,block
-Somerville,2026-04-20,property,Burglary/Breaking And Entering,-71.1226876,42.3976778,block
-Somerville,2026-04-20,person,Simple Assault,-71.0899801,42.3787224,block
-Somerville,2026-01-06,property,All Other Larceny,-71.1226876,42.3976778,block
+Somerville,2026-11-10,property,Destruction/Vandalism Property,-71.0816547,42.3915476,block
+Somerville,2026-11-10,property,Theft From Building,-71.0885907,42.394509,block
+Somerville,2026-11-10,property,All Other Larceny,-71.131715,42.4071613,block
+Somerville,2026-11-10,property,Theft From Motor Vehicle,-71.0903598,42.3765673,block
+Somerville,2026-11-23,person,Simple Assault,-71.0970141,42.3789611,block
+Somerville,2026-11-10,person,Aggravated Assault,-71.0952233,42.3984043,block
+Somerville,2026-11-10,property,Theft From Motor Vehicle,-71.111919,42.3907589,block
+Somerville,2026-11-10,person,Aggravated Assault,-71.1333086,42.4055615,block
+Somerville,2026-11-12,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-11-12,property,Burglary/Breaking And Entering,-71.1100666,42.3843581,block
+Somerville,2026-11-12,property,Motor Vehicle Theft,-71.103235,42.3966196,block
+Somerville,2026-11-12,property,Theft From Building,-71.0791477,42.3892049,block
+Somerville,2026-11-12,property,All Other Larceny,-71.08039,42.395503,block
+Somerville,2026-11-12,person,Robbery,-71.0877983,42.3915947,block
+Somerville,2026-11-13,property,Theft From Motor Vehicle,-71.0995968,42.3883952,block
+Somerville,2026-11-13,property,All Other Larceny,-71.1009062,42.3830015,block
+Somerville,2026-11-23,property,All Other Larceny,-71.1050923,42.3902997,block
+Somerville,2026-11-14,property,Motor Vehicle Theft,-71.0839992,42.3938328,block
+Somerville,2026-11-15,property,Motor Vehicle Theft,-71.0877468,42.38511,block
+Somerville,2026-11-15,property,All Other Larceny,-71.1098209,42.3977096,block
+Somerville,2026-11-15,property,Theft From Building,-71.131715,42.4071613,block
+Somerville,2026-11-16,property,All Other Larceny,-71.1269799,42.4008586,block
+Somerville,2026-11-16,property,Theft From Building,-71.1215382,42.3956951,block
+Somerville,2026-11-16,property,All Other Larceny,-71.0916232,42.3965413,block
+Somerville,2026-11-16,person,Aggravated Assault,-71.0967212,42.3883251,block
+Somerville,2026-11-16,property,Theft From Motor Vehicle,-71.0922245,42.3759252,block
+Somerville,2026-11-16,property,Theft From Building,-71.0952233,42.3984043,block
+Somerville,2026-11-17,property,Theft From Motor Vehicle,-71.0885109,42.3871733,block
+Somerville,2026-11-17,property,All Other Larceny,-71.1088113,42.3831122,block
+Somerville,2026-11-18,property,Motor Vehicle Theft,-71.1000614,42.3877727,block
+Somerville,2026-11-18,person,Simple Assault,-71.0846153,42.3938306,block
+Somerville,2026-11-18,property,All Other Larceny,-71.0827835,42.3945624,block
+Somerville,2026-11-18,property,Destruction/Vandalism Property,-71.1215382,42.3956951,block
+Somerville,2026-11-18,property,Burglary/Breaking And Entering,-71.1052853,42.3844793,block
+Somerville,2026-11-24,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-11-19,person,Intimidation,-71.1299186,42.4146684,block
+Somerville,2026-11-19,property,Burglary/Breaking And Entering,-71.0828684,42.374568,block
+Somerville,2026-11-23,person,Simple Assault,-71.1230878,42.4000768,block
+Somerville,2026-11-24,person,Aggravated Assault,-71.0885907,42.394509,block
+Somerville,2026-11-25,person,Simple Assault,-71.1049829,42.3780209,block
+Somerville,2026-11-25,property,Motor Vehicle Theft,-71.0812961,42.3770874,block
+Somerville,2026-11-25,property,All Other Larceny,-71.0886465,42.3832038,block
+Somerville,2026-11-26,property,Theft From Motor Vehicle,-71.1181601,42.4004954,block
+Somerville,2026-01-13,property,Theft From Motor Vehicle,-71.112265,42.3871865,block
+Somerville,2026-01-13,property,All Other Larceny,-71.0836237,42.380958,block
 Somerville,2026-01-14,property,Destruction/Vandalism Property,-71.0800809,42.3945812,block
-Somerville,2026-01-20,property,All Other Larceny,-71.092832,42.3868306,block
-Somerville,2026-02-08,property,Theft From Motor Vehicle,-71.127131,42.3996734,block
-Somerville,2026-02-17,property,All Other Larceny,-71.1251967,42.4086161,block
-Somerville,2026-04-03,property,All Other Larceny,-71.1043838,42.3834455,block
-Somerville,2026-04-09,property,Motor Vehicle Theft,-71.090086,42.3944272,block
-Somerville,2026-05-05,property,All Other Larceny,-71.130585,42.4026105,block
-Somerville,2026-01-02,property,Trespass Of Real Property,-71.0777178,42.3909223,block
-Somerville,2026-03-06,property,Trespass Of Real Property,-71.0800809,42.3945812,block
-Somerville,2026-04-09,property,Theft From Motor Vehicle,-71.1188685,42.3938064,block
-Somerville,2026-01-01,property,Motor Vehicle Theft,-71.0962628,42.3867866,block
-Somerville,2026-01-23,property,Motor Vehicle Theft,-71.0962616,42.388801,block
-Somerville,2026-02-03,property,All Other Larceny,-71.0962628,42.3867866,block
-Somerville,2026-02-12,property,Burglary/Breaking And Entering,-71.0783828,42.3851281,block
-Somerville,2026-03-27,property,All Other Larceny,-71.1016035,42.3844151,block
-Somerville,2026-04-09,person,Intimidation,-71.1009062,42.3830015,block
-Somerville,2026-04-29,property,All Other Larceny,-71.1052746,42.3873554,block
-Somerville,2026-01-21,property,All Other Larceny,-71.0926164,42.383458,block
-Somerville,2026-02-11,property,All Other Larceny,-71.0935777,42.3971668,block
-Somerville,2026-02-20,property,Theft From Motor Vehicle,-71.1045086,42.3892895,block
-Somerville,2026-04-24,property,Theft From Motor Vehicle,-71.1225977,42.4036771,block
-Somerville,2026-05-02,property,Burglary/Breaking And Entering,-71.0878194,42.3842234,block
-Somerville,2026-05-09,property,Theft From Motor Vehicle,-71.0783766,42.3948084,block
-Somerville,2026-05-09,property,Motor Vehicle Theft,-71.1017138,42.380963,block
-Somerville,2026-05-09,property,Motor Vehicle Theft,-71.0881986,42.3787565,block
-Somerville,2026-05-11,property,All Other Larceny,-71.0927771,42.3984937,block
-Somerville,2026-01-16,property,All Other Larceny,-71.121646,42.3983796,block
-Somerville,2026-01-27,property,Burglary/Breaking And Entering,-71.1101892,42.3891229,block
-Somerville,2026-03-05,property,All Other Larceny,-71.0975654,42.3990771,block
-Somerville,2026-03-26,property,Theft From Motor Vehicle,-71.0885907,42.394509,block
-Somerville,2026-04-21,property,Theft From Motor Vehicle,-71.1333086,42.4055615,block
+Somerville,2026-01-14,property,Destruction/Vandalism Property,-71.1140903,42.3888191,block
+Somerville,2026-01-14,property,Destruction/Vandalism Property,-71.0806118,42.3923306,block
+Somerville,2026-01-14,property,Burglary/Breaking And Entering,-71.1132401,42.3961407,block
+Somerville,2026-01-28,property,Theft From Building,-71.111919,42.3907589,block
+Somerville,2026-01-28,property,Burglary/Breaking And Entering,-71.131715,42.4071613,block
+Somerville,2026-02-03,property,Burglary/Breaking And Entering,-71.1245123,42.3942737,block
+Somerville,2026-02-05,property,Burglary/Breaking And Entering,-71.0858876,42.3837069,block
+Somerville,2026-02-05,property,Theft From Motor Vehicle,-71.0826594,42.3830217,block
+Somerville,2026-02-12,person,Simple Assault,-71.0955022,42.3924417,block
+Somerville,2026-02-14,property,All Other Larceny,-71.1215382,42.3956951,block
+Somerville,2026-02-17,property,Destruction/Vandalism Property,-71.0809996,42.3878054,block
+Somerville,2026-02-20,property,Theft From Building,-71.0827835,42.3945624,block
+Somerville,2026-02-28,property,Theft From Motor Vehicle,-71.1070442,42.3841012,block
+Somerville,2026-03-07,property,All Other Larceny,-71.122175,42.3947008,block
+Somerville,2026-03-07,property,Trespass Of Real Property,-71.104584,42.3968499,block
+Somerville,2026-01-14,property,Trespass Of Real Property,-71.0983575,42.3848534,block
+Somerville,2026-01-14,property,Destruction/Vandalism Property,-71.1087339,42.3932611,block
+Somerville,2026-02-03,property,All Other Larceny,-71.1333086,42.4055615,block
+Somerville,2026-02-23,person,Simple Assault,-71.109123,42.3953985,block
+Somerville,2026-02-24,property,Burglary/Breaking And Entering,-71.0952233,42.3984043,block
+Somerville,2026-01-06,property,Motor Vehicle Theft,-71.0782477,42.393845,block
+Somerville,2026-02-12,property,Trespass Of Real Property,-71.0798211,42.3936294,block
+Somerville,2026-01-13,property,Theft From Building,-71.0783766,42.3948084,block
+Somerville,2026-01-29,property,Theft From Motor Vehicle,-71.0916232,42.3965413,block
+Somerville,2026-02-13,property,All Other Larceny,-71.1333086,42.4055615,block
